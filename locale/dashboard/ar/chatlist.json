@@ -1,0 +1,154 @@
+{
+  "CHAT_LIST": {
+    "LOADING": "جارٍ تحميل المحادثات",
+    "LOAD_MORE_CONVERSATIONS": "تحميل المزيد من المحادثات",
+    "EOF": "تم تحميل جميع المحادثات 🎉",
+    "LIST": {
+      "404": "لا توجد محادثات نشطة في هذه المجموعة."
+    },
+    "FAILED_TO_SEND": "تعذّر الإرسال",
+    "FETCH_ERROR": "تعذّر تحميل المحادثات. يُرجى المحاولة مرة أخرى.",
+    "TAB_HEADING": "المحادثات",
+    "MENTION_HEADING": "الإشارات",
+    "UNATTENDED_HEADING": "بلا رد",
+    "SEARCH": {
+      "INPUT": "ابحث في جهات الاتصال والمحادثات والردود الجاهزة..."
+    },
+    "FILTER_ALL": "الكل",
+    "ASSIGNEE_TYPE_TABS": {
+      "me": "محادثاتي",
+      "unassigned": "غير مُسندة",
+      "all": "الكل"
+    },
+    "CHAT_STATUS_FILTER_ITEMS": {
+      "open": {
+        "TEXT": "مفتوحة"
+      },
+      "resolved": {
+        "TEXT": "مغلقة"
+      },
+      "pending": {
+        "TEXT": "معلّقة"
+      },
+      "snoozed": {
+        "TEXT": "مؤجّلة"
+      },
+      "all": {
+        "TEXT": "الكل"
+      }
+    },
+    "VIEW_FILTER": "عرض",
+    "SORT_TOOLTIP_LABEL": "ترتيب المحادثات",
+    "CHAT_SORT": {
+      "STATUS": "الحالة",
+      "ORDER_BY": "الترتيب حسب"
+    },
+    "CHAT_TIME_STAMP": {
+      "CREATED": {
+        "OLDEST": "تاريخ الإنشاء:"
+      },
+      "LAST_ACTIVITY": {
+        "NOT_ACTIVE": "آخر نشاط:"
+      }
+    },
+    "SORT_ORDER_ITEMS": {
+      "last_activity_at_asc": {
+        "TEXT": "آخر نشاط: الأقدم أولاً"
+      },
+      "last_activity_at_desc": {
+        "TEXT": "آخر نشاط: الأحدث أولاً"
+      },
+      "last_message_at_desc": {
+        "TEXT": "آخر رسالة: الأحدث أولاً"
+      },
+      "last_message_at_asc": {
+        "TEXT": "آخر رسالة: الأقدم أولاً"
+      },
+      "created_at_desc": {
+        "TEXT": "تاريخ الإنشاء: الأحدث أولاً"
+      },
+      "created_at_asc": {
+        "TEXT": "تاريخ الإنشاء: الأقدم أولاً"
+      },
+      "priority_desc": {
+        "TEXT": "الأولوية: الأعلى أولاً"
+      },
+      "priority_asc": {
+        "TEXT": "الأولوية: الأدنى أولاً"
+      },
+      "waiting_since_asc": {
+        "TEXT": "بانتظار الرد: الأطول انتظاراً أولاً"
+      },
+      "waiting_since_desc": {
+        "TEXT": "بانتظار الرد: الأقصر انتظاراً أولاً"
+      },
+      "priority_desc_created_at_asc": {
+        "TEXT": "الأولوية: الأعلى أولاً، ثم تاريخ الإنشاء: الأقدم أولاً"
+      },
+      "unread": {
+        "TEXT": "غير المقروءة: الأكثر أولاً"
+      }
+    },
+    "ATTACHMENTS": {
+      "image": {
+        "CONTENT": "رسالة صورة"
+      },
+      "audio": {
+        "CONTENT": "رسالة صوتية"
+      },
+      "video": {
+        "CONTENT": "رسالة فيديو"
+      },
+      "file": {
+        "CONTENT": "مرفق ملف"
+      },
+      "location": {
+        "CONTENT": "موقع"
+      },
+      "ig_reel": {
+        "CONTENT": "ريل إنستغرام"
+      },
+      "fallback": {
+        "CONTENT": "شارك رابطاً"
+      },
+      "contact": {
+        "CONTENT": "جهة اتصال مُشارَكة"
+      },
+      "embed": {
+        "CONTENT": "محتوى مُضمَّن"
+      }
+    },
+    "CHAT_SORT_BY_FILTER": {
+      "TITLE": "ترتيب المحادثات",
+      "DROPDOWN_TITLE": "الترتيب حسب",
+      "ITEMS": {
+        "LATEST": {
+          "NAME": "تاريخ آخر نشاط",
+          "LABEL": "آخر نشاط"
+        },
+        "CREATED_AT": {
+          "NAME": "تاريخ الإنشاء",
+          "LABEL": "تاريخ الإنشاء"
+        },
+        "LAST_USER_MESSAGE_AT": {
+          "NAME": "تاريخ آخر رسالة من العميل",
+          "LABEL": "آخر رسالة"
+        }
+      }
+    },
+    "RECEIVED_VIA_EMAIL": "وردت عبر البريد الإلكتروني",
+    "VIEW_TWEET_IN_TWITTER": "عرض المنشور على X",
+    "REPLY_TO_TWEET": "الرد على هذا المنشور",
+    "LINK_TO_STORY": "الانتقال إلى قصة إنستغرام",
+    "SENT": "تم الإرسال",
+    "READ": "تمت القراءة",
+    "DELIVERED": "تم التسليم",
+    "NO_MESSAGES": "لا توجد رسائل",
+    "NO_CONTENT": "لا يوجد محتوى",
+    "HIDE_QUOTED_TEXT": "إخفاء النص المقتبس",
+    "SHOW_QUOTED_TEXT": "إظهار النص المقتبس",
+    "MESSAGE_READ": "مقروءة",
+    "SENDING": "جارٍ الإرسال",
+    "UNREAD_COUNT_OVERFLOW": "9+"
+  }
+}

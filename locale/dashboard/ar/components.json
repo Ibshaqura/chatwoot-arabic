@@ -1,0 +1,93 @@
+{
+  "PAGINATION_FOOTER": {
+    "SHOWING": "عرض {startItem} - {endItem} من أصل {totalItems} عنصر | عرض {startItem} - {endItem} من أصل {totalItems} عنصر",
+    "CURRENT_PAGE_INFO": "الصفحة {currentPage} من {totalPages} | الصفحة {currentPage} من {totalPages}"
+  },
+  "COMBOBOX": {
+    "PLACEHOLDER": "اختر خياراً...",
+    "EMPTY_SEARCH_RESULTS": "لا توجد عناصر مطابقة لعبارة البحث `{searchTerm}`",
+    "EMPTY_STATE": "لا توجد نتائج.",
+    "LOADING": "جارٍ التحميل...",
+    "SEARCH_PLACEHOLDER": "بحث...",
+    "MORE": "+{count} أخرى"
+  },
+  "DROPDOWN_MENU": {
+    "SEARCH_PLACEHOLDER": "بحث...",
+    "EMPTY_STATE": "لا توجد نتائج.",
+    "SEARCHING": "جارٍ البحث..."
+  },
+  "DIALOG": {
+    "BUTTONS": {
+      "CANCEL": "إلغاء",
+      "CONFIRM": "تأكيد"
+    }
+  },
+  "PHONE_INPUT": {
+    "SEARCH_PLACEHOLDER": "ابحث عن دولة",
+    "ERROR": "يجب أن يكون رقم الهاتف فارغاً أو بالصيغة الدولية E.164",
+    "DIAL_CODE_ERROR": "يُرجى اختيار رمز الدولة من القائمة"
+  },
+  "THUMBNAIL": {
+    "AUTHOR": {
+      "NOT_AVAILABLE": "الكاتب غير متوفر"
+    }
+  },
+  "BREADCRUMB": {
+    "ARIA_LABEL": "مسار التنقل"
+  },
+  "SWITCH": {
+    "TOGGLE": "مفتاح تبديل"
+  },
+  "LABEL": {
+    "TAG_BUTTON": "وسم"
+  },
+  "FEATURE_ANNOUNCEMENT": {
+    "BADGE": "جديد",
+    "DISMISS": "فهمت",
+    "PREVIOUS": "السابق",
+    "NEXT": "التالي",
+    "DISMISS_HINT": "اضغط {key} للإغلاق",
+    "ESCAPE_KEY": "Esc",
+    "CLOSE": "إغلاق"
+  },
+  "FEATURE_SPOTLIGHT": {
+    "LEARN_MORE": "اعرف المزيد",
+    "WATCH_VIDEO": "شاهد الفيديو"
+  },
+  "DURATION_INPUT": {
+    "MINUTES": "دقائق",
+    "HOURS": "ساعات",
+    "DAYS": "أيام",
+    "PLACEHOLDER": "أدخل المدة"
+  },
+  "CHANNEL_SELECTOR": {
+    "COMING_SOON": "قريباً!"
+  },
+  "SLASH_COMMANDS": {
+    "HEADING_1": "عنوان 1",
+    "HEADING_2": "عنوان 2",
+    "HEADING_3": "عنوان 3",
+    "BOLD": "غامق",
+    "ITALIC": "مائل",
+    "STRIKETHROUGH": "يتوسطه خط",
+    "CODE": "شيفرة برمجية",
+    "BULLET_LIST": "قائمة نقطية",
+    "ORDERED_LIST": "قائمة مرقّمة",
+    "TABLE": "جدول",
+    "IMAGE": "صورة",
+    "VIDEO": "فيديو",
+    "DIVIDER": "فاصل"
+  },
+  "VIDEO_EMBED": {
+    "TAB_EMBED": "رابط مُضمَّن",
+    "TAB_UPLOAD": "رفع",
+    "PLACEHOLDER": "الصق رابط الفيديو",
+    "HINT": "يدعم روابط YouTube وVimeo وLoom وWistia وArcade وBunny وCodePen وGuideJar وملفات mp4",
+    "ERROR": "يبدو أن هذا الرابط غير مدعوم",
+    "UPLOAD_LABEL": "اختر ملف فيديو",
+    "UPLOAD_HINT": "MP4 · حتى {size} ميغابايت · أو أفلت الملف هنا",
+    "UPLOAD_ERROR": "يمكن رفع ملفات MP4 فقط",
+    "ADD": "تضمين",
+    "CANCEL": "إلغاء"
+  }
+}

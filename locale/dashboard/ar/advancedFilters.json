@@ -1,0 +1,127 @@
+{
+  "FILTER": {
+    "TITLE": "تصفية المحادثات",
+    "SUBTITLE": "أضف عوامل التصفية أدناه ثم اضغط \"تطبيق التصفية\" لعرض ما تحتاجه فقط.",
+    "EDIT_CUSTOM_FILTER": "تعديل المجلد",
+    "CUSTOM_VIEWS_SUBTITLE": "أضف عوامل التصفية أو احذفها ثم حدّث المجلد.",
+    "ADD_NEW_FILTER": "إضافة عامل تصفية",
+    "FILTER_DELETE_ERROR": "لا يمكن الحفظ دون عوامل تصفية. يُرجى إضافة عامل تصفية واحد على الأقل.",
+    "SUBMIT_BUTTON_LABEL": "تطبيق التصفية",
+    "UPDATE_BUTTON_LABEL": "تحديث المجلد",
+    "CANCEL_BUTTON_LABEL": "إلغاء",
+    "CLEAR_BUTTON_LABEL": "مسح عوامل التصفية",
+    "FOLDER_LABEL": "اسم المجلد",
+    "FOLDER_QUERY_LABEL": "شروط المجلد",
+    "EMPTY_VALUE_ERROR": "القيمة مطلوبة.",
+    "TOOLTIP_LABEL": "تصفية المحادثات",
+    "QUERY_DROPDOWN_LABELS": {
+      "AND": "و",
+      "OR": "أو"
+    },
+    "INPUT_PLACEHOLDER": "أدخل القيمة",
+    "MULTI_VALUE_INPUT_PLACEHOLDER": "اكتب قيمة ثم اضغط Enter لإضافة المزيد",
+    "MULTI_VALUE_INPUT_PLACEHOLDER_SHORT": "اكتب قيمة",
+    "CONTACT_SEARCH_PLACEHOLDER": "ابحث في جهات الاتصال",
+    "CONTACT_FALLBACK": "جهة الاتصال رقم {id}",
+    "OPERATOR_LABELS": {
+      "equal_to": "يساوي",
+      "not_equal_to": "لا يساوي",
+      "does_not_contain": "لا يحتوي على",
+      "is_present": "موجود",
+      "is_not_present": "غير موجود",
+      "is_greater_than": "أكبر من",
+      "is_less_than": "أصغر من",
+      "days_before": "قبل عدد من الأيام",
+      "starts_with": "يبدأ بـ",
+      "detects": "يتضمن",
+      "does_not_detect": "لا يتضمن",
+      "equalTo": "يساوي",
+      "notEqualTo": "لا يساوي",
+      "contains": "يحتوي على",
+      "doesNotContain": "لا يحتوي على",
+      "isPresent": "موجود",
+      "isNotPresent": "غير موجود",
+      "isGreaterThan": "أكبر من",
+      "isLessThan": "أصغر من",
+      "daysBefore": "قبل عدد من الأيام",
+      "startsWith": "يبدأ بـ"
+    },
+    "ATTRIBUTE_LABELS": {
+      "TRUE": "نعم",
+      "FALSE": "لا"
+    },
+    "ATTRIBUTES": {
+      "STATUS": "الحالة",
+      "ASSIGNEE_NAME": "اسم المسؤول",
+      "INBOX_NAME": "اسم صندوق الوارد",
+      "TEAM_NAME": "اسم الفريق",
+      "CONTACT": "جهة الاتصال",
+      "CONVERSATION_IDENTIFIER": "معرّف المحادثة",
+      "CAMPAIGN_NAME": "اسم الحملة",
+      "LABELS": "الوسوم",
+      "BROWSER_LANGUAGE": "لغة المتصفح",
+      "PRIORITY": "الأولوية",
+      "COUNTRY_NAME": "اسم الدولة",
+      "REFERER_LINK": "رابط الإحالة",
+      "CUSTOM_ATTRIBUTE_LIST": "قائمة",
+      "CUSTOM_ATTRIBUTE_TEXT": "نص",
+      "CUSTOM_ATTRIBUTE_NUMBER": "رقم",
+      "CUSTOM_ATTRIBUTE_LINK": "رابط",
+      "CUSTOM_ATTRIBUTE_CHECKBOX": "خانة اختيار",
+      "CREATED_AT": "تاريخ الإنشاء",
+      "LAST_ACTIVITY": "آخر نشاط"
+    },
+    "ERRORS": {
+      "VALUE_REQUIRED": "القيمة مطلوبة",
+      "ATTRIBUTE_KEY_REQUIRED": "الحقل مطلوب",
+      "FILTER_OPERATOR_REQUIRED": "شرط التصفية مطلوب",
+      "INVALID_FILTER_OPERATOR": "اختر شرطاً صالحاً لهذا الحقل",
+      "VALUE_MUST_BE_BETWEEN_1_AND_998": "يجب أن تكون القيمة بين 1 و998"
+    },
+    "GROUPS": {
+      "STANDARD_FILTERS": "عوامل التصفية الأساسية",
+      "ADDITIONAL_FILTERS": "عوامل تصفية إضافية",
+      "CUSTOM_ATTRIBUTES": "الحقول المخصصة"
+    },
+    "CUSTOM_VIEWS": {
+      "ADD": {
+        "TITLE": "هل تريد حفظ هذه التصفية؟",
+        "LABEL": "اسم التصفية",
+        "PLACEHOLDER": "أدخل اسماً للتصفية للرجوع إليها لاحقاً.",
+        "ERROR_MESSAGE": "الاسم مطلوب.",
+        "SAVE_BUTTON": "حفظ التصفية",
+        "CANCEL_BUTTON": "إلغاء",
+        "API_FOLDERS": {
+          "SUCCESS_MESSAGE": "تم إنشاء المجلد بنجاح.",
+          "ERROR_MESSAGE": "حدث خطأ أثناء إنشاء المجلد."
+        },
+        "API_SEGMENTS": {
+          "SUCCESS_MESSAGE": "تم إنشاء الشريحة بنجاح.",
+          "ERROR_MESSAGE": "حدث خطأ أثناء إنشاء الشريحة."
+        }
+      },
+      "EDIT": {
+        "EDIT_BUTTON": "تعديل المجلد"
+      },
+      "DELETE": {
+        "DELETE_BUTTON": "حذف التصفية",
+        "MODAL": {
+          "CONFIRM": {
+            "TITLE": "تأكيد الحذف",
+            "MESSAGE": "هل أنت متأكد من حذف التصفية ",
+            "YES": "نعم، احذف",
+            "NO": "لا، أبقِها"
+          }
+        },
+        "API_FOLDERS": {
+          "SUCCESS_MESSAGE": "تم حذف المجلد بنجاح.",
+          "ERROR_MESSAGE": "حدث خطأ أثناء حذف المجلد."
+        },
+        "API_SEGMENTS": {
+          "SUCCESS_MESSAGE": "تم حذف الشريحة بنجاح.",
+          "ERROR_MESSAGE": "حدث خطأ أثناء حذف الشريحة."
+        }
+      }
+    }
+  }
+}

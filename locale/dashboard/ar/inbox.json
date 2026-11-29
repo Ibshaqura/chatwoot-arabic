@@ -1,0 +1,97 @@
+{
+  "INBOX": {
+    "LIST": {
+      "404": "لا توجد إشعارات نشطة في هذه المجموعة.",
+      "TITLE": "إشعاراتي",
+      "DISPLAY_DROPDOWN": "العرض",
+      "LOADING": "جارٍ تحميل الإشعارات",
+      "NO_NOTIFICATIONS": "لا توجد إشعارات",
+      "NOTE": "إشعارات من جميع صناديق الوارد المشترك بها",
+      "NO_MESSAGES_AVAILABLE": "عذراً! تعذّر تحميل الرسائل",
+      "SNOOZED_UNTIL": "مؤجّل حتى",
+      "SNOOZED_UNTIL_TOMORROW": "مؤجّل حتى الغد",
+      "SNOOZED_UNTIL_NEXT_WEEK": "مؤجّل حتى الأسبوع القادم"
+    },
+    "ACTION_HEADER": {
+      "SNOOZE": "تأجيل الإشعار",
+      "DELETE": "حذف الإشعار",
+      "BACK": "رجوع"
+    },
+    "TYPES": {
+      "CONVERSATION_MENTION": "تمت الإشارة إليك في محادثة",
+      "CONVERSATION_CREATION": "تم إنشاء محادثة جديدة",
+      "CONVERSATION_ASSIGNMENT": "تم إسناد محادثة إليك",
+      "ASSIGNED_CONVERSATION_NEW_MESSAGE": "رسالة جديدة في محادثة مُسندة إليك",
+      "PARTICIPATING_CONVERSATION_NEW_MESSAGE": "رسالة جديدة في محادثة تشارك فيها",
+      "SLA_MISSED_FIRST_RESPONSE": "تم تجاوز مهلة الرد الأول (SLA) في المحادثة",
+      "SLA_MISSED_NEXT_RESPONSE": "تم تجاوز مهلة الرد التالي (SLA) في المحادثة",
+      "SLA_MISSED_RESOLUTION": "تم تجاوز مهلة الإغلاق (SLA) في المحادثة",
+      "VOICE_CALL_MISSED": "مكالمة فائتة"
+    },
+    "TYPES_NEXT": {
+      "CONVERSATION_MENTION": "إشارة",
+      "CONVERSATION_ASSIGNMENT": "مُسندة إليك",
+      "CONVERSATION_CREATION": "محادثة جديدة",
+      "SLA_MISSED_FIRST_RESPONSE": "تجاوز مهلة SLA",
+      "SLA_MISSED_NEXT_RESPONSE": "تجاوز مهلة SLA",
+      "SLA_MISSED_RESOLUTION": "تجاوز مهلة SLA",
+      "PARTICIPATING_CONVERSATION_NEW_MESSAGE": "رسالة جديدة",
+      "ASSIGNED_CONVERSATION_NEW_MESSAGE": "رسالة جديدة",
+      "VOICE_CALL_MISSED": "مكالمة فائتة",
+      "SNOOZED_UNTIL": "مؤجّل لمدة {time}",
+      "SNOOZED_ENDS": "انتهى التأجيل"
+    },
+    "NO_CONTENT": "لا يوجد محتوى",
+    "MENU_ITEM": {
+      "MARK_AS_READ": "تعليم كمقروء",
+      "MARK_AS_UNREAD": "تعليم كغير مقروء",
+      "SNOOZE": "تأجيل",
+      "DELETE": "حذف",
+      "MARK_ALL_READ": "تعليم الكل كمقروء",
+      "DELETE_ALL": "حذف الكل",
+      "DELETE_ALL_READ": "حذف كل المقروء"
+    },
+    "DISPLAY_MENU": {
+      "SORT": "الترتيب",
+      "DISPLAY": "العرض:",
+      "SORT_OPTIONS": {
+        "NEWEST": "الأحدث",
+        "OLDEST": "الأقدم",
+        "PRIORITY": "الأولوية"
+      },
+      "DISPLAY_OPTIONS": {
+        "SNOOZED": "المؤجّلة",
+        "READ": "المقروءة",
+        "LABELS": "الوسوم",
+        "CONVERSATION_ID": "رقم المحادثة"
+      }
+    },
+    "ALERTS": {
+      "MARK_AS_READ": "تم تعليم الإشعار كمقروء",
+      "MARK_AS_UNREAD": "تم تعليم الإشعار كغير مقروء",
+      "SNOOZE": "تم تأجيل الإشعار",
+      "DELETE": "تم حذف الإشعار",
+      "MARK_ALL_READ": "تم تعليم جميع الإشعارات كمقروءة",
+      "DELETE_ALL": "تم حذف جميع الإشعارات",
+      "DELETE_ALL_READ": "تم حذف جميع الإشعارات المقروءة"
+    },
+    "REAUTHORIZE": {
+      "TITLE": "يلزم إعادة التفويض",
+      "DESCRIPTION": "انتهت صلاحية اتصال واتساب. يُرجى إعادة الربط لمتابعة استقبال الرسائل وإرسالها.",
+      "BUTTON_TEXT": "إعادة ربط واتساب",
+      "LOADING_FACEBOOK": "جارٍ تحميل أداة فيسبوك (SDK)...",
+      "SUCCESS": "تمت إعادة ربط واتساب بنجاح",
+      "ERROR": "تعذّرت إعادة ربط واتساب. يُرجى المحاولة مرة أخرى.",
+      "WHATSAPP_APP_ID_MISSING": "لم يتم ضبط معرّف تطبيق واتساب (App ID). يُرجى التواصل مع المسؤول.",
+      "WHATSAPP_CONFIG_ID_MISSING": "لم يتم ضبط معرّف إعدادات واتساب (Configuration ID). يُرجى التواصل مع المسؤول.",
+      "CONFIGURATION_ERROR": "حدث خطأ في الإعدادات أثناء إعادة التفويض.",
+      "FACEBOOK_LOAD_ERROR": "تعذّر تحميل أداة فيسبوك (SDK). يُرجى المحاولة مرة أخرى.",
+      "TROUBLESHOOTING": {
+        "TITLE": "حل المشكلات",
+        "POPUP_BLOCKED": "تأكد من السماح بالنوافذ المنبثقة لهذا الموقع",
+        "COOKIES": "يجب تفعيل ملفات تعريف الارتباط الخارجية",
+        "ADMIN_ACCESS": "تحتاج إلى صلاحية مدير على حساب واتساب للأعمال"
+      }
+    }
+  }
+}

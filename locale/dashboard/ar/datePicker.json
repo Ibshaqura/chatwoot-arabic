@@ -1,0 +1,24 @@
+{
+  "DATE_PICKER": {
+    "PREVIOUS_PERIOD": "الفترة السابقة",
+    "NEXT_PERIOD": "الفترة التالية",
+    "WEEK_NUMBER": "الأسبوع {weekNumber}",
+    "APPLY_BUTTON": "تطبيق",
+    "CLEAR_BUTTON": "مسح",
+    "DATE_RANGE_INPUT": {
+      "START": "تاريخ البدء",
+      "END": "تاريخ الانتهاء"
+    },
+    "DATE_RANGE_OPTIONS": {
+      "TITLE": "النطاق الزمني",
+      "LAST_7_DAYS": "آخر 7 أيام",
+      "LAST_30_DAYS": "آخر 30 يوماً",
+      "LAST_3_MONTHS": "آخر 3 أشهر",
+      "LAST_6_MONTHS": "آخر 6 أشهر",
+      "LAST_YEAR": "السنة الماضية",
+      "THIS_WEEK": "هذا الأسبوع",
+      "MONTH_TO_DATE": "هذا الشهر",
+      "CUSTOM_RANGE": "نطاق زمني مخصص"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "CONTACTS_FILTER": {
+    "TITLE": "تصفية جهات الاتصال",
+    "SUBTITLE": "أضف عوامل التصفية أدناه ثم اضغط \"تطبيق\" لتصفية جهات الاتصال.",
+    "EDIT_CUSTOM_SEGMENT": "تعديل الشريحة",
+    "CUSTOM_VIEWS_SUBTITLE": "أضف عوامل التصفية أو احذفها ثم حدّث الشريحة.",
+    "ADD_NEW_FILTER": "إضافة عامل تصفية",
+    "CLEAR_ALL_FILTERS": "مسح جميع عوامل التصفية",
+    "FILTER_DELETE_ERROR": "يجب أن يبقى عامل تصفية واحد على الأقل للحفظ",
+    "SUBMIT_BUTTON_LABEL": "تطبيق",
+    "UPDATE_BUTTON_LABEL": "تحديث الشريحة",
+    "CANCEL_BUTTON_LABEL": "إلغاء",
+    "CLEAR_BUTTON_LABEL": "مسح عوامل التصفية",
+    "EMPTY_VALUE_ERROR": "القيمة مطلوبة",
+    "SEGMENT_LABEL": "اسم الشريحة",
+    "SEGMENT_QUERY_LABEL": "شروط الشريحة",
+    "TOOLTIP_LABEL": "تصفية جهات الاتصال",
+    "QUERY_DROPDOWN_LABELS": {
+      "AND": "و",
+      "OR": "أو"
+    },
+    "OPERATOR_LABELS": {
+      "equal_to": "يساوي",
+      "not_equal_to": "لا يساوي",
+      "contains": "يحتوي على",
+      "does_not_contain": "لا يحتوي على",
+      "is_present": "موجود",
+      "is_not_present": "غير موجود",
+      "is_greater_than": "أكبر من",
+      "is_lesser_than": "أصغر من",
+      "days_before": "قبل عدد من الأيام"
+    },
+    "ERRORS": {
+      "VALUE_REQUIRED": "القيمة مطلوبة"
+    },
+    "ATTRIBUTES": {
+      "NAME": "الاسم",
+      "EMAIL": "البريد الإلكتروني",
+      "PHONE_NUMBER": "رقم الهاتف",
+      "IDENTIFIER": "المعرّف",
+      "CITY": "المدينة",
+      "COUNTRY": "الدولة",
+      "CUSTOM_ATTRIBUTE_LIST": "قائمة",
+      "CUSTOM_ATTRIBUTE_TEXT": "نص",
+      "CUSTOM_ATTRIBUTE_NUMBER": "رقم",
+      "CUSTOM_ATTRIBUTE_LINK": "رابط",
+      "CUSTOM_ATTRIBUTE_CHECKBOX": "خانة اختيار",
+      "CREATED_AT": "تاريخ الإنشاء",
+      "LAST_ACTIVITY": "آخر نشاط",
+      "REFERER_LINK": "رابط الإحالة",
+      "BLOCKED": "محظور",
+      "LABELS": "الوسوم"
+    },
+    "GROUPS": {
+      "STANDARD_FILTERS": "عوامل التصفية الأساسية",
+      "ADDITIONAL_FILTERS": "عوامل تصفية إضافية",
+      "CUSTOM_ATTRIBUTES": "الحقول المخصصة"
+    }
+  }
+}

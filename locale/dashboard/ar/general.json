@@ -1,0 +1,19 @@
+{
+  "GENERAL": {
+    "SHOWING_RESULTS": "عرض {firstIndex}-{lastIndex} من أصل {totalCount} عنصر",
+    "PHONE_INPUT": {
+      "PLACEHOLDER": "بحث",
+      "EMPTY_STATE": "لا توجد نتائج"
+    },
+    "CLOSE": "إغلاق",
+    "BETA": "تجريبي",
+    "BETA_DESCRIPTION": "هذه الميزة تجريبية وقد تتغير مع تطويرها.",
+    "ACCEPT": "قبول",
+    "DISCARD": "تجاهل",
+    "PREFERRED": "المفضّل"
+  },
+  "CHOICE_TOGGLE": {
+    "YES": "نعم",
+    "NO": "لا"
+  }
+}

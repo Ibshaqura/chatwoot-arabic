@@ -1,0 +1,68 @@
+{
+  "SEARCH": {
+    "TABS": {
+      "ALL": "كل النتائج",
+      "CONTACTS": "جهات الاتصال",
+      "CONVERSATIONS": "المحادثات",
+      "MESSAGES": "الرسائل",
+      "ARTICLES": "المقالات"
+    },
+    "SECTION": {
+      "CONTACTS": "جهات الاتصال",
+      "CONVERSATIONS": "المحادثات",
+      "MESSAGES": "الرسائل",
+      "ARTICLES": "المقالات"
+    },
+    "VIEW_MORE": "عرض المزيد",
+    "LOAD_MORE": "تحميل المزيد",
+    "SEARCHING_DATA": "جارٍ البحث",
+    "LOADING_DATA": "جارٍ التحميل",
+    "EMPTY_STATE": "لا توجد نتائج في {item} لعبارة البحث '{query}'",
+    "EMPTY_STATE_FULL": "لا توجد نتائج لعبارة البحث '{query}'",
+    "PLACEHOLDER_KEYBINDING": "/ للبحث",
+    "INPUT_PLACEHOLDER": "اكتب 3 أحرف أو أكثر للبحث",
+    "RECENT_SEARCHES": "عمليات البحث الأخيرة",
+    "CLEAR_ALL": "مسح الكل",
+    "MOST_RECENT": "الأحدث",
+    "EMPTY_STATE_DEFAULT": "للحصول على نتائج أدق، ابحث برقم المحادثة أو البريد الإلكتروني أو رقم الهاتف أو نص الرسائل.",
+    "BOT_LABEL": "روبوت",
+    "READ_MORE": "قراءة المزيد",
+    "READ_LESS": "عرض أقل",
+    "WROTE": "كتب:",
+    "FROM": "من",
+    "EMAIL": "البريد الإلكتروني",
+    "EMAIL_SUBJECT": "الموضوع",
+    "PRIVATE": "ملاحظة داخلية",
+    "TRANSCRIPT": "نص المحادثة",
+    "CREATED_AT": "أُنشئت {time}",
+    "UPDATED_AT": "حُدّثت {time}",
+    "SORT_BY": {
+      "RELEVANCE": "الأكثر صلة"
+    },
+    "DATE_RANGE": {
+      "LAST_7_DAYS": "آخر 7 أيام",
+      "LAST_30_DAYS": "آخر 30 يوماً",
+      "LAST_60_DAYS": "آخر 60 يوماً",
+      "LAST_90_DAYS": "آخر 90 يوماً",
+      "CUSTOM_RANGE": "نطاق مخصص:",
+      "CREATED_BETWEEN": "أُنشئت بين",
+      "AND": "و",
+      "APPLY": "تطبيق",
+      "BEFORE_DATE": "قبل {date}",
+      "AFTER_DATE": "بعد {date}",
+      "TIME_RANGE": "تصفية حسب الوقت",
+      "CLEAR_FILTER": "مسح التصفية"
+    },
+    "FILTERS": {
+      "FILTER_MESSAGE": "تصفية الرسائل حسب:",
+      "FROM": "المرسل",
+      "IN": "صندوق الوارد",
+      "AGENTS": "الموظفون",
+      "CONTACTS": "جهات الاتصال",
+      "INBOXES": "صناديق الوارد",
+      "NO_AGENTS": "لا يوجد موظفون",
+      "NO_CONTACTS": "ابدأ البحث لعرض النتائج",
+      "NO_INBOXES": "لا توجد صناديق وارد"
+    }
+  }
+}

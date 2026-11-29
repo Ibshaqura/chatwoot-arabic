@@ -1,0 +1,52 @@
+{
+  "BULK_ACTION": {
+    "CONVERSATIONS_SELECTED": "تم تحديد {conversationCount}",
+    "NONE": "بدون",
+    "CLEAR_SELECTION": "إلغاء التحديد",
+    "ASSIGN_AGENT_CONFIRMATION_LABEL": "هل أنت متأكد من إسناد {n} محادثة إلى {agentName}؟ | هل أنت متأكد من إسناد {n} محادثات إلى {agentName}؟",
+    "UNASSIGN_AGENT_CONFIRMATION_LABEL": "هل أنت متأكد من إلغاء إسناد {n} محادثة؟ | هل أنت متأكد من إلغاء إسناد {n} محادثات؟",
+    "YES": "نعم",
+    "CANCEL": "إلغاء",
+    "SEARCH_INPUT_PLACEHOLDER": "بحث",
+    "ASSIGN_AGENT_TOOLTIP": "إسناد إلى موظف",
+    "ASSIGN_TEAM_TOOLTIP": "إسناد إلى فريق",
+    "ASSIGN_SUCCESFUL": "تم إسناد المحادثات بنجاح.",
+    "ASSIGN_FAILED": "تعذّر إسناد المحادثات. يُرجى المحاولة مرة أخرى.",
+    "RESOLVE_SUCCESFUL": "تم إغلاق المحادثات بنجاح.",
+    "RESOLVE_FAILED": "تعذّر إغلاق المحادثات. يُرجى المحاولة مرة أخرى.",
+    "ALL_CONVERSATIONS_SELECTED_ALERT": "تم تحديد المحادثات الظاهرة في هذه الصفحة فقط.",
+    "UPDATE": {
+      "CHANGE_STATUS": "تغيير الحالة",
+      "SNOOZE_UNTIL": "تأجيل",
+      "UPDATE_SUCCESFUL": "تم تحديث حالة المحادثات بنجاح.",
+      "UPDATE_FAILED": "تعذّر تحديث المحادثات. يُرجى المحاولة مرة أخرى."
+    },
+    "RESOLVE": {
+      "ALL_MISSING_ATTRIBUTES": "تعذّر إغلاق المحادثات لعدم تعبئة الحقول المطلوبة",
+      "PARTIAL_SUCCESS": "تم تخطي بعض المحادثات لأنها تحتاج إلى تعبئة حقول مطلوبة قبل إغلاقها"
+    },
+    "LABELS": {
+      "ASSIGN_LABELS": "إضافة وسوم",
+      "REMOVE_LABELS": "إزالة وسوم",
+      "ASSIGN_SELECTED_LABELS": "إضافة الوسوم المحددة",
+      "REMOVE_SELECTED_LABELS": "إزالة الوسوم المحددة",
+      "ASSIGN_SUCCESFUL": "تمت إضافة الوسوم بنجاح.",
+      "ASSIGN_FAILED": "تعذّرت إضافة الوسوم. يُرجى المحاولة مرة أخرى.",
+      "REMOVE_SUCCESFUL": "تمت إزالة الوسوم بنجاح.",
+      "REMOVE_FAILED": "تعذّرت إزالة الوسوم. يُرجى المحاولة مرة أخرى."
+    },
+    "TEAMS": {
+      "NONE": "بدون",
+      "ASSIGN_TEAM_CONFIRMATION_LABEL": "هل أنت متأكد من إسناد {n} محادثة إلى فريق {teamName}؟ | هل أنت متأكد من إسناد {n} محادثات إلى فريق {teamName}؟",
+      "UNASSIGN_TEAM_CONFIRMATION_LABEL": "هل أنت متأكد من إلغاء إسناد {n} محادثة من الفريق؟ | هل أنت متأكد من إلغاء إسناد {n} محادثات من الفريق؟",
+      "ASSIGN_SUCCESFUL": "تم الإسناد إلى الفريق بنجاح.",
+      "ASSIGN_FAILED": "تعذّر الإسناد إلى الفريق. يُرجى المحاولة مرة أخرى."
+    },
+    "MACROS": {
+      "EXECUTE_MACRO": "تنفيذ إجراء مجمّع",
+      "EXECUTE_CONFIRMATION_LABEL": "هل أنت متأكد من تنفيذ {macroName} على {n} محادثة؟ | هل أنت متأكد من تنفيذ {macroName} على {n} محادثات؟",
+      "QUEUED": "تمت جدولة الإجراء المجمّع لـ {count} محادثة. | تمت جدولة الإجراء المجمّع لـ {count} محادثات.",
+      "QUEUED_WITH_MISSING_ATTRIBUTES": "تمت جدولة الإجراء المجمّع لـ {count} محادثة. تنقصها حالياً حقول مطلوبة وقد تبقى مفتوحة. | تمت جدولة الإجراء المجمّع لـ {count} محادثات. تنقص إحداها على الأقل حقول مطلوبة وقد تبقى مفتوحة."
+    }
+  }
+}
