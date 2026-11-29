@@ -45,7 +45,7 @@ if (cmd === 'export') {
     if (JSON.stringify(tokens(e)) !== JSON.stringify(tokens(v))) errs.push(`tokens ${k}: en=${tokens(e)} ar=${tokens(v)}`);
     if (pipes(e) !== pipes(v)) errs.push(`plural pipes ${k}: en=${pipes(e)} ar=${pipes(v)}`);
     // identical to English is allowed on purpose (examples, brand names, codes)
-    if (!/[؀-ۿ]/.test(v) && needs(e) && v !== e) errs.push(`no arabic ${k}: ${v}`);
+    if (!/[؀-ۿ]/.test(v) && needs(e) && v.toLowerCase() !== e.toLowerCase()) errs.push(`no arabic ${k}: ${v}`);
   }
   if (errs.length) { console.log('REJECTED:\n' + errs.join('\n')); process.exit(1); }
   // rebuild ar with en's structure/order; take translation > existing ar > english

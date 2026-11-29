@@ -1,197 +1,197 @@
 {
   "CONTACT_PANEL": {
-    "NOT_AVAILABLE": "غير متاح",
-    "EMAIL_ADDRESS": "عنوان البريد الإلكتروني",
+    "NOT_AVAILABLE": "غير متوفر",
+    "EMAIL_ADDRESS": "البريد الإلكتروني",
     "PHONE_NUMBER": "رقم الهاتف",
-    "WHATSAPP_USERNAME": "اسم مستخدم الواتساب",
-    "IDENTIFIER": "المعرف",
-    "COPY_SUCCESSFUL": "تم النسخ إلى الحافظة بنجاح",
-    "COMPANY": "المنشأة",
-    "LOCATION": "الموقع الجغرافي",
+    "WHATSAPP_USERNAME": "اسم المستخدم في واتساب",
+    "IDENTIFIER": "المعرّف",
+    "COPY_SUCCESSFUL": "تم النسخ",
+    "COMPANY": "الشركة",
+    "LOCATION": "الموقع",
     "BROWSER_LANGUAGE": "لغة المتصفح",
     "CONVERSATION_TITLE": "تفاصيل المحادثة",
-    "VIEW_PROFILE": "عرض الملف الشخصي",
+    "VIEW_PROFILE": "عرض الملف",
     "BROWSER": "المتصفح",
     "OS": "نظام التشغيل",
-    "INITIATED_FROM": "تم البدء من",
-    "INITIATED_AT": "تم البدء في",
+    "INITIATED_FROM": "بدأت من",
+    "INITIATED_AT": "بدأت في",
     "IP_ADDRESS": "عنوان IP",
-    "CREATED_AT_LABEL": "تم إنشاؤها",
+    "CREATED_AT_LABEL": "تاريخ الإنشاء",
     "NEW_MESSAGE": "رسالة جديدة",
-    "CALL": "Call",
-    "CALL_INITIATED": "جار الاتصال بجهة الاتصال…",
-    "CALL_FAILED": "تعذر بدء المكالمة. الرجاء المحاولة مرة أخرى.",
-    "WHATSAPP_CALL_PERMISSION_REQUESTED": "أرسل طلب إذن مكالمة إلى جهة الاتصال. حاول مرة أخرى بمجرد قبولها.",
-    "WHATSAPP_CALL_PERMISSION_PENDING": "تم إرسال طلب إذن المكالمة مؤخرًا. حاول مرة أخرى بمجرد قبول جهة الاتصال.",
-    "CLICK_TO_EDIT": "Click to edit",
+    "CALL": "اتصال",
+    "CALL_INITIATED": "جارٍ الاتصال بجهة الاتصال…",
+    "CALL_FAILED": "تعذّر بدء المكالمة. يُرجى المحاولة مرة أخرى.",
+    "WHATSAPP_CALL_PERMISSION_REQUESTED": "تم إرسال طلب إذن بالاتصال إلى العميل. حاول مرة أخرى بعد موافقته.",
+    "WHATSAPP_CALL_PERMISSION_PENDING": "تم إرسال طلب إذن بالاتصال مؤخراً. حاول مرة أخرى بعد موافقة العميل.",
+    "CLICK_TO_EDIT": "اضغط للتعديل",
     "VOICE_INBOX_PICKER": {
-      "TITLE": "Choose a voice inbox"
+      "TITLE": "اختر صندوق وارد للمكالمات"
     },
     "CONVERSATIONS": {
-      "NO_RECORDS_FOUND": "لا توجد محادثات سابقة مرتبطة بجهة الاتصال هذه.",
+      "NO_RECORDS_FOUND": "لا توجد محادثات سابقة مع جهة الاتصال هذه.",
       "TITLE": "المحادثات السابقة",
-      "VIEW_ALL": "عرض جميع المحادثات"
+      "VIEW_ALL": "عرض كل المحادثات"
     },
     "LABELS": {
       "CONTACT": {
-        "TITLE": "تصنفيات جهات الاتصال",
-        "ERROR": "تعذر تحديث التصنيفات"
+        "TITLE": "وسوم جهة الاتصال",
+        "ERROR": "تعذّر تحديث الوسوم"
       },
       "CONVERSATION": {
         "TITLE": "وسوم المحادثة",
-        "ADD_BUTTON": "اضافة تصنيف جديد"
+        "ADD_BUTTON": "إضافة وسوم"
       },
       "LABEL_SELECT": {
-        "TITLE": "اضافة تصنيف جديد",
-        "PLACEHOLDER": "ابحث عن تصنيفات",
-        "NO_RESULT": "لم يتم العثور على تصنيفات",
-        "CREATE_LABEL": "إنشاء تسمية جديدة"
+        "TITLE": "إضافة وسوم",
+        "PLACEHOLDER": "ابحث في الوسوم",
+        "NO_RESULT": "لا توجد وسوم",
+        "CREATE_LABEL": "إنشاء وسم جديد"
       }
     },
     "MERGE_CONTACT": "دمج جهة الاتصال",
-    "CONTACT_ACTIONS": "إجراءات جهات الاتصال",
-    "MUTE_CONTACT": "احجب جهة الاتصال",
-    "UNMUTE_CONTACT": "إلغاء حجب جهة الاتصال",
-    "MUTED_SUCCESS": "تم حظر جهة الاتصال هذه بنجاح، لن يتم إعلامك بأي محادثات في المستقبل.",
-    "UNMUTED_SUCCESS": "تم إلغاء حجب جهة الاتصال بنجاح.",
-    "SEND_TRANSCRIPT": "إرسال النص",
+    "CONTACT_ACTIONS": "إجراءات جهة الاتصال",
+    "MUTE_CONTACT": "حظر جهة الاتصال",
+    "UNMUTE_CONTACT": "إلغاء حظر جهة الاتصال",
+    "MUTED_SUCCESS": "تم حظر جهة الاتصال بنجاح، ولن تتلقى إشعارات بمحادثاتها القادمة.",
+    "UNMUTED_SUCCESS": "تم إلغاء حظر جهة الاتصال بنجاح.",
+    "SEND_TRANSCRIPT": "إرسال نص المحادثة",
     "EDIT_LABEL": "تعديل",
     "SIDEBAR_SECTIONS": {
-      "CUSTOM_ATTRIBUTES": "سمات مخصصة",
-      "CONTACT_LABELS": "تصنفيات جهات الاتصال",
+      "CUSTOM_ATTRIBUTES": "الحقول المخصصة",
+      "CONTACT_LABELS": "وسوم جهة الاتصال",
       "PREVIOUS_CONVERSATIONS": "المحادثات السابقة",
-      "NO_RECORDS_FOUND": "لم يتم العثور على سمات"
+      "NO_RECORDS_FOUND": "لا توجد حقول"
     }
   },
   "EDIT_CONTACT": {
     "BUTTON_LABEL": "تعديل جهة الاتصال",
     "TITLE": "تعديل جهة الاتصال",
-    "DESC": "تعديل تفاصيل جهة الاتصال"
+    "DESC": "تعديل بيانات جهة الاتصال"
   },
   "DELETE_CONTACT": {
     "BUTTON_LABEL": "حذف جهة الاتصال",
     "TITLE": "حذف جهة الاتصال",
-    "DESC": "حذف تفاصيل جهة الاتصال",
+    "DESC": "حذف بيانات جهة الاتصال",
     "CONFIRM": {
       "TITLE": "تأكيد الحذف",
-      "MESSAGE": "هل أنت متأكد من الحذف ",
+      "MESSAGE": "هل أنت متأكد من حذف ",
       "YES": "نعم، احذف",
-      "NO": "لا، احتفظ"
+      "NO": "لا، أبقِها"
     },
     "API": {
       "SUCCESS_MESSAGE": "تم حذف جهة الاتصال بنجاح",
-      "ERROR_MESSAGE": "تعذر حذف جهة الاتصال. يرجى المحاولة مرة أخرى لاحقاً."
+      "ERROR_MESSAGE": "تعذّر حذف جهة الاتصال. يُرجى المحاولة لاحقاً."
     }
   },
   "CONTACT_FORM": {
     "FORM": {
-      "SUBMIT": "إرسال",
+      "SUBMIT": "حفظ",
       "CANCEL": "إلغاء",
       "AVATAR": {
-        "LABEL": "صورة الرمزية"
+        "LABEL": "صورة جهة الاتصال"
       },
       "NAME": {
         "PLACEHOLDER": "أدخل الاسم الكامل لجهة الاتصال",
         "LABEL": "الاسم الكامل"
       },
       "BIO": {
-        "PLACEHOLDER": "أدخل البيانات الشخصية لجهة الاتصال",
-        "LABEL": "البيانات الشخصية"
+        "PLACEHOLDER": "أدخل نبذة عن جهة الاتصال",
+        "LABEL": "نبذة"
       },
       "EMAIL_ADDRESS": {
-        "PLACEHOLDER": "أدخل عنوان البريد الإلكتروني الخاص بجهة الاتصال",
-        "LABEL": "عنوان البريد الإلكتروني",
-        "DUPLICATE": "عنوان البريد الإلكتروني هذا مستخدم من قبل جهة اتصال أخرى.",
-        "ERROR": "الرجاء إدخال عنوان بريد إلكتروني صحيح."
+        "PLACEHOLDER": "أدخل البريد الإلكتروني لجهة الاتصال",
+        "LABEL": "البريد الإلكتروني",
+        "DUPLICATE": "هذا البريد الإلكتروني مستخدم لجهة اتصال أخرى.",
+        "ERROR": "يُرجى إدخال بريد إلكتروني صالح."
       },
       "PHONE_NUMBER": {
-        "PLACEHOLDER": "أدخل رقم الهاتف الخاص بجهة الاتصال",
+        "PLACEHOLDER": "أدخل رقم هاتف جهة الاتصال",
         "LABEL": "رقم الهاتف",
-        "HELP": "يجب ان يحتوى رقم الهاتف على كود الدولة تسبقها علامة +\nمثال: +20101243567.",
-        "ERROR": "يجب ان تكون خانة رقم الهاتف إما فارغة او مكتملة مع رمز الدولة",
-        "DIAL_CODE_ERROR": "الرجاء تحديد رمز الاتصال من القائمة",
+        "HELP": "يجب أن يكون رقم الهاتف بالصيغة الدولية E.164، مثال: +1415555555 [+][رمز الدولة][رمز المنطقة][الرقم المحلي]. يمكنك اختيار رمز الدولة من القائمة.",
+        "ERROR": "يجب أن يكون رقم الهاتف فارغاً أو بالصيغة الدولية E.164",
+        "DIAL_CODE_ERROR": "يُرجى اختيار رمز الدولة من القائمة",
         "DUPLICATE": "رقم الهاتف هذا مستخدم لجهة اتصال أخرى."
       },
       "LOCATION": {
-        "PLACEHOLDER": "أدخل الموقع الجغرافي لجهة الاتصال",
-        "LABEL": "الموقع الجغرافي"
+        "PLACEHOLDER": "أدخل موقع جهة الاتصال",
+        "LABEL": "الموقع"
       },
       "COMPANY_NAME": {
         "PLACEHOLDER": "أدخل اسم الشركة",
         "LABEL": "اسم الشركة"
       },
       "COUNTRY": {
-        "PLACEHOLDER": "إدخال اسم الدولة",
-        "LABEL": "اسم الدولة",
+        "PLACEHOLDER": "أدخل اسم الدولة",
+        "LABEL": "الدولة",
         "SELECT_PLACEHOLDER": "اختر",
-        "REMOVE": "حذف",
-        "SELECT_COUNTRY": "أختر الدولة"
+        "REMOVE": "إزالة",
+        "SELECT_COUNTRY": "اختر الدولة"
       },
       "CITY": {
-        "PLACEHOLDER": "إدخال اسم المدينة",
-        "LABEL": "اسم المدينة"
+        "PLACEHOLDER": "أدخل اسم المدينة",
+        "LABEL": "المدينة"
       },
       "SOCIAL_PROFILES": {
         "FACEBOOK": {
-          "PLACEHOLDER": "أدخل اسم مستخدم فيسبوك",
+          "PLACEHOLDER": "أدخل اسم المستخدم في فيسبوك",
           "LABEL": "فيسبوك"
         },
         "TWITTER": {
-          "PLACEHOLDER": "أدخل اسم مستخدم تويتر",
-          "LABEL": "تويتر"
+          "PLACEHOLDER": "أدخل اسم المستخدم في X",
+          "LABEL": "X (تويتر)"
         },
         "LINKEDIN": {
-          "PLACEHOLDER": "أدخل اسم مستخدم Linkedin",
-          "LABEL": "LinkedIn"
+          "PLACEHOLDER": "أدخل اسم المستخدم في لينكدإن",
+          "LABEL": "لينكدإن"
         },
         "GITHUB": {
-          "PLACEHOLDER": "أدخل اسم المستخدم في Github",
-          "LABEL": "Github"
+          "PLACEHOLDER": "أدخل اسم المستخدم في GitHub",
+          "LABEL": "GitHub"
         }
       }
     },
     "DELETE_AVATAR": {
       "API": {
-        "SUCCESS_MESSAGE": "تم حذف الصورة الرمزية لجهة الاتصال بنجاح",
-        "ERROR_MESSAGE": "تعذر حذف الصورة الرمزية لجهة الإتصال. الرجاء المحاولة مرة أخرى لاحقاً."
+        "SUCCESS_MESSAGE": "تم حذف صورة جهة الاتصال بنجاح",
+        "ERROR_MESSAGE": "تعذّر حذف صورة جهة الاتصال. يُرجى المحاولة لاحقاً."
       }
     },
     "SUCCESS_MESSAGE": "تم حفظ جهة الاتصال بنجاح",
-    "ERROR_MESSAGE": "حدث خطأ، الرجاء المحاولة مرة أخرى"
+    "ERROR_MESSAGE": "حدث خطأ، يُرجى المحاولة مرة أخرى"
   },
   "NEW_CONVERSATION": {
-    "BUTTON_LABEL": "إبدأ محادثة",
+    "BUTTON_LABEL": "بدء محادثة",
     "TITLE": "محادثة جديدة",
-    "DESC": "بدء محادثة جديدة بإرسال رسالة جديدة.",
-    "NO_INBOX": "تعذر العثور على صندوق الوارد لبدء محادثة جديدة مع جهة الاتصال هذه.",
+    "DESC": "ابدأ محادثة جديدة بإرسال رسالة.",
+    "NO_INBOX": "لم يتم العثور على صندوق وارد لبدء محادثة جديدة مع جهة الاتصال هذه.",
     "FORM": {
       "TO": {
         "LABEL": "إلى"
       },
       "INBOX": {
-        "LABEL": "صندوق الوارد",
-        "PLACEHOLDER": "اختيار مصدر البريد الوارد",
-        "ERROR": "حدد صندوق الوارد"
+        "LABEL": "عبر صندوق الوارد",
+        "PLACEHOLDER": "اختر صندوق الوارد",
+        "ERROR": "اختر صندوق وارد"
       },
       "SUBJECT": {
         "LABEL": "الموضوع",
         "PLACEHOLDER": "الموضوع",
-        "ERROR": "الموضوع لا يمكن أن يكون فارغاً"
+        "ERROR": "لا يمكن ترك الموضوع فارغاً"
       },
       "MESSAGE": {
-        "LABEL": "رسالة",
+        "LABEL": "الرسالة",
         "PLACEHOLDER": "اكتب رسالتك هنا",
-        "ERROR": "لا يمكن أن تكون الرسالة فارغة"
+        "ERROR": "لا يمكن ترك الرسالة فارغة"
       },
       "ATTACHMENTS": {
-        "SELECT": "اختر الملفات",
-        "HELP_TEXT": "قم بسحب وإسقاط الملفات هنا أو اختر ملفات لإرفاقها"
+        "SELECT": "اختر ملفات",
+        "HELP_TEXT": "اسحب الملفات وأفلتها هنا أو اخترها لإرفاقها"
       },
       "SUBMIT": "إرسال الرسالة",
       "CANCEL": "إلغاء",
       "SUCCESS_MESSAGE": "تم إرسال الرسالة!",
       "GO_TO_CONVERSATION": "عرض",
-      "ERROR_MESSAGE": "تعذر الإرسال! حاول مرة أخرى"
+      "ERROR_MESSAGE": "تعذّر الإرسال! يُرجى المحاولة مرة أخرى"
     }
   },
   "CONTACTS_PAGE": {
@@ -202,142 +202,142 @@
     }
   },
   "CUSTOM_ATTRIBUTES": {
-    "BUTTON": "إضافة سمة خاصة",
-    "COPY_SUCCESSFUL": "تم النسخ إلى الحافظة بنجاح",
-    "SHOW_MORE": "إظهار كافة السمات",
-    "SHOW_LESS": "عرض سمات أقل",
+    "BUTTON": "إضافة حقل مخصص",
+    "COPY_SUCCESSFUL": "تم النسخ",
+    "SHOW_MORE": "عرض كل الحقول",
+    "SHOW_LESS": "عرض حقول أقل",
     "ACTIONS": {
-      "COPY": "نسخ السمة",
-      "DELETE": "حذف السمة",
-      "EDIT": "تعديل السمة"
+      "COPY": "نسخ الحقل",
+      "DELETE": "حذف الحقل",
+      "EDIT": "تعديل الحقل"
     },
     "ADD": {
-      "TITLE": "إنشاء سمة خاصة",
-      "DESC": "أضف معلومات مخصصة إلى جهة الاتصال هذه."
+      "TITLE": "إنشاء حقل مخصص",
+      "DESC": "أضف معلومات مخصصة لجهة الاتصال هذه."
     },
     "FORM": {
-      "CREATE": "أضف سمة",
+      "CREATE": "إضافة الحقل",
       "CANCEL": "إلغاء",
       "NAME": {
-        "LABEL": "اسم الصفة الخاصة",
-        "PLACEHOLDER": "مثال: shopify id",
-        "ERROR": "اسم الصفة المخصصة غير صالح"
+        "LABEL": "اسم الحقل المخصص",
+        "PLACEHOLDER": "مثال: رقم العميل",
+        "ERROR": "اسم الحقل المخصص غير صالح"
       },
       "VALUE": {
-        "LABEL": "قيمة السمة",
-        "PLACEHOLDER": "مثلاً: 11901 "
+        "LABEL": "قيمة الحقل",
+        "PLACEHOLDER": "مثال: 11901 "
       },
       "ADD": {
-        "TITLE": "إنشاء صفة جديدة ",
-        "SUCCESS": "تمت إضافة الصفة بنجاح",
-        "ERROR": "غير قادر على إضافة الصفة. الرجاء المحاولة مرة أخرى لاحقاً"
+        "TITLE": "إنشاء حقل جديد ",
+        "SUCCESS": "تمت إضافة الحقل بنجاح",
+        "ERROR": "تعذّرت إضافة الحقل. يُرجى المحاولة لاحقاً"
       },
       "UPDATE": {
-        "SUCCESS": "تم تحديث الصفة المخصصة بنجاح",
-        "ERROR": "غير قادر على تحديث الصفة. الرجاء المحاولة مرة أخرى لاحقاً"
+        "SUCCESS": "تم تحديث الحقل بنجاح",
+        "ERROR": "تعذّر تحديث الحقل. يُرجى المحاولة لاحقاً"
       },
       "DELETE": {
-        "SUCCESS": "تم حذف الصفة المخصصة بنجاح",
-        "ERROR": "غير قادر على حذف الصفة. الرجاء المحاولة مرة أخرى لاحقاً"
+        "SUCCESS": "تم حذف الحقل بنجاح",
+        "ERROR": "تعذّر حذف الحقل. يُرجى المحاولة لاحقاً"
       },
       "ATTRIBUTE_SELECT": {
-        "TITLE": "أضف صفة",
-        "PLACEHOLDER": "البحث عن صفات",
-        "NO_RESULT": "لم يتم العثور على سمات"
+        "TITLE": "إضافة حقول",
+        "PLACEHOLDER": "ابحث في الحقول",
+        "NO_RESULT": "لا توجد حقول"
       },
       "ATTRIBUTE_TYPE": {
         "LIST": {
-          "PLACEHOLDER": "اختر قيمة",
-          "SEARCH_INPUT_PLACEHOLDER": "البحث عن قيمة",
-          "NO_RESULT": "لم يتم العثور على النتائج"
+          "PLACEHOLDER": "اختر القيمة",
+          "SEARCH_INPUT_PLACEHOLDER": "ابحث عن قيمة",
+          "NO_RESULT": "لا توجد نتائج"
         }
       }
     },
     "VALIDATIONS": {
-      "REQUIRED": "القيمة الصالحة مطلوبة",
-      "INVALID_URL": "عنوان الرابط غير صالح",
-      "INVALID_INPUT": "مدخلات غير صالح"
+      "REQUIRED": "يجب إدخال قيمة صالحة",
+      "INVALID_URL": "رابط غير صالح",
+      "INVALID_INPUT": "قيمة غير صالحة"
     }
   },
   "MERGE_CONTACTS": {
-    "TITLE": "دمج جهة الاتصال",
-    "DESCRIPTION": "دمج جهات الاتصال للجمع بين ملفّين شخصيين في واحد، بما في ذلك جميع السمات والمحادثات. في حالة التعارض، تكون لخصائص جهة الاتصال الرئيسية الأسبقية.",
+    "TITLE": "دمج جهات الاتصال",
+    "DESCRIPTION": "ادمج جهتي اتصال في ملف واحد مع جميع حقولهما ومحادثاتهما. عند التعارض، تُعتمد حقول جهة الاتصال الأساسية.",
     "PRIMARY": {
-      "TITLE": "جهة الاتصال الرئيسية",
-      "HELP_LABEL": "ليتم حذفها"
+      "TITLE": "جهة الاتصال الأساسية",
+      "HELP_LABEL": "سيتم حذفها"
     },
     "PARENT": {
-      "TITLE": "دمج جهة الإتصال",
-      "PLACEHOLDER": "بحث عن جهات الاتصال",
-      "HELP_LABEL": "سيتم الاحتفاظ بها"
+      "TITLE": "جهة الاتصال المراد الدمج معها",
+      "PLACEHOLDER": "ابحث عن جهة اتصال",
+      "HELP_LABEL": "سيتم الإبقاء عليها"
     },
     "SUMMARY": {
-      "TITLE": "ملخص",
+      "TITLE": "الملخص",
       "DELETE_WARNING": "سيتم حذف جهة الاتصال <strong>{primaryContactName}</strong>.",
-      "ATTRIBUTE_WARNING": "سيتم نسخ تفاصيل الاتصال من <strong>{primaryContactName}</strong> إلى <strong>{parentContactName}</strong>."
+      "ATTRIBUTE_WARNING": "سيتم نسخ بيانات <strong>{primaryContactName}</strong> إلى <strong>{parentContactName}</strong>."
     },
     "SEARCH": {
-      "ERROR_MESSAGE": "Something went wrong. Please try again later."
+      "ERROR_MESSAGE": "حدث خطأ ما. يُرجى المحاولة لاحقاً."
     },
     "FORM": {
       "SUBMIT": " دمج جهات الاتصال",
       "CANCEL": "إلغاء",
       "CHILD_CONTACT": {
-        "ERROR": "حدد جهة اتصال فرعية للدمج"
+        "ERROR": "اختر جهة الاتصال المراد دمجها"
       },
       "SUCCESS_MESSAGE": "تم دمج جهة الاتصال بنجاح",
-      "ERROR_MESSAGE": "تعذر دمج جهات الاتصال ، حاول مرة أخرى!"
+      "ERROR_MESSAGE": "تعذّر دمج جهات الاتصال، يُرجى المحاولة مرة أخرى!"
     },
     "DROPDOWN_ITEM": {
-      "ID": "(ID: {identifier})"
+      "ID": "(المعرّف: {identifier})"
     }
   },
   "CONTACTS_LAYOUT": {
     "HEADER": {
       "TITLE": "جهات الاتصال",
-      "SEARCH_TITLE": "Search contacts",
-      "ACTIVE_TITLE": "Active contacts",
-      "SEARCH_PLACEHOLDER": "Search...",
-      "MESSAGE_BUTTON": "رسالة",
-      "SEND_MESSAGE": "إرسال الرسالة",
-      "BLOCK_CONTACT": "Block contact",
-      "UNBLOCK_CONTACT": "Unblock contact",
+      "SEARCH_TITLE": "البحث في جهات الاتصال",
+      "ACTIVE_TITLE": "جهات الاتصال النشطة",
+      "SEARCH_PLACEHOLDER": "بحث...",
+      "MESSAGE_BUTTON": "مراسلة",
+      "SEND_MESSAGE": "إرسال رسالة",
+      "BLOCK_CONTACT": "حظر جهة الاتصال",
+      "UNBLOCK_CONTACT": "إلغاء حظر جهة الاتصال",
       "BREADCRUMB": {
         "CONTACTS": "جهات الاتصال"
       },
       "ACTIONS": {
         "CONTACT_CREATION": {
-          "ADD_CONTACT": "Add contact",
-          "EXPORT_CONTACT": "Export contacts",
-          "IMPORT_CONTACT": "Import contacts",
-          "SAVE_CONTACT": "Save contact",
-          "EMAIL_ADDRESS_DUPLICATE": "عنوان البريد الإلكتروني هذا مستخدم من قبل جهة اتصال أخرى.",
+          "ADD_CONTACT": "إضافة جهة اتصال",
+          "EXPORT_CONTACT": "تصدير جهات الاتصال",
+          "IMPORT_CONTACT": "استيراد جهات الاتصال",
+          "SAVE_CONTACT": "حفظ جهة الاتصال",
+          "EMAIL_ADDRESS_DUPLICATE": "هذا البريد الإلكتروني مستخدم لجهة اتصال أخرى.",
           "PHONE_NUMBER_DUPLICATE": "رقم الهاتف هذا مستخدم لجهة اتصال أخرى.",
           "SUCCESS_MESSAGE": "تم حفظ جهة الاتصال بنجاح",
-          "ERROR_MESSAGE": "Unable to save contact. Please try again later."
+          "ERROR_MESSAGE": "تعذّر حفظ جهة الاتصال. يُرجى المحاولة لاحقاً."
         },
-        "BLOCK_SUCCESS_MESSAGE": "This contact is blocked successfully",
-        "BLOCK_ERROR_MESSAGE": "Unable to block contact. Please try again later.",
-        "UNBLOCK_SUCCESS_MESSAGE": "تم إلغاء حجب جهة الاتصال بنجاح",
-        "UNBLOCK_ERROR_MESSAGE": "Unable to unblock contact. Please try again later.",
+        "BLOCK_SUCCESS_MESSAGE": "تم حظر جهة الاتصال بنجاح",
+        "BLOCK_ERROR_MESSAGE": "تعذّر حظر جهة الاتصال. يُرجى المحاولة لاحقاً.",
+        "UNBLOCK_SUCCESS_MESSAGE": "تم إلغاء حظر جهة الاتصال بنجاح",
+        "UNBLOCK_ERROR_MESSAGE": "تعذّر إلغاء حظر جهة الاتصال. يُرجى المحاولة لاحقاً.",
         "SORT_BY": {
-          "LABEL": "ترتيب حسب",
+          "LABEL": "الترتيب حسب",
           "OPTIONS": {
             "NAME": "الاسم",
             "EMAIL": "البريد الإلكتروني",
             "PHONE_NUMBER": "رقم الهاتف",
-            "COMPANY": "المنشأة",
+            "COMPANY": "الشركة",
             "COUNTRY": "الدولة",
             "CITY": "المدينة",
             "LAST_ACTIVITY": "آخر نشاط",
-            "CREATED_AT": "تم إنشاؤها في"
+            "CREATED_AT": "تاريخ الإنشاء"
           }
         },
         "ORDER": {
-          "LABEL": "Ordering",
+          "LABEL": "الترتيب",
           "OPTIONS": {
-            "ASCENDING": "Ascending",
-            "DESCENDING": "Descending"
+            "ASCENDING": "تصاعدي",
+            "DESCENDING": "تنازلي"
           }
         },
         "FILTERS": {
@@ -345,313 +345,313 @@
             "TITLE": "هل تريد حفظ هذه التصفية؟",
             "CONFIRM": "حفظ التصفية",
             "LABEL": "الاسم",
-            "PLACEHOLDER": "Enter the name of the filter",
-            "ERROR": "Enter a valid name",
-            "SUCCESS_MESSAGE": "Filter saved successfully",
-            "ERROR_MESSAGE": "Unable to save filter. Please try again later."
+            "PLACEHOLDER": "أدخل اسم التصفية",
+            "ERROR": "أدخل اسماً صالحاً",
+            "SUCCESS_MESSAGE": "تم حفظ التصفية بنجاح",
+            "ERROR_MESSAGE": "تعذّر حفظ التصفية. يُرجى المحاولة لاحقاً."
           },
           "DELETE_SEGMENT": {
             "TITLE": "تأكيد الحذف",
-            "DESCRIPTION": "Are you sure you want to delete this filter?",
+            "DESCRIPTION": "هل أنت متأكد من حذف هذه التصفية؟",
             "CONFIRM": "نعم، احذف",
             "CANCEL": "لا، إلغاء",
-            "SUCCESS_MESSAGE": "Filter deleted successfully",
-            "ERROR_MESSAGE": "Unable to delete filter. Please try again later."
+            "SUCCESS_MESSAGE": "تم حذف التصفية بنجاح",
+            "ERROR_MESSAGE": "تعذّر حذف التصفية. يُرجى المحاولة لاحقاً."
           }
         }
       }
     },
     "PAGINATION_FOOTER": {
-      "SHOWING": "Showing {startItem} - {endItem} of {totalItems} contacts"
+      "SHOWING": "عرض {startItem} - {endItem} من أصل {totalItems} جهة اتصال | عرض {startItem} - {endItem} من أصل {totalItems} جهة اتصال"
     },
     "FILTER": {
       "NAME": "الاسم",
       "EMAIL": "البريد الإلكتروني",
       "PHONE_NUMBER": "رقم الهاتف",
-      "IDENTIFIER": "المعرف",
+      "IDENTIFIER": "المعرّف",
       "COUNTRY": "الدولة",
       "CITY": "المدينة",
-      "COMPANY": "المنشأة",
-      "CREATED_AT": "تم إنشاؤها في",
+      "COMPANY": "الشركة",
+      "CREATED_AT": "تاريخ الإنشاء",
       "LAST_ACTIVITY": "آخر نشاط",
-      "REFERER_LINK": "رابط المرجع",
+      "REFERER_LINK": "رابط الإحالة",
       "BLOCKED": "محظور",
-      "BLOCKED_TRUE": "صحيح",
-      "BLOCKED_FALSE": "خاطئ",
+      "BLOCKED_TRUE": "نعم",
+      "BLOCKED_FALSE": "لا",
       "BUTTONS": {
-        "CLEAR_FILTERS": "مسح التصفيات",
-        "UPDATE_SEGMENT": "Update segment",
-        "APPLY_FILTERS": "تطبيق التصفيات",
-        "ADD_FILTER": "إضافة تصفية"
+        "CLEAR_FILTERS": "مسح عوامل التصفية",
+        "UPDATE_SEGMENT": "تحديث الشريحة",
+        "APPLY_FILTERS": "تطبيق التصفية",
+        "ADD_FILTER": "إضافة عامل تصفية"
       },
       "TITLE": "تصفية جهات الاتصال",
-      "EDIT_SEGMENT": "تحرير الجزء",
-      "INVALID_SEGMENT": "This segment has an invalid filter. Edit the segment to fix it.",
-      "LOAD_ERROR": "Could not load filtered contacts. Try again.",
+      "EDIT_SEGMENT": "تعديل الشريحة",
+      "INVALID_SEGMENT": "تحتوي هذه الشريحة على عامل تصفية غير صالح. عدّل الشريحة لإصلاحه.",
+      "LOAD_ERROR": "تعذّر تحميل جهات الاتصال المصفّاة. يُرجى المحاولة مرة أخرى.",
       "SEGMENT": {
-        "LABEL": "Segment name",
-        "INPUT_PLACEHOLDER": "Enter the name of the segment"
+        "LABEL": "اسم الشريحة",
+        "INPUT_PLACEHOLDER": "أدخل اسم الشريحة"
       },
       "ACTIVE_FILTERS": {
-        "MORE_FILTERS": "+ {count} more filters",
-        "CLEAR_FILTERS": "مسح التصفيات"
+        "MORE_FILTERS": "+ {count} عوامل تصفية أخرى",
+        "CLEAR_FILTERS": "مسح عوامل التصفية"
       }
     },
     "CARD": {
-      "OF": "of",
+      "OF": "من",
       "VIEW_DETAILS": "عرض التفاصيل",
       "EDIT_DETAILS_FORM": {
-        "TITLE": "تعديل تفاصيل جهة الاتصال",
+        "TITLE": "تعديل بيانات جهة الاتصال",
         "FORM": {
           "FIRST_NAME": {
-            "PLACEHOLDER": "Enter the first name"
+            "PLACEHOLDER": "أدخل الاسم الأول"
           },
           "LAST_NAME": {
-            "PLACEHOLDER": "Enter the last name"
+            "PLACEHOLDER": "أدخل اسم العائلة"
           },
           "EMAIL_ADDRESS": {
-            "PLACEHOLDER": "Enter the email address",
-            "DUPLICATE": "عنوان البريد الإلكتروني هذا مستخدم من قبل جهة اتصال أخرى."
+            "PLACEHOLDER": "أدخل البريد الإلكتروني",
+            "DUPLICATE": "هذا البريد الإلكتروني مستخدم لجهة اتصال أخرى."
           },
           "PHONE_NUMBER": {
-            "PLACEHOLDER": "Enter the phone number",
+            "PLACEHOLDER": "أدخل رقم الهاتف",
             "DUPLICATE": "رقم الهاتف هذا مستخدم لجهة اتصال أخرى."
           },
           "CITY": {
-            "PLACEHOLDER": "إدخال اسم المدينة"
+            "PLACEHOLDER": "أدخل اسم المدينة"
           },
           "COUNTRY": {
-            "PLACEHOLDER": "Select country"
+            "PLACEHOLDER": "اختر الدولة"
           },
           "BIO": {
-            "PLACEHOLDER": "Enter the bio"
+            "PLACEHOLDER": "أدخل نبذة"
           },
           "COMPANY_NAME": {
             "PLACEHOLDER": "أدخل اسم الشركة"
           }
         },
-        "UPDATE_BUTTON": "Update contact",
-        "SUCCESS_MESSAGE": "Contact updated successfully",
-        "ERROR_MESSAGE": "Unable to update contact. Please try again later."
+        "UPDATE_BUTTON": "تحديث جهة الاتصال",
+        "SUCCESS_MESSAGE": "تم تحديث جهة الاتصال بنجاح",
+        "ERROR_MESSAGE": "تعذّر تحديث جهة الاتصال. يُرجى المحاولة لاحقاً."
       },
       "SOCIAL_MEDIA": {
-        "TITLE": "Edit social links",
+        "TITLE": "تعديل روابط التواصل الاجتماعي",
         "FORM": {
           "FACEBOOK": {
-            "PLACEHOLDER": "Add Facebook"
+            "PLACEHOLDER": "أضف فيسبوك"
           },
           "GITHUB": {
-            "PLACEHOLDER": "Add Github"
+            "PLACEHOLDER": "أضف GitHub"
           },
           "INSTAGRAM": {
-            "PLACEHOLDER": "Add Instagram"
+            "PLACEHOLDER": "أضف إنستغرام"
           },
           "WHATSAPP": {
-            "PLACEHOLDER": "إضافة واتساب"
+            "PLACEHOLDER": "أضف واتساب"
           },
           "TELEGRAM": {
-            "PLACEHOLDER": "Add Telegram"
+            "PLACEHOLDER": "أضف تيليغرام"
           },
           "TIKTOK": {
-            "PLACEHOLDER": "إضافة TikTok"
+            "PLACEHOLDER": "أضف تيك توك"
           },
           "LINKEDIN": {
-            "PLACEHOLDER": "Add LinkedIn"
+            "PLACEHOLDER": "أضف لينكدإن"
           },
           "TWITTER": {
-            "PLACEHOLDER": "Add Twitter"
+            "PLACEHOLDER": "أضف X (تويتر)"
           }
         }
       },
       "DELETE_CONTACT": {
-        "MESSAGE": "This action is permanent and irreversible.",
-        "BUTTON": "Delete now"
+        "MESSAGE": "هذا الإجراء نهائي ولا يمكن التراجع عنه.",
+        "BUTTON": "احذف الآن"
       }
     },
     "DETAILS": {
-      "CREATED_AT": "Created {date}",
-      "LAST_ACTIVITY": "Last active {date}",
-      "DELETE_CONTACT_DESCRIPTION": "Permanently delete this contact. This action is irreversible",
+      "CREATED_AT": "أُنشئت {date}",
+      "LAST_ACTIVITY": "آخر نشاط {date}",
+      "DELETE_CONTACT_DESCRIPTION": "حذف جهة الاتصال هذه نهائياً. لا يمكن التراجع عن هذا الإجراء",
       "DELETE_CONTACT": "حذف جهة الاتصال",
       "DELETE_DIALOG": {
         "TITLE": "تأكيد الحذف",
-        "DESCRIPTION": "Are you sure you want to delete this contact?",
+        "DESCRIPTION": "هل أنت متأكد من حذف جهة الاتصال هذه؟",
         "CONFIRM": "نعم، احذف",
         "API": {
           "SUCCESS_MESSAGE": "تم حذف جهة الاتصال بنجاح",
-          "ERROR_MESSAGE": "تعذر حذف جهة الاتصال. يرجى المحاولة مرة أخرى لاحقاً."
+          "ERROR_MESSAGE": "تعذّر حذف جهة الاتصال. يُرجى المحاولة لاحقاً."
         }
       },
       "AVATAR": {
         "UPLOAD": {
-          "ERROR_MESSAGE": "Could not upload avatar. Please try again later.",
-          "SUCCESS_MESSAGE": "Avatar uploaded successfully"
+          "ERROR_MESSAGE": "تعذّر رفع الصورة. يُرجى المحاولة لاحقاً.",
+          "SUCCESS_MESSAGE": "تم رفع الصورة بنجاح"
         },
         "DELETE": {
-          "SUCCESS_MESSAGE": "الصورة الرمزية حذفت بنجاح",
-          "ERROR_MESSAGE": "Could not delete avatar. Please try again later."
+          "SUCCESS_MESSAGE": "تم حذف الصورة بنجاح",
+          "ERROR_MESSAGE": "تعذّر حذف الصورة. يُرجى المحاولة لاحقاً."
         }
       }
     },
     "SIDEBAR": {
       "TABS": {
-        "ATTRIBUTES": "السمات",
-        "HISTORY": "History",
-        "NOTES": "ملاحظات",
-        "MEDIA": "Media",
-        "MERGE": "Merge"
+        "ATTRIBUTES": "الحقول",
+        "HISTORY": "السجل",
+        "NOTES": "الملاحظات",
+        "MEDIA": "الوسائط",
+        "MERGE": "الدمج"
       },
       "HISTORY": {
-        "EMPTY_STATE": "لا توجد محادثات سابقة مرتبطة بجهة الاتصال هذه"
+        "EMPTY_STATE": "لا توجد محادثات سابقة مع جهة الاتصال هذه"
       },
       "ATTRIBUTES": {
-        "SEARCH_PLACEHOLDER": "Search for attributes",
-        "UNUSED_ATTRIBUTES": "{count} Used attribute | {count} Unused attributes",
-        "EMPTY_STATE": "There are no contact custom attributes available in this account. You can create a custom attribute in settings.",
+        "SEARCH_PLACEHOLDER": "ابحث في الحقول",
+        "UNUSED_ATTRIBUTES": "{count} حقل مستخدم | {count} حقول غير مستخدمة",
+        "EMPTY_STATE": "لا توجد حقول مخصصة لجهات الاتصال في هذا الحساب. يمكنك إنشاء حقل مخصص من الإعدادات.",
         "YES": "نعم",
         "NO": "لا",
         "TRIGGER": {
-          "SELECT": "اختر قيمة",
+          "SELECT": "اختر القيمة",
           "INPUT": "أدخل القيمة"
         },
         "VALIDATIONS": {
-          "INVALID_NUMBER": "Invalid number",
-          "REQUIRED": "القيمة الصالحة مطلوبة",
-          "INVALID_INPUT": "Invalid input",
-          "INVALID_URL": "عنوان الرابط غير صالح",
-          "INVALID_DATE": "Invalid date"
+          "INVALID_NUMBER": "رقم غير صالح",
+          "REQUIRED": "يجب إدخال قيمة صالحة",
+          "INVALID_INPUT": "قيمة غير صالحة",
+          "INVALID_URL": "رابط غير صالح",
+          "INVALID_DATE": "تاريخ غير صالح"
         },
-        "NO_ATTRIBUTES": "لم يتم العثور على سمات",
+        "NO_ATTRIBUTES": "لا توجد حقول",
         "API": {
-          "SUCCESS_MESSAGE": "تم تحديث الصفة المخصصة بنجاح",
-          "DELETE_SUCCESS_MESSAGE": "تم حذف الصفة المخصصة بنجاح",
-          "UPDATE_ERROR": "غير قادر على تحديث الصفة. الرجاء المحاولة مرة أخرى لاحقاً",
-          "DELETE_ERROR": "غير قادر على حذف الصفة. الرجاء المحاولة مرة أخرى لاحقاً"
+          "SUCCESS_MESSAGE": "تم تحديث الحقل بنجاح",
+          "DELETE_SUCCESS_MESSAGE": "تم حذف الحقل بنجاح",
+          "UPDATE_ERROR": "تعذّر تحديث الحقل. يُرجى المحاولة لاحقاً",
+          "DELETE_ERROR": "تعذّر حذف الحقل. يُرجى المحاولة لاحقاً"
         }
       },
       "MERGE": {
         "TITLE": "دمج جهة الاتصال",
-        "DESCRIPTION": "Combine two profiles into one, including all attributes and conversations. In case of conflict, the primary contact’s attributes will take precedence.",
-        "PRIMARY": "جهة الاتصال الرئيسية",
-        "PRIMARY_HELP_LABEL": "To be saved",
-        "PRIMARY_REQUIRED_ERROR": "Please select a contact to merge with before proceeding",
-        "PARENT": "To be merged",
-        "PARENT_HELP_LABEL": "ليتم حذفها",
-        "EMPTY_STATE": "No contacts found",
-        "PLACEHOLDER": "Search for primary contact",
-        "SEARCH_PLACEHOLDER": "بحث عن جهات الاتصال",
-        "SEARCH_ERROR_MESSAGE": "Could not search for contacts. Please try again later.",
+        "DESCRIPTION": "ادمج ملفين في ملف واحد مع جميع الحقول والمحادثات. عند التعارض، تُعتمد حقول جهة الاتصال الأساسية.",
+        "PRIMARY": "جهة الاتصال الأساسية",
+        "PRIMARY_HELP_LABEL": "سيتم الإبقاء عليها",
+        "PRIMARY_REQUIRED_ERROR": "يُرجى اختيار جهة اتصال للدمج معها قبل المتابعة",
+        "PARENT": "سيتم دمجها",
+        "PARENT_HELP_LABEL": "سيتم حذفها",
+        "EMPTY_STATE": "لا توجد جهات اتصال",
+        "PLACEHOLDER": "ابحث عن جهة الاتصال الأساسية",
+        "SEARCH_PLACEHOLDER": "ابحث عن جهة اتصال",
+        "SEARCH_ERROR_MESSAGE": "تعذّر البحث في جهات الاتصال. يُرجى المحاولة لاحقاً.",
         "SUCCESS_MESSAGE": "تم دمج جهة الاتصال بنجاح",
-        "ERROR_MESSAGE": "تعذر دمج جهات الاتصال ، حاول مرة أخرى!",
-        "IS_SEARCHING": "جاري البحث...",
+        "ERROR_MESSAGE": "تعذّر دمج جهات الاتصال، يُرجى المحاولة مرة أخرى!",
+        "IS_SEARCHING": "جارٍ البحث...",
         "BUTTONS": {
           "CANCEL": "إلغاء",
           "CONFIRM": "دمج جهة الاتصال"
         }
       },
       "NOTES": {
-        "PLACEHOLDER": "إضافة ملاحظة",
+        "PLACEHOLDER": "أضف ملاحظة",
         "WROTE": "كتب",
         "YOU": "أنت",
-        "SAVE": "Save note",
-        "ADD_NOTE": "Add contact note",
-        "EXPAND": "Expand",
-        "COLLAPSE": "Collapse",
-        "NO_NOTES": "No notes, you can add notes from the contact details page.",
-        "EMPTY_STATE": "There are no notes associated to this contact. You can add a note by typing in the box above.",
-        "CONVERSATION_EMPTY_STATE": "There are no notes yet. Use the Add note button to create one."
+        "SAVE": "حفظ الملاحظة",
+        "ADD_NOTE": "إضافة ملاحظة لجهة الاتصال",
+        "EXPAND": "توسيع",
+        "COLLAPSE": "طي",
+        "NO_NOTES": "لا توجد ملاحظات، يمكنك إضافتها من صفحة بيانات جهة الاتصال.",
+        "EMPTY_STATE": "لا توجد ملاحظات لجهة الاتصال هذه. يمكنك إضافة ملاحظة بالكتابة في المربع أعلاه.",
+        "CONVERSATION_EMPTY_STATE": "لا توجد ملاحظات بعد. استخدم زر \"إضافة ملاحظة\" لإنشاء واحدة."
       }
     },
     "EMPTY_STATE": {
-      "TITLE": "No contacts found in this account",
-      "SUBTITLE": "Start adding new contacts by clicking on the button below",
-      "BUTTON_LABEL": "Add contact",
-      "SEARCH_EMPTY_STATE_TITLE": "لا توجد جهات اتصال تطابق بحثك 🔍",
-      "LIST_EMPTY_STATE_TITLE": "No contacts available in this view 📋",
-      "ACTIVE_EMPTY_STATE_TITLE": "No contacts are active at the moment 🌙"
+      "TITLE": "لا توجد جهات اتصال في هذا الحساب",
+      "SUBTITLE": "ابدأ بإضافة جهات اتصال جديدة بالضغط على الزر أدناه",
+      "BUTTON_LABEL": "إضافة جهة اتصال",
+      "SEARCH_EMPTY_STATE_TITLE": "لا توجد جهات اتصال مطابقة لبحثك 🔍",
+      "LIST_EMPTY_STATE_TITLE": "لا توجد جهات اتصال في هذا العرض 📋",
+      "ACTIVE_EMPTY_STATE_TITLE": "لا توجد جهات اتصال نشطة حالياً 🌙"
     },
     "LOAD_MORE": "تحميل المزيد"
   },
   "CONTACTS_BULK_ACTIONS": {
-    "ASSIGN_LABELS": "تعيين التسميات",
-    "REMOVE_LABELS": "Remove Labels",
-    "ASSIGN_LABELS_SUCCESS": "تم تعيين التسميات بنجاح.",
-    "ASSIGN_LABELS_FAILED": "Failed to assign labels",
-    "REMOVE_LABELS_SUCCESS": "Labels removed successfully.",
-    "REMOVE_LABELS_FAILED": "Failed to remove labels",
-    "DESCRIPTION": "Select the labels you want to add to the selected contacts.",
-    "NO_LABELS_FOUND": "No labels available yet.",
-    "SELECTED_COUNT": "{count} selected",
-    "CLEAR_SELECTION": "Clear selection",
-    "SELECT_ALL": "Select all ({count})",
+    "ASSIGN_LABELS": "إضافة وسوم",
+    "REMOVE_LABELS": "إزالة وسوم",
+    "ASSIGN_LABELS_SUCCESS": "تمت إضافة الوسوم بنجاح.",
+    "ASSIGN_LABELS_FAILED": "تعذّرت إضافة الوسوم",
+    "REMOVE_LABELS_SUCCESS": "تمت إزالة الوسوم بنجاح.",
+    "REMOVE_LABELS_FAILED": "تعذّرت إزالة الوسوم",
+    "DESCRIPTION": "اختر الوسوم التي تريد إضافتها إلى جهات الاتصال المحددة.",
+    "NO_LABELS_FOUND": "لا توجد وسوم بعد.",
+    "SELECTED_COUNT": "تم تحديد {count}",
+    "CLEAR_SELECTION": "إلغاء التحديد",
+    "SELECT_ALL": "تحديد الكل ({count})",
     "DELETE_CONTACTS": "حذف",
-    "DELETE_SUCCESS": "Contacts deleted successfully.",
-    "DELETE_FAILED": "Failed to delete contacts.",
+    "DELETE_SUCCESS": "تم حذف جهات الاتصال بنجاح.",
+    "DELETE_FAILED": "تعذّر حذف جهات الاتصال.",
     "DELETE_DIALOG": {
-      "TITLE": "Delete selected contacts",
-      "SINGULAR_TITLE": "Delete selected contact",
-      "DESCRIPTION": "This will permanently delete {count} selected contacts. This action cannot be undone.",
-      "SINGULAR_DESCRIPTION": "This will permanently delete the selected contact. This action cannot be undone.",
-      "CONFIRM_MULTIPLE": "Delete contacts",
+      "TITLE": "حذف جهات الاتصال المحددة",
+      "SINGULAR_TITLE": "حذف جهة الاتصال المحددة",
+      "DESCRIPTION": "سيتم حذف {count} من جهات الاتصال المحددة نهائياً. لا يمكن التراجع عن هذا الإجراء.",
+      "SINGULAR_DESCRIPTION": "سيتم حذف جهة الاتصال المحددة نهائياً. لا يمكن التراجع عن هذا الإجراء.",
+      "CONFIRM_MULTIPLE": "حذف جهات الاتصال",
       "CONFIRM_SINGLE": "حذف جهة الاتصال"
     }
   },
   "COMPOSE_NEW_CONVERSATION": {
     "CONTACT_SEARCH": {
-      "ERROR_MESSAGE": "We couldn’t complete the search. Please try again."
+      "ERROR_MESSAGE": "تعذّر إكمال البحث. يُرجى المحاولة مرة أخرى."
     },
     "CONTACT_CREATE": {
-      "ERROR_MESSAGE": "We couldn’t create the contact. Please try again."
+      "ERROR_MESSAGE": "تعذّر إنشاء جهة الاتصال. يُرجى المحاولة مرة أخرى."
     },
     "FORM": {
       "GO_TO_CONVERSATION": "عرض",
-      "SUCCESS_MESSAGE": "The message was sent successfully!",
-      "ERROR_MESSAGE": "An error occurred while creating the conversation. Please try again later.",
-      "NO_INBOX_ALERT": "There are no available inboxes to start a conversation with this contact.",
+      "SUCCESS_MESSAGE": "تم إرسال الرسالة بنجاح!",
+      "ERROR_MESSAGE": "حدث خطأ أثناء إنشاء المحادثة. يُرجى المحاولة لاحقاً.",
+      "NO_INBOX_ALERT": "لا توجد صناديق وارد متاحة لبدء محادثة مع جهة الاتصال هذه.",
       "CONTACT_SELECTOR": {
         "LABEL": "إلى:",
-        "TAG_INPUT_PLACEHOLDER": "Enter at least 2 characters to search by name, email, or phone number",
-        "CONTACT_CREATING": "Creating contact..."
+        "TAG_INPUT_PLACEHOLDER": "أدخل حرفين على الأقل للبحث بالاسم أو البريد الإلكتروني أو رقم الهاتف",
+        "CONTACT_CREATING": "جارٍ إنشاء جهة الاتصال..."
       },
       "INBOX_SELECTOR": {
-        "LABEL": "Via:",
-        "BUTTON": "Show inboxes"
+        "LABEL": "عبر:",
+        "BUTTON": "عرض صناديق الوارد"
       },
       "EMAIL_OPTIONS": {
-        "SUBJECT_LABEL": "الموضوع :",
-        "SUBJECT_PLACEHOLDER": "Enter your email subject here",
-        "CC_LABEL": "نسخة من البريد:",
-        "CC_PLACEHOLDER": "Enter at least 2 characters to search by email",
-        "BCC_LABEL": "نسخة خفية من البريد:",
-        "BCC_PLACEHOLDER": "Enter at least 2 characters to search by email",
-        "BCC_BUTTON": "نسخة خفية من البريد"
+        "SUBJECT_LABEL": "الموضوع:",
+        "SUBJECT_PLACEHOLDER": "أدخل موضوع الرسالة هنا",
+        "CC_LABEL": "نسخة:",
+        "CC_PLACEHOLDER": "أدخل حرفين على الأقل للبحث بالبريد الإلكتروني",
+        "BCC_LABEL": "نسخة مخفية:",
+        "BCC_PLACEHOLDER": "أدخل حرفين على الأقل للبحث بالبريد الإلكتروني",
+        "BCC_BUTTON": "نسخة مخفية"
       },
       "MESSAGE_EDITOR": {
         "PLACEHOLDER": "اكتب رسالتك هنا..."
       },
       "WHATSAPP_OPTIONS": {
-        "LABEL": "Select template",
-        "SEARCH_PLACEHOLDER": "Search templates",
-        "EMPTY_STATE": "No templates found",
+        "LABEL": "اختر قالباً",
+        "SEARCH_PLACEHOLDER": "ابحث في القوالب",
+        "EMPTY_STATE": "لا توجد قوالب",
         "TEMPLATE_PARSER": {
-          "TEMPLATE_NAME": "WhatsApp template: {templateName}",
+          "TEMPLATE_NAME": "قالب واتساب: {templateName}",
           "VARIABLES": "المتغيرات",
-          "BACK": "العودة للخلف",
+          "BACK": "رجوع",
           "SEND_MESSAGE": "إرسال الرسالة"
         }
       },
       "TWILIO_OPTIONS": {
-        "LABEL": "Select template",
-        "SEARCH_PLACEHOLDER": "Search templates",
-        "EMPTY_STATE": "No templates found",
+        "LABEL": "اختر قالباً",
+        "SEARCH_PLACEHOLDER": "ابحث في القوالب",
+        "EMPTY_STATE": "لا توجد قوالب",
         "TEMPLATE_PARSER": {
-          "BACK": "العودة للخلف",
+          "BACK": "رجوع",
           "SEND_MESSAGE": "إرسال الرسالة"
         }
       },
       "ACTION_BUTTONS": {
-        "DISCARD": "Discard",
-        "SEND": "Send ({keyCode})"
+        "DISCARD": "تجاهل",
+        "SEND": "إرسال ({keyCode})"
       }
     }
   }
