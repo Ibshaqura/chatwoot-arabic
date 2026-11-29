@@ -1,193 +1,193 @@
 {
   "GENERAL_SETTINGS": {
     "LIMIT_MESSAGES": {
-      "CONVERSATION": "You have exceeded the conversation limit. Hacker plan allows only 500 conversations.",
-      "INBOXES": "You have exceeded the inbox limit. Hacker plan only supports website live-chat. Additional inboxes like email, WhatsApp etc. require a paid plan.",
-      "AGENTS": "You have exceeded the agent limit. Your plan only allows {allowedAgents} agents.",
-      "NON_ADMIN": "Please contact your administrator to upgrade the plan and continue using all features."
+      "CONVERSATION": "تجاوزت الحد الأقصى للمحادثات. تسمح خطة Hacker بـ 500 محادثة فقط.",
+      "INBOXES": "تجاوزت الحد الأقصى لصناديق الوارد. تدعم خطة Hacker الدردشة المباشرة على الموقع فقط، وتتطلب الصناديق الإضافية مثل البريد الإلكتروني وواتساب خطة مدفوعة.",
+      "AGENTS": "تجاوزت الحد الأقصى للموظفين. تسمح خطتك بـ {allowedAgents} موظفين فقط.",
+      "NON_ADMIN": "يُرجى التواصل مع المدير لترقية الخطة ومتابعة استخدام جميع الميزات."
     },
     "TITLE": "إعدادات الحساب",
     "SUBMIT": "تحديث الإعدادات",
-    "BACK": "العودة",
+    "BACK": "رجوع",
     "DISMISS": "تجاهل",
     "UPDATE": {
-      "ERROR": "تعذر تحديث الإعدادات، الرجاء المحاولة مرة أخرى!",
+      "ERROR": "تعذّر تحديث الإعدادات، يُرجى المحاولة مرة أخرى!",
       "SUCCESS": "تم تحديث إعدادات الحساب بنجاح"
     },
     "ACCOUNT_DELETE_SECTION": {
-      "TITLE": "Delete your Account",
-      "NOTE": "Once you delete your account, all your data will be deleted.",
-      "BUTTON_TEXT": "Delete Your Account",
+      "TITLE": "حذف حسابك",
+      "NOTE": "عند حذف حسابك، ستُحذف جميع بياناتك.",
+      "BUTTON_TEXT": "حذف حسابك",
       "CONFIRM": {
-        "TITLE": "Delete Account",
-        "MESSAGE": "Deleting your Account is irreversible. Enter your account name below to confirm you want to permanently delete it.",
+        "TITLE": "حذف الحساب",
+        "MESSAGE": "لا يمكن التراجع عن حذف الحساب. أدخل اسم الحساب أدناه لتأكيد حذفه نهائياً.",
         "BUTTON_TEXT": "حذف",
         "DISMISS": "إلغاء",
-        "PLACE_HOLDER": "الرجاء كتابة {accountName} للتأكيد"
+        "PLACE_HOLDER": "اكتب {accountName} للتأكيد"
       },
-      "SUCCESS": "Account marked for deletion",
-      "FAILURE": "Could not delete account, try again!",
+      "SUCCESS": "تم تعليم الحساب للحذف",
+      "FAILURE": "تعذّر حذف الحساب، يُرجى المحاولة مرة أخرى!",
       "SCHEDULED_DELETION": {
-        "TITLE": "Account Scheduled for Deletion",
-        "MESSAGE_MANUAL": "هذا الحساب مجدول للحذف بتاريخ {deletionDate}. تم طلبه من قبل المسؤول. يمكنك إلغاء الحذف قبل هذا التاريخ.",
-        "MESSAGE_INACTIVITY": "This account is scheduled for deletion on {deletionDate} due to account inactivity. You can cancel the deletion before this date.",
-        "CLEAR_BUTTON": "Cancel Scheduled Deletion"
+        "TITLE": "الحساب مجدول للحذف",
+        "MESSAGE_MANUAL": "هذا الحساب مجدول للحذف بتاريخ {deletionDate} بطلب من أحد المديرين. يمكنك إلغاء الحذف قبل هذا التاريخ.",
+        "MESSAGE_INACTIVITY": "هذا الحساب مجدول للحذف بتاريخ {deletionDate} بسبب عدم النشاط. يمكنك إلغاء الحذف قبل هذا التاريخ.",
+        "CLEAR_BUTTON": "إلغاء الحذف المجدول"
       }
     },
     "FORM": {
-      "ERROR": "الرجاء إصلاح الأخطاء في النموذج",
+      "ERROR": "يُرجى تصحيح أخطاء النموذج",
       "GENERAL_SECTION": {
         "TITLE": "الإعدادات العامة",
         "NOTE": ""
       },
       "ACCOUNT_ID": {
-        "TITLE": "معرف الحساب",
-        "NOTE": "هذا المعرف مطلوب إذا كنت بصدد بناء تكامل على API"
+        "TITLE": "معرّف الحساب",
+        "NOTE": "هذا المعرّف مطلوب عند بناء تكامل عبر API"
       },
       "TRANSLATION": {
-        "TITLE": "Translation",
-        "NOTE": "Speak every customer's language, whatever languages your team knows.",
+        "TITLE": "الترجمة",
+        "NOTE": "تحدّث بلغة كل عميل، أياً كانت اللغات التي يجيدها فريقك.",
         "CAPTAIN": {
           "TITLE": "Captain",
-          "NOTE": "Reads the whole conversation, so short replies like \"ok\" or \"gracias\" stay in the right language. Keeps your tone and formality.",
-          "RECOMMENDED": "Recommended",
-          "BILLING": "Uses Captain credits from your plan"
+          "NOTE": "يقرأ المحادثة كاملة، فتبقى الردود القصيرة مثل \"تمام\" أو \"gracias\" باللغة الصحيحة، مع الحفاظ على أسلوبك ودرجة الرسمية.",
+          "RECOMMENDED": "موصى به",
+          "BILLING": "يستهلك رصيد Captain من خطتك"
         },
-        "OTHER_PROVIDERS": "Use other providers",
+        "OTHER_PROVIDERS": "استخدام مزوّدين آخرين",
         "GOOGLE": {
           "TITLE": "ترجمة Google",
-          "NOTE": "Translates each message on its own, so short messages can be detected as the wrong language.",
-          "BILLING": "Billed separately by Google on your Google Cloud account",
-          "SWITCH_BUTTON": "Switch to Captain",
-          "NOT_CONNECTED": "Not connected",
-          "CONNECT": "ربط الاتصال",
-          "NOT_CONNECTED_HINT": "Google Translate isn't connected yet."
+          "NOTE": "يترجم كل رسالة على حدة، لذا قد يُخطئ في تحديد لغة الرسائل القصيرة.",
+          "BILLING": "تُحتسب تكلفته بشكل منفصل من Google على حسابك في Google Cloud",
+          "SWITCH_BUTTON": "التحويل إلى Captain",
+          "NOT_CONNECTED": "غير مربوط",
+          "CONNECT": "ربط",
+          "NOT_CONNECTED_HINT": "ترجمة Google غير مربوطة بعد."
         },
         "UPGRADE": {
-          "NOTE": "Upgrade to a paid plan to translate conversations with Captain or Google Translate.",
-          "BUTTON": "Upgrade"
+          "NOTE": "رقِّ خطتك إلى خطة مدفوعة لترجمة المحادثات عبر Captain أو ترجمة Google.",
+          "BUTTON": "ترقية"
         },
         "AUTO_TRANSLATE": {
-          "TITLE": "Auto-translate conversations",
-          "NOTE": "Read every message in your language. Customers get replies in theirs.",
-          "LOCKED": "Choose a service to turn this on.",
-          "NOT_AVAILABLE": "Auto-translate isn't enabled for this account yet."
+          "TITLE": "الترجمة التلقائية للمحادثات",
+          "NOTE": "اقرأ كل رسالة بلغتك، ويتلقى العملاء الردود بلغتهم.",
+          "LOCKED": "اختر خدمة لتفعيل هذه الميزة.",
+          "NOT_AVAILABLE": "الترجمة التلقائية غير مفعّلة لهذا الحساب بعد."
         },
         "API": {
-          "SUCCESS": "Translation settings updated successfully",
-          "ERROR": "Failed to update translation settings"
+          "SUCCESS": "تم تحديث إعدادات الترجمة بنجاح",
+          "ERROR": "تعذّر تحديث إعدادات الترجمة"
         }
       },
       "AUTO_RESOLVE": {
-        "TITLE": "Auto-resolve conversations",
-        "NOTE": "This configuration would allow you to automatically resolve the conversation after a certain period of inactivity.",
+        "TITLE": "الإغلاق التلقائي للمحادثات",
+        "NOTE": "يتيح لك هذا الإعداد إغلاق المحادثة تلقائياً بعد فترة محددة من عدم النشاط.",
         "DURATION": {
-          "LABEL": "Inactivity duration",
-          "HELP": "Time period of inactivity after which conversation is auto-resolved",
+          "LABEL": "مدة عدم النشاط",
+          "HELP": "مدة عدم النشاط التي تُغلق بعدها المحادثة تلقائياً",
           "PLACEHOLDER": "30",
-          "ERROR": "Auto resolve duration should be between {minDuration} minutes and 999 days",
+          "ERROR": "يجب أن تكون مدة الإغلاق التلقائي بين {minDuration} دقيقة و999 يوماً",
           "API": {
-            "SUCCESS": "Auto resolve settings updated successfully",
-            "ERROR": "Failed to update auto resolve settings"
+            "SUCCESS": "تم تحديث إعدادات الإغلاق التلقائي بنجاح",
+            "ERROR": "تعذّر تحديث إعدادات الإغلاق التلقائي"
           }
         },
         "MESSAGE": {
-          "LABEL": "Custom auto-resolution message",
-          "PLACEHOLDER": "Conversation was marked resolved by system due to 15 days of inactivity",
-          "HELP": "Message sent to the customer after conversation is auto-resolved"
+          "LABEL": "رسالة مخصصة عند الإغلاق التلقائي",
+          "PLACEHOLDER": "أغلق النظام المحادثة بسبب عدم النشاط لمدة 15 يوماً",
+          "HELP": "رسالة تُرسل إلى العميل بعد إغلاق المحادثة تلقائياً"
         },
         "PREFERENCES": "التفضيلات",
         "LABEL": {
-          "LABEL": "Add label after auto-resolution",
-          "PLACEHOLDER": "Select a label"
+          "LABEL": "إضافة وسم بعد الإغلاق التلقائي",
+          "PLACEHOLDER": "اختر وسماً"
         },
         "IGNORE_WAITING": {
-          "LABEL": "Skip conversations waiting for agent’s reply"
+          "LABEL": "تخطّي المحادثات التي تنتظر رد الموظف"
         },
-        "UPDATE_BUTTON": "Save Changes"
+        "UPDATE_BUTTON": "حفظ التغييرات"
       },
       "NAME": {
         "LABEL": "اسم الحساب",
-        "PLACEHOLDER": "اسم الحساب الخاص بك",
-        "ERROR": "الرجاء إدخال اسم حساب صحيح"
+        "PLACEHOLDER": "اسم حسابك",
+        "ERROR": "يُرجى إدخال اسم حساب صالح"
       },
       "LANGUAGE": {
         "LABEL": "لغة الموقع",
-        "PLACEHOLDER": "اسم الحساب الخاص بك",
+        "PLACEHOLDER": "اختر اللغة",
         "ERROR": ""
       },
       "DOMAIN": {
-        "LABEL": "نطاق البريد الإلكتروني الوارد",
-        "PLACEHOLDER": "النطاق الذي ستتلقى عليه رسائل البريد الإلكتروني",
+        "LABEL": "نطاق البريد الوارد",
+        "PLACEHOLDER": "النطاق الذي ستستقبل عليه رسائل البريد",
         "ERROR": ""
       },
       "SUPPORT_EMAIL": {
-        "LABEL": "البريد الإلكتروني للدعم الفني",
-        "PLACEHOLDER": "عنوان البريد الإلكتروني الخاص باستقبال رسائل الدعم الفني",
+        "LABEL": "بريد الدعم",
+        "PLACEHOLDER": "بريد الدعم الخاص بشركتك",
         "ERROR": ""
       },
       "AUTO_RESOLVE_IGNORE_WAITING": {
-        "LABEL": "Exclude unattended conversations",
-        "HELP": "When enabled, the system will skip resolving conversations that are still waiting for an agent's reply."
+        "LABEL": "استثناء المحادثات التي بلا رد",
+        "HELP": "عند التفعيل، لن يُغلق النظام المحادثات التي ما زالت تنتظر رد الموظف."
       },
       "AUDIO_TRANSCRIPTION": {
-        "TITLE": "Transcribe Audio Messages",
-        "NOTE": "Automatically transcribe audio messages in conversations. Generate a text transcript whenever an audio message is sent or received, and display it alongside the message.",
+        "TITLE": "تحويل الرسائل الصوتية إلى نص",
+        "NOTE": "حوّل الرسائل الصوتية في المحادثات إلى نص تلقائياً عند إرسالها أو استقبالها، واعرضه بجانب الرسالة.",
         "API": {
-          "SUCCESS": "Audio transcription setting updated successfully",
-          "ERROR": "Failed to update audio transcription setting"
+          "SUCCESS": "تم تحديث إعداد تحويل الصوت إلى نص بنجاح",
+          "ERROR": "تعذّر تحديث إعداد تحويل الصوت إلى نص"
         }
       },
       "ENFORCE_MFA": {
-        "TITLE": "Enforce two-factor authentication",
-        "NOTE": "Require every member of this account to set up two-factor authentication. Members without it will be asked to set it up at their next password sign-in. Sign-ins through Google or SAML are exempt. API access tokens of members who have not set up two-factor authentication stop working for this account until they enrol.",
+        "TITLE": "فرض المصادقة الثنائية",
+        "NOTE": "إلزام جميع أعضاء هذا الحساب بإعداد المصادقة الثنائية، وسيُطلب ممن لم يُعدّها إعدادها عند تسجيل الدخول التالي بكلمة المرور. يُستثنى تسجيل الدخول عبر Google أو SAML. وتتوقف رموز الوصول إلى API للأعضاء الذين لم يفعّلوا المصادقة الثنائية حتى يفعّلوها.",
         "API": {
-          "SUCCESS": "Two-factor authentication enforcement updated successfully",
-          "ERROR": "Failed to update two-factor authentication enforcement"
+          "SUCCESS": "تم تحديث فرض المصادقة الثنائية بنجاح",
+          "ERROR": "تعذّر تحديث فرض المصادقة الثنائية"
         }
       },
       "AUTO_RESOLVE_DURATION": {
-        "LABEL": "Inactivity duration for resolution",
-        "HELP": "Duration after a conversation should auto resolve if there is no activity",
+        "LABEL": "مدة عدم النشاط قبل الإغلاق",
+        "HELP": "المدة التي تُغلق بعدها المحادثة تلقائياً إذا لم يكن هناك نشاط",
         "PLACEHOLDER": "30",
-        "ERROR": "Auto resolve duration should be between 10 minutes and 999 days",
+        "ERROR": "يجب أن تكون مدة الإغلاق التلقائي بين 10 دقائق و999 يوماً",
         "API": {
-          "SUCCESS": "Auto resolve settings updated successfully",
-          "ERROR": "Failed to update auto resolve settings"
+          "SUCCESS": "تم تحديث إعدادات الإغلاق التلقائي بنجاح",
+          "ERROR": "تعذّر تحديث إعدادات الإغلاق التلقائي"
         },
         "UPDATE_BUTTON": "تحديث",
-        "MESSAGE_LABEL": "Custom resolution message",
-        "MESSAGE_PLACEHOLDER": "Conversation was marked resolved by system due to 15 days of inactivity",
-        "MESSAGE_HELP": "This message is sent to the customer when a conversation is automatically resolved by the system due to inactivity."
+        "MESSAGE_LABEL": "رسالة الإغلاق المخصصة",
+        "MESSAGE_PLACEHOLDER": "أغلق النظام المحادثة بسبب عدم النشاط لمدة 15 يوماً",
+        "MESSAGE_HELP": "تُرسل هذه الرسالة إلى العميل عندما يُغلق النظام المحادثة تلقائياً بسبب عدم النشاط."
       },
       "FEATURES": {
-        "INBOUND_EMAIL_ENABLED": "الاستمرار في المحادثة عبر رسائل البريد الإلكتروني مفعّل لحسابك.",
-        "CUSTOM_EMAIL_DOMAIN_ENABLED": "يمكنك تلقي رسائل البريد الإلكتروني في النطاق المخصص الخاص بك الآن."
+        "INBOUND_EMAIL_ENABLED": "استمرارية المحادثة عبر البريد الإلكتروني مفعّلة لحسابك.",
+        "CUSTOM_EMAIL_DOMAIN_ENABLED": "يمكنك الآن استقبال رسائل البريد على نطاقك الخاص."
       }
     },
-    "UPDATE_CHATWOOT": "يتوفر تحديث {latestChatwootVersion} لـ Chatwoot. الرجاء التحديث.",
+    "UPDATE_CHATWOOT": "يتوفر تحديث {latestChatwootVersion} لـ Chatwoot. يُرجى تحديث نسختك.",
     "LEARN_MORE": "اعرف المزيد",
-    "PAYMENT_PENDING": "Your account payment is past due. Please update your payment information to avoid subscription cancellation.",
-    "PAYMENT_PENDING_AGENT": "Your account payment is past due. Please contact your administrator to resolve it.",
-    "INSTALLATION_PAYMENT_PENDING": "Your installation payment is past due. Please open billing to avoid subscription cancellation.",
-    "INSTALLATION_PAYMENT_PENDING_MEMBER": "Your installation payment is past due. Please contact your installation owner or super admin to resolve it.",
-    "UPGRADE": "Upgrade to continue using Chatwoot",
-    "LIMITS_UPGRADE": "لقد تجاوز حسابك حدود الاستخدام، يرجى ترقية خطتك للاستمرار في استخدام Chatwoot",
-    "OPEN_BILLING": "فتح الفواتير"
+    "PAYMENT_PENDING": "تأخر سداد حسابك. يُرجى تحديث بيانات الدفع لتجنّب إلغاء الاشتراك.",
+    "PAYMENT_PENDING_AGENT": "تأخر سداد حسابك. يُرجى التواصل مع المدير لحل المشكلة.",
+    "INSTALLATION_PAYMENT_PENDING": "تأخر سداد هذه النسخة. يُرجى فتح صفحة الفوترة لتجنّب إلغاء الاشتراك.",
+    "INSTALLATION_PAYMENT_PENDING_MEMBER": "تأخر سداد هذه النسخة. يُرجى التواصل مع مالكها أو المدير الأعلى لحل المشكلة.",
+    "UPGRADE": "رقِّ خطتك لمتابعة استخدام Chatwoot",
+    "LIMITS_UPGRADE": "تجاوز حسابك حدود الاستخدام، يُرجى ترقية خطتك لمتابعة استخدام Chatwoot",
+    "OPEN_BILLING": "فتح الفوترة"
   },
   "FORMS": {
     "MULTISELECT": {
-      "ENTER_TO_SELECT": "اضغط على زر الإدخال للاختيار",
-      "ENTER_TO_REMOVE": "اضغط على زر الإدخال للحذف",
-      "NO_OPTIONS": "List is empty",
-      "SELECT_ONE": "اختر واحدا",
+      "ENTER_TO_SELECT": "اضغط Enter للتحديد",
+      "ENTER_TO_REMOVE": "اضغط Enter للإزالة",
+      "NO_OPTIONS": "القائمة فارغة",
+      "SELECT_ONE": "اختر واحداً",
       "SELECT": "اختر"
     }
   },
   "NETWORK": {
     "NOTIFICATION": {
-      "OFFLINE": "غير متصل",
-      "RECONNECTING": "جاري إعادة الاتصال...",
+      "OFFLINE": "غير متصل بالإنترنت",
+      "RECONNECTING": "جارٍ إعادة الاتصال...",
       "RECONNECT_SUCCESS": "تمت إعادة الاتصال"
     },
     "BUTTON": {
@@ -195,158 +195,158 @@
     }
   },
   "COMMAND_BAR": {
-    "SEARCH_PLACEHOLDER": "البحث أو القفز إلى",
-    "SNOOZE_PLACEHOLDER": "Type a time e.g. tomorrow, 2 hours, next friday, jan 15...",
-    "CONFIRM_BULK_PLACEHOLDER": "Apply to {n} conversation? | Apply to {n} conversations?",
-    "EMPTY": "No matches for \"{query}\"",
-    "LINK_COPIED": "Conversation link copied",
-    "SELECTED_COUNT": "{count} selected",
+    "SEARCH_PLACEHOLDER": "ابحث أو انتقل إلى",
+    "SNOOZE_PLACEHOLDER": "اكتب وقتاً، مثلاً: غداً، بعد ساعتين، الجمعة القادمة...",
+    "CONFIRM_BULK_PLACEHOLDER": "تطبيق على {n} محادثة؟ | تطبيق على {n} محادثات؟",
+    "EMPTY": "لا توجد نتائج لـ \"{query}\"",
+    "LINK_COPIED": "تم نسخ رابط المحادثة",
+    "SELECTED_COUNT": "تم تحديد {count}",
     "HINTS": {
-      "NAVIGATE": "navigate",
-      "SELECT": "حدد",
-      "BACK": "العودة",
-      "CLOSE": "أغلق"
+      "NAVIGATE": "تنقّل",
+      "SELECT": "اختيار",
+      "BACK": "رجوع",
+      "CLOSE": "إغلاق"
     },
     "SECTIONS": {
       "GENERAL": "عام",
       "REPORTS": "التقارير",
-      "CONVERSATION": "المحادثات",
-      "BULK_ACTIONS": "الإجراءات الشاملة",
-      "CHANGE_ASSIGNEE": "تغيير المحال إليه",
+      "CONVERSATION": "المحادثة",
+      "BULK_ACTIONS": "إجراءات جماعية",
+      "CHANGE_ASSIGNEE": "تغيير المسؤول",
       "CHANGE_PRIORITY": "تغيير الأولوية",
       "CHANGE_TEAM": "تغيير الفريق",
       "SNOOZE_CONVERSATION": "تأجيل المحادثة",
-      "EXECUTE_MACRO": "Execute Macro",
+      "EXECUTE_MACRO": "تنفيذ إجراء مجمّع",
       "ADD_LABEL": "إضافة وسم إلى المحادثة",
-      "REMOVE_LABEL": "إزالة الوسم من المحادثة",
+      "REMOVE_LABEL": "إزالة وسم من المحادثة",
       "SETTINGS": "الإعدادات",
-      "AI_ASSIST": "مساعدة AI",
+      "AI_ASSIST": "مساعدة الذكاء الاصطناعي",
       "APPEARANCE": "المظهر",
-      "SNOOZE_NOTIFICATION": "تأجيل الإشعارات",
+      "SNOOZE_NOTIFICATION": "تأجيل الإشعار",
       "CONVERSATIONS": "المحادثات",
       "CONTACTS": "جهات الاتصال",
-      "ARTICLES": "Articles",
-      "CANNED_RESPONSES": "Canned responses",
-      "ACCOUNT": "Account",
-      "HELP": "Help",
-      "PAGE": "This page",
+      "ARTICLES": "المقالات",
+      "CANNED_RESPONSES": "الردود الجاهزة",
+      "ACCOUNT": "الحساب",
+      "HELP": "المساعدة",
+      "PAGE": "هذه الصفحة",
       "CREATE": "إنشاء",
-      "LIST": "Conversation list"
+      "LIST": "قائمة المحادثات"
     },
     "COMMANDS": {
-      "GO_TO_MY_INBOX": "Go to My Inbox",
-      "GO_TO_CONVERSATION_DASHBOARD": "الذهاب إلى لوحة المحادثة",
-      "GO_TO_MENTIONS": "Go to Mentions",
-      "GO_TO_PARTICIPATING": "Go to Participating Conversations",
-      "GO_TO_UNATTENDED": "Go to Unattended Conversations",
-      "GO_TO_CONTACTS_DASHBOARD": "الذهاب إلى لوحة جهات الاتصال",
-      "GO_TO_ACTIVE_CONTACTS": "Go to Active Contacts",
-      "GO_TO_COMPANIES": "Go to Companies",
-      "GO_TO_CAPTAIN": "Go to Captain",
-      "GO_TO_CAPTAIN_FAQS": "Go to Captain FAQs",
-      "GO_TO_CAPTAIN_DOCUMENTS": "Go to Captain Documents",
-      "GO_TO_CAPTAIN_SCENARIOS": "Go to Captain Scenarios",
-      "GO_TO_CAPTAIN_PLAYGROUND": "Go to Captain Playground",
-      "GO_TO_CAPTAIN_INBOXES": "Go to Captain Inboxes",
-      "GO_TO_CAPTAIN_TOOLS": "Go to Captain Tools",
-      "GO_TO_CAPTAIN_SETTINGS": "Go to Captain Settings",
-      "GO_TO_CALLS_DASHBOARD": "Go to Calls Dashboard",
-      "GO_TO_CAMPAIGNS": "Go to Campaigns",
-      "GO_TO_SMS_CAMPAIGNS": "Go to SMS Campaigns",
-      "GO_TO_WHATSAPP_CAMPAIGNS": "Go to WhatsApp Campaigns",
-      "GO_TO_HELP_CENTER": "Go to Help Center",
-      "GO_TO_HELP_CENTER_CATEGORIES": "Go to Help Center Categories",
-      "GO_TO_HELP_CENTER_LOCALES": "Go to Help Center Locales",
-      "GO_TO_HELP_CENTER_SETTINGS": "Go to Help Center Settings",
-      "GO_TO_REPORTS_OVERVIEW": "الذهاب إلى نظرة التقارير العامة",
-      "GO_TO_CONVERSATION_REPORTS": "الذهاب إلى تقارير المحادثات",
-      "GO_TO_AGENT_REPORTS": "الذهاب إلى تقارير الوكيل",
-      "GO_TO_LABEL_REPORTS": "انتقل إلى تقارير الوسم",
-      "GO_TO_INBOX_REPORTS": "الذهاب إلى تقارير صندوق الوارد",
-      "GO_TO_TEAM_REPORTS": "الذهاب إلى تقارير الفريق",
-      "GO_TO_CSAT_REPORTS": "Go to CSAT Reports",
-      "GO_TO_BOT_REPORTS": "Go to Bot Reports",
-      "GO_TO_SLA_REPORTS": "Go to SLA Reports",
-      "GO_TO_MONITOR_REPORTS": "Go to Monitors",
-      "GO_TO_SETTINGS_AGENTS": "الذهاب إلى إعدادات الوكيل",
-      "GO_TO_SETTINGS_TEAMS": "الذهاب إلى إعدادات الفريق",
-      "GO_TO_SETTINGS_INBOXES": "الذهاب إلى إعدادات الصندوق الوارد",
-      "GO_TO_SETTINGS_TEMPLATES": "Go to Templates",
-      "GO_TO_SETTINGS_LABELS": "الذهاب إلى إعدادات الوسم",
-      "GO_TO_SETTINGS_CUSTOM_ATTRIBUTES": "Go to Custom Attributes",
-      "GO_TO_SETTINGS_AUTOMATION": "Go to Automation",
-      "GO_TO_SETTINGS_AGENT_BOTS": "Go to Agent Bots",
-      "GO_TO_SETTINGS_MACROS": "Go to Macros",
-      "GO_TO_SETTINGS_CANNED_RESPONSES": "انتقل إلى إعدادات الردود الجاهزة",
-      "GO_TO_SETTINGS_SLA": "Go to SLA Settings",
-      "GO_TO_SETTINGS_APPLICATIONS": "الذهاب إلى إعدادات التطبيق",
-      "GO_TO_SETTINGS_CONVERSATION_WORKFLOW": "Go to Conversation Workflow",
-      "GO_TO_SETTINGS_INTEGRATIONS": "Go to Integration Settings",
-      "GO_TO_SETTINGS_DATA": "Go to Data",
-      "GO_TO_SETTINGS_AUDIT_LOGS": "Go to Audit Logs",
-      "GO_TO_SETTINGS_CUSTOM_ROLES": "Go to Custom Roles",
-      "GO_TO_SETTINGS_SECURITY": "Go to Security Settings",
-      "GO_TO_SETTINGS_BILLING": "Go to Billing",
-      "GO_TO_SETTINGS_ACCOUNT": "الذهاب إلى إعدادات الحساب",
-      "GO_TO_SETTINGS_PROFILE": "الذهاب إلى إعدادات الملف الشخصي",
+      "GO_TO_MY_INBOX": "الانتقال إلى إشعاراتي",
+      "GO_TO_CONVERSATION_DASHBOARD": "الانتقال إلى المحادثات",
+      "GO_TO_MENTIONS": "الانتقال إلى الإشارات",
+      "GO_TO_PARTICIPATING": "الانتقال إلى المحادثات التي أشارك فيها",
+      "GO_TO_UNATTENDED": "الانتقال إلى المحادثات التي بلا رد",
+      "GO_TO_CONTACTS_DASHBOARD": "الانتقال إلى جهات الاتصال",
+      "GO_TO_ACTIVE_CONTACTS": "الانتقال إلى جهات الاتصال النشطة",
+      "GO_TO_COMPANIES": "الانتقال إلى الشركات",
+      "GO_TO_CAPTAIN": "الانتقال إلى Captain",
+      "GO_TO_CAPTAIN_FAQS": "الانتقال إلى الأسئلة الشائعة في Captain",
+      "GO_TO_CAPTAIN_DOCUMENTS": "الانتقال إلى مستندات Captain",
+      "GO_TO_CAPTAIN_SCENARIOS": "الانتقال إلى سيناريوهات Captain",
+      "GO_TO_CAPTAIN_PLAYGROUND": "الانتقال إلى ساحة تجربة Captain",
+      "GO_TO_CAPTAIN_INBOXES": "الانتقال إلى صناديق Captain",
+      "GO_TO_CAPTAIN_TOOLS": "الانتقال إلى أدوات Captain",
+      "GO_TO_CAPTAIN_SETTINGS": "الانتقال إلى إعدادات Captain",
+      "GO_TO_CALLS_DASHBOARD": "الانتقال إلى المكالمات",
+      "GO_TO_CAMPAIGNS": "الانتقال إلى الحملات",
+      "GO_TO_SMS_CAMPAIGNS": "الانتقال إلى حملات SMS",
+      "GO_TO_WHATSAPP_CAMPAIGNS": "الانتقال إلى حملات واتساب",
+      "GO_TO_HELP_CENTER": "الانتقال إلى مركز المساعدة",
+      "GO_TO_HELP_CENTER_CATEGORIES": "الانتقال إلى فئات مركز المساعدة",
+      "GO_TO_HELP_CENTER_LOCALES": "الانتقال إلى لغات مركز المساعدة",
+      "GO_TO_HELP_CENTER_SETTINGS": "الانتقال إلى إعدادات مركز المساعدة",
+      "GO_TO_REPORTS_OVERVIEW": "الانتقال إلى نظرة عامة على التقارير",
+      "GO_TO_CONVERSATION_REPORTS": "الانتقال إلى تقارير المحادثات",
+      "GO_TO_AGENT_REPORTS": "الانتقال إلى تقارير الموظفين",
+      "GO_TO_LABEL_REPORTS": "الانتقال إلى تقارير الوسوم",
+      "GO_TO_INBOX_REPORTS": "الانتقال إلى تقارير صناديق الوارد",
+      "GO_TO_TEAM_REPORTS": "الانتقال إلى تقارير الفرق",
+      "GO_TO_CSAT_REPORTS": "الانتقال إلى تقارير رضا العملاء",
+      "GO_TO_BOT_REPORTS": "الانتقال إلى تقارير الروبوت",
+      "GO_TO_SLA_REPORTS": "الانتقال إلى تقارير SLA",
+      "GO_TO_MONITOR_REPORTS": "الانتقال إلى المراقبة",
+      "GO_TO_SETTINGS_AGENTS": "الانتقال إلى إعدادات الموظفين",
+      "GO_TO_SETTINGS_TEAMS": "الانتقال إلى إعدادات الفرق",
+      "GO_TO_SETTINGS_INBOXES": "الانتقال إلى إعدادات صناديق الوارد",
+      "GO_TO_SETTINGS_TEMPLATES": "الانتقال إلى القوالب",
+      "GO_TO_SETTINGS_LABELS": "الانتقال إلى إعدادات الوسوم",
+      "GO_TO_SETTINGS_CUSTOM_ATTRIBUTES": "الانتقال إلى الحقول المخصصة",
+      "GO_TO_SETTINGS_AUTOMATION": "الانتقال إلى الأتمتة",
+      "GO_TO_SETTINGS_AGENT_BOTS": "الانتقال إلى الروبوتات",
+      "GO_TO_SETTINGS_MACROS": "الانتقال إلى الإجراءات المجمّعة",
+      "GO_TO_SETTINGS_CANNED_RESPONSES": "الانتقال إلى إعدادات الردود الجاهزة",
+      "GO_TO_SETTINGS_SLA": "الانتقال إلى إعدادات SLA",
+      "GO_TO_SETTINGS_APPLICATIONS": "الانتقال إلى إعدادات التطبيقات",
+      "GO_TO_SETTINGS_CONVERSATION_WORKFLOW": "الانتقال إلى سير عمل المحادثات",
+      "GO_TO_SETTINGS_INTEGRATIONS": "الانتقال إلى إعدادات التكاملات",
+      "GO_TO_SETTINGS_DATA": "الانتقال إلى البيانات",
+      "GO_TO_SETTINGS_AUDIT_LOGS": "الانتقال إلى سجل التدقيق",
+      "GO_TO_SETTINGS_CUSTOM_ROLES": "الانتقال إلى الأدوار المخصصة",
+      "GO_TO_SETTINGS_SECURITY": "الانتقال إلى إعدادات الأمان",
+      "GO_TO_SETTINGS_BILLING": "الانتقال إلى الفوترة",
+      "GO_TO_SETTINGS_ACCOUNT": "الانتقال إلى إعدادات الحساب",
+      "GO_TO_SETTINGS_PROFILE": "الانتقال إلى إعدادات الملف الشخصي",
       "ADD_LABELS_TO_CONVERSATION": "إضافة وسم إلى المحادثة",
-      "ASSIGN_AN_AGENT": "تعيين وكيل",
-      "AI_ASSIST": "مساعدة AI",
+      "ASSIGN_AN_AGENT": "إسناد إلى موظف",
+      "AI_ASSIST": "مساعدة الذكاء الاصطناعي",
       "ASSIGN_PRIORITY": "تعيين الأولوية",
-      "ASSIGN_A_TEAM": "تعيين فريق",
-      "EXECUTE_A_MACRO": "Execute a macro",
-      "CONFIRM_BULK_ACTION": "Yes, apply to {n} conversation | Yes, apply to {n} conversations",
+      "ASSIGN_A_TEAM": "إسناد إلى فريق",
+      "EXECUTE_A_MACRO": "تنفيذ إجراء مجمّع",
+      "CONFIRM_BULK_ACTION": "نعم، طبّق على {n} محادثة | نعم، طبّق على {n} محادثات",
       "MUTE_CONVERSATION": "كتم المحادثة",
       "UNMUTE_CONVERSATION": "إلغاء كتم المحادثة",
-      "REMOVE_LABEL_FROM_CONVERSATION": "إزالة الوسم من المحادثة",
+      "REMOVE_LABEL_FROM_CONVERSATION": "إزالة وسم من المحادثة",
       "REOPEN_CONVERSATION": "إعادة فتح المحادثة",
-      "RESOLVE_CONVERSATION": "حل المحادثة",
-      "SEND_TRANSCRIPT": "إرسال نسخة نصية للبريد الإلكتروني",
+      "RESOLVE_CONVERSATION": "إغلاق المحادثة",
+      "SEND_TRANSCRIPT": "إرسال نص المحادثة بالبريد",
       "SNOOZE_CONVERSATION": "تأجيل المحادثة",
-      "UNTIL_NEXT_REPLY": "حتى الرد القادم",
+      "UNTIL_NEXT_REPLY": "حتى الرد التالي",
       "UNTIL_NEXT_WEEK": "حتى الأسبوع القادم",
       "UNTIL_TOMORROW": "حتى الغد",
-      "UNTIL_NEXT_MONTH": "حتي الشهر القادم",
-      "AN_HOUR_FROM_NOW": "حتي ساعة من الأن",
-      "UNTIL_CUSTOM_TIME": "مخصص...",
+      "UNTIL_NEXT_MONTH": "حتى الشهر القادم",
+      "AN_HOUR_FROM_NOW": "لمدة ساعة",
+      "UNTIL_CUSTOM_TIME": "وقت مخصص...",
       "CHANGE_APPEARANCE": "تغيير المظهر",
       "LIGHT_MODE": "فاتح",
-      "DARK_MODE": "مظلم",
-      "SYSTEM_MODE": "النظام",
-      "SNOOZE_NOTIFICATION": "تأجيل الإشعارات",
-      "GO_TO_INBOX": "Go to inbox",
-      "GO_TO_TEAM": "Go to team",
-      "GO_TO_LABEL": "Go to label",
-      "GO_TO_FOLDER": "Go to folder",
-      "GO_TO_SEGMENT": "Go to contact segment",
-      "GO_TO_TAGGED_CONTACTS": "Go to contacts tagged with",
-      "VIEW_CONTACT": "View contact",
-      "COPY_CONVERSATION_LINK": "Copy conversation link",
-      "INSERT_CANNED_RESPONSE": "Insert canned response",
-      "SET_AVAILABILITY": "Set availability",
-      "SWITCH_ACCOUNT": "Switch account",
-      "SWITCH_ASSISTANT": "Switch assistant",
-      "SWITCH_PORTAL": "Switch portal",
-      "KEYBOARD_SHORTCUTS": "Keyboard shortcuts",
-      "SEE_ALL_RESULTS": "See all results for \"{query}\"",
-      "NEW_INBOX": "صندوق الوارد الجديد",
+      "DARK_MODE": "داكن",
+      "SYSTEM_MODE": "حسب النظام",
+      "SNOOZE_NOTIFICATION": "تأجيل الإشعار",
+      "GO_TO_INBOX": "الانتقال إلى صندوق وارد",
+      "GO_TO_TEAM": "الانتقال إلى فريق",
+      "GO_TO_LABEL": "الانتقال إلى وسم",
+      "GO_TO_FOLDER": "الانتقال إلى مجلد",
+      "GO_TO_SEGMENT": "الانتقال إلى شريحة جهات اتصال",
+      "GO_TO_TAGGED_CONTACTS": "الانتقال إلى جهات الاتصال الموسومة بـ",
+      "VIEW_CONTACT": "عرض جهة الاتصال",
+      "COPY_CONVERSATION_LINK": "نسخ رابط المحادثة",
+      "INSERT_CANNED_RESPONSE": "إدراج رد جاهز",
+      "SET_AVAILABILITY": "تعيين حالة التوفّر",
+      "SWITCH_ACCOUNT": "تبديل الحساب",
+      "SWITCH_ASSISTANT": "تبديل المساعد",
+      "SWITCH_PORTAL": "تبديل البوابة",
+      "KEYBOARD_SHORTCUTS": "اختصارات لوحة المفاتيح",
+      "SEE_ALL_RESULTS": "عرض كل نتائج \"{query}\"",
+      "NEW_INBOX": "صندوق وارد جديد",
       "NEW_TEAM": "فريق جديد",
-      "NEW_MACRO": "New macro",
-      "PAGE_DOCS": "{title} documentation",
-      "DELETE_AGENT": "Delete agent",
-      "DELETE_LABEL": "Delete label",
-      "DELETE_CANNED_RESPONSE": "Delete canned response",
-      "DELETE_CUSTOM_ATTRIBUTE": "Delete custom attribute",
+      "NEW_MACRO": "إجراء مجمّع جديد",
+      "PAGE_DOCS": "توثيق {title}",
+      "DELETE_AGENT": "حذف موظف",
+      "DELETE_LABEL": "حذف وسم",
+      "DELETE_CANNED_RESPONSE": "حذف رد جاهز",
+      "DELETE_CUSTOM_ATTRIBUTE": "حذف حقل مخصص",
       "BACK_TO": "العودة إلى {page}",
-      "SWITCH_TAB": "Switch tab",
-      "FILTER_BY_STATUS": "Filter by status",
-      "SORT_BY": "ترتيب حسب",
-      "SHOW_CONTACT_PANEL": "Show contact panel",
-      "HIDE_CONTACT_PANEL": "Hide contact panel"
+      "SWITCH_TAB": "تبديل التبويب",
+      "FILTER_BY_STATUS": "التصفية حسب الحالة",
+      "SORT_BY": "الترتيب حسب",
+      "SHOW_CONTACT_PANEL": "إظهار لوحة جهة الاتصال",
+      "HIDE_CONTACT_PANEL": "إخفاء لوحة جهة الاتصال"
     }
   },
   "DASHBOARD_APPS": {
-    "LOADING_MESSAGE": "جاري جلب تطبيق لوحة التحكم..."
+    "LOADING_MESSAGE": "جارٍ تحميل التطبيق..."
   },
   "COMMON": {
     "OR": "أو",
