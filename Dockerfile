@@ -13,6 +13,7 @@ WORKDIR /app
 # dependencies first: cached until package.json / lockfile change
 RUN pnpm i --frozen-lockfile
 COPY locale/dashboard/ar/ app/javascript/dashboard/i18n/locale/ar/
+COPY locale/fazer-ai/ar/ app/javascript/dashboard/i18n/fazer-ai/locale/ar/
 RUN SECRET_KEY_BASE=precompile_placeholder RAILS_ENV=production RAILS_LOG_TO_STDOUT=enabled \
     NODE_OPTIONS="--max-old-space-size=4096 --openssl-legacy-provider" \
     bundle exec rake assets:precompile
@@ -20,3 +21,4 @@ RUN SECRET_KEY_BASE=precompile_placeholder RAILS_ENV=production RAILS_LOG_TO_STD
 FROM ${BASE}
 COPY --from=build /app/public/vite /app/public/vite
 COPY locale/dashboard/ar/ /app/app/javascript/dashboard/i18n/locale/ar/
+COPY locale/fazer-ai/ar/ /app/app/javascript/dashboard/i18n/fazer-ai/locale/ar/

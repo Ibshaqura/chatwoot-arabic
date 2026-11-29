@@ -5,8 +5,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const [cmd, root, file, trFile] = process.argv.slice(2);
-const base = path.join(root, 'app/javascript/dashboard/i18n/locale');
+const [cmd, root, fileArg, trFile] = process.argv.slice(2);
+// "fazer-ai:<file>.json" targets the fork's own translation tree
+const isFork = fileArg.startsWith('fazer-ai:');
+const file = isFork ? fileArg.slice('fazer-ai:'.length) : fileArg;
+const base = path.join(root, isFork ? 'app/javascript/dashboard/i18n/fazer-ai/locale' : 'app/javascript/dashboard/i18n/locale');
+fs.mkdirSync(path.join(base, 'ar'), { recursive: true });
 const read = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {});
 const flat = (o, p = '', out = {}) => {
   for (const [k, v] of Object.entries(o || {})) {
