@@ -180,55 +180,55 @@
   },
   "REPORT": {
     "HEADER": "المحادثات",
-    "LOADING_CHART": "تحميل بيانات الرسم البياني...",
-    "NO_ENOUGH_DATA": "لم يتم جمع بيانات بقدر كافي لإنشاء التقرير، الرجاء المحاولة مرة أخرى لاحقاً.",
+    "LOADING_CHART": "جارٍ تحميل بيانات الرسم...",
+    "NO_ENOUGH_DATA": "لا توجد بيانات كافية لإنشاء التقرير بعد. يُرجى المحاولة لاحقاً.",
     "DOWNLOAD_CONVERSATION_REPORTS": "تنزيل تقارير المحادثات",
-    "DATA_FETCHING_FAILED": "Failed to fetch data, please try again later.",
-    "SUMMARY_FETCHING_FAILED": "Failed to fetch summary, please try again later.",
+    "DATA_FETCHING_FAILED": "تعذّر جلب البيانات. يُرجى المحاولة لاحقاً.",
+    "SUMMARY_FETCHING_FAILED": "تعذّر جلب الملخص. يُرجى المحاولة لاحقاً.",
     "METRICS": {
       "CONVERSATIONS": {
         "NAME": "المحادثات",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "INCOMING_MESSAGES": {
         "NAME": "الرسائل الواردة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "OUTGOING_MESSAGES": {
-        "NAME": "الرسائل الصادرة",
-        "DESC": "(الإجمالي)"
+        "NAME": "الرسائل المرسلة",
+        "DESC": "( الإجمالي )"
       },
       "FIRST_RESPONSE_TIME": {
-        "NAME": "وقت الاستجابة الأولى",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_DESCRIPTION": "Based on {count} conversation | Based on {count} conversations",
-        "TOOLTIP_TEXT": "وقت الرد الأول هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الرد الأول",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_DESCRIPTION": "بناءً على {count} محادثة | بناءً على {count} محادثات",
+        "TOOLTIP_TEXT": "زمن الرد الأول {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_TIME": {
-        "NAME": "وقت إغلاق المحادثات",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_DESCRIPTION": "Based on {count} conversation | Based on {count} conversations",
-        "TOOLTIP_TEXT": "وقت الحل هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الإغلاق",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_DESCRIPTION": "بناءً على {count} محادثة | بناءً على {count} محادثات",
+        "TOOLTIP_TEXT": "زمن الإغلاق {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_COUNT": {
-        "NAME": "عدد مرات الإغلاق",
-        "DESC": "(الإجمالي)"
+        "NAME": "عدد المحادثات المغلقة",
+        "DESC": "( الإجمالي )"
       },
       "BOT_RESOLUTION_COUNT": {
-        "NAME": "عدد مرات الإغلاق",
-        "DESC": "(الإجمالي)"
+        "NAME": "عدد المحادثات المغلقة",
+        "DESC": "( الإجمالي )"
       },
       "BOT_HANDOFF_COUNT": {
-        "NAME": "Handoff Count",
-        "DESC": "(الإجمالي)"
+        "NAME": "عدد التحويلات إلى موظف",
+        "DESC": "( الإجمالي )"
       },
       "REPLY_TIME": {
-        "NAME": "وقت انتظار العميل",
-        "TOOLTIP_LABEL": "Waiting time",
-        "TOOLTIP_DESCRIPTION": "Based on {count} reply | Based on {count} replies",
-        "TOOLTIP_TEXT": "وقت الانتظار هو {metricValue} (بناء على ردود {conversationCount})",
+        "NAME": "زمن انتظار العميل",
+        "TOOLTIP_LABEL": "زمن الانتظار",
+        "TOOLTIP_DESCRIPTION": "بناءً على {count} رد | بناءً على {count} ردود",
+        "TOOLTIP_TEXT": "زمن الانتظار {metricValue} (بناءً على {conversationCount} رد)",
         "DESC": ""
       }
     },
@@ -236,18 +236,18 @@
       "LAST_7_DAYS": "آخر 7 أيام",
       "LAST_14_DAYS": "آخر 14 يوماً",
       "LAST_30_DAYS": "آخر 30 يوماً",
-      "THIS_MONTH": "This month",
-      "LAST_MONTH": "Last month",
+      "THIS_MONTH": "هذا الشهر",
+      "LAST_MONTH": "الشهر الماضي",
       "LAST_3_MONTHS": "آخر 3 أشهر",
       "LAST_6_MONTHS": "آخر 6 أشهر",
-      "LAST_YEAR": "العام الماضي",
-      "CUSTOM_DATE_RANGE": "تحديد نطاق المدة"
+      "LAST_YEAR": "السنة الماضية",
+      "CUSTOM_DATE_RANGE": "فترة مخصصة"
     },
     "CUSTOM_DATE_RANGE": {
       "CONFIRM": "تطبيق",
-      "PLACEHOLDER": "اختر نطاق المدة"
+      "PLACEHOLDER": "اختر الفترة الزمنية"
     },
-    "GROUP_BY_FILTER_DROPDOWN_LABEL": "تجميع بواسطة",
+    "GROUP_BY_FILTER_DROPDOWN_LABEL": "التجميع حسب",
     "DURATION_FILTER_LABEL": "المدة",
     "GROUPING_OPTIONS": {
       "DAY": "اليوم",
@@ -301,74 +301,74 @@
     ],
     "BUSINESS_HOURS": "ساعات العمل",
     "FILTER_ACTIONS": {
-      "CLEAR_FILTER": "Clear filter",
-      "EMPTY_LIST": "لم يتم العثور على النتائج"
+      "CLEAR_FILTER": "مسح التصفية",
+      "EMPTY_LIST": "لا توجد نتائج"
     },
     "DRILLDOWN": {
-      "TITLE": "{metric} details",
-      "RESULT_COUNT_CONVERSATION": "{count} conversation | {count} conversations",
-      "RESULT_COUNT_MESSAGE": "{count} message | {count} messages",
-      "EMPTY": "No records found for this bar.",
-      "ERROR": "Could not load records. Please try again.",
-      "ADMIN_ONLY": "Only administrators can drill down into report records.",
-      "LOAD_MORE": "Load more",
-      "PREVIOUS_BUCKET": "Previous bar",
-      "NEXT_BUCKET": "Next bar",
+      "TITLE": "تفاصيل {metric}",
+      "RESULT_COUNT_CONVERSATION": "{count} محادثة | {count} محادثات",
+      "RESULT_COUNT_MESSAGE": "{count} رسالة | {count} رسائل",
+      "EMPTY": "لا توجد سجلات لهذا العمود.",
+      "ERROR": "تعذّر تحميل السجلات. يُرجى المحاولة مرة أخرى.",
+      "ADMIN_ONLY": "يستطيع المدراء فقط استعراض تفاصيل سجلات التقارير.",
+      "LOAD_MORE": "تحميل المزيد",
+      "PREVIOUS_BUCKET": "العمود السابق",
+      "NEXT_BUCKET": "العمود التالي",
       "VIEW_ALL": "عرض الكل",
-      "UNKNOWN_CONTACT": "Unknown contact",
-      "UNKNOWN_INBOX": "Unknown inbox",
-      "UNASSIGNED_AGENT": "غير مسند",
-      "NO_MESSAGE_CONTENT": "No message content",
-      "MESSAGE_CREATED_AT": "Message created at {time}",
-      "EVENT_OCCURRED_AT": "Event occurred at {time}",
-      "INCOMING_MESSAGE": "Incoming message",
-      "OUTGOING_MESSAGE": "Outgoing message"
+      "UNKNOWN_CONTACT": "جهة اتصال غير معروفة",
+      "UNKNOWN_INBOX": "صندوق وارد غير معروف",
+      "UNASSIGNED_AGENT": "غير مُسندة",
+      "NO_MESSAGE_CONTENT": "لا يوجد محتوى للرسالة",
+      "MESSAGE_CREATED_AT": "أُنشئت الرسالة في {time}",
+      "EVENT_OCCURRED_AT": "وقع الحدث في {time}",
+      "INCOMING_MESSAGE": "رسالة واردة",
+      "OUTGOING_MESSAGE": "رسالة صادرة"
     },
     "PAGINATION": {
-      "RESULTS": "Showing {start} to {end} of {total} results",
-      "PER_PAGE_TEMPLATE": "{size} / page"
+      "RESULTS": "عرض {start} إلى {end} من أصل {total} نتيجة",
+      "PER_PAGE_TEMPLATE": "{size} / صفحة"
     }
   },
   "AGENT_REPORTS": {
-    "HEADER": "نظرة عامة للوكلاء",
-    "DESCRIPTION": "Easily track agent performance with key metrics such as conversations, response times, resolution times, and resolved cases. Click an agent's name to learn more.",
-    "LOADING_CHART": "جاري جلب بيانات الرسم البياني...",
-    "NO_ENOUGH_DATA": "لم يتم جمع بيانات بقدر كافي لإنشاء التقرير، الرجاء المحاولة مرة أخرى لاحقاً.",
-    "DOWNLOAD_AGENT_REPORTS": "تنزيل تقارير الوكيل",
-    "FILTER_DROPDOWN_LABEL": "اختر وكيل",
+    "HEADER": "نظرة عامة على الموظفين",
+    "DESCRIPTION": "تابع أداء الموظفين بسهولة عبر مقاييس أساسية مثل المحادثات وزمن الرد وزمن الإغلاق والحالات المغلقة. اضغط على اسم الموظف لمزيد من التفاصيل.",
+    "LOADING_CHART": "جارٍ تحميل بيانات الرسم...",
+    "NO_ENOUGH_DATA": "لا توجد بيانات كافية لإنشاء التقرير بعد. يُرجى المحاولة لاحقاً.",
+    "DOWNLOAD_AGENT_REPORTS": "تنزيل تقارير الموظفين",
+    "FILTER_DROPDOWN_LABEL": "اختر موظفاً",
     "FILTERS": {
       "INPUT_PLACEHOLDER": {
-        "AGENTS": "البحث عن وكلاء"
+        "AGENTS": "ابحث عن موظف"
       }
     },
     "METRICS": {
       "CONVERSATIONS": {
         "NAME": "المحادثات",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "INCOMING_MESSAGES": {
         "NAME": "الرسائل الواردة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "OUTGOING_MESSAGES": {
         "NAME": "الرسائل الصادرة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "FIRST_RESPONSE_TIME": {
-        "NAME": "وقت الاستجابة الأولى",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_TEXT": "وقت الرد الأول هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الرد الأول",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_TEXT": "زمن الرد الأول {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_TIME": {
-        "NAME": "وقت إغلاق المحادثات",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_TEXT": "وقت الحل هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الإغلاق",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_TEXT": "زمن الإغلاق {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_COUNT": {
-        "NAME": "عدد مرات الإغلاق",
-        "DESC": "(الإجمالي)"
+        "NAME": "عدد المحادثات المغلقة",
+        "DESC": "( الإجمالي )"
       }
     },
     "DATE_RANGE": [
@@ -399,49 +399,49 @@
     ],
     "CUSTOM_DATE_RANGE": {
       "CONFIRM": "تطبيق",
-      "PLACEHOLDER": "اختر نطاق المدة"
+      "PLACEHOLDER": "اختر الفترة الزمنية"
     }
   },
   "LABEL_REPORTS": {
-    "HEADER": "نظرة عامة على التسميات",
-    "DESCRIPTION": "Track label performance with key metrics including conversations, response times, resolution times, and resolved cases. Click a label name for detailed insights.",
-    "LOADING_CHART": "تحميل بيانات الرسم البياني...",
-    "NO_ENOUGH_DATA": "لم يتم جمع بيانات بقدر كافي لإنشاء التقرير، الرجاء المحاولة مرة أخرى لاحقاً.",
-    "DOWNLOAD_LABEL_REPORTS": "تحميل تقارير التسمية",
-    "FILTER_DROPDOWN_LABEL": "حدد التسمية",
+    "HEADER": "نظرة عامة على الوسوم",
+    "DESCRIPTION": "تابع أداء الوسوم عبر مقاييس أساسية تشمل المحادثات وزمن الرد وزمن الإغلاق والحالات المغلقة. اضغط على اسم الوسم لتفاصيل أكثر.",
+    "LOADING_CHART": "جارٍ تحميل بيانات الرسم...",
+    "NO_ENOUGH_DATA": "لا توجد بيانات كافية لإنشاء التقرير بعد. يُرجى المحاولة لاحقاً.",
+    "DOWNLOAD_LABEL_REPORTS": "تنزيل تقارير الوسوم",
+    "FILTER_DROPDOWN_LABEL": "اختر وسماً",
     "FILTERS": {
       "INPUT_PLACEHOLDER": {
-        "LABELS": "ابحث عن تصنيفات"
+        "LABELS": "ابحث عن وسم"
       }
     },
     "METRICS": {
       "CONVERSATIONS": {
         "NAME": "المحادثات",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "INCOMING_MESSAGES": {
         "NAME": "الرسائل الواردة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "OUTGOING_MESSAGES": {
         "NAME": "الرسائل الصادرة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "FIRST_RESPONSE_TIME": {
-        "NAME": "وقت الاستجابة الأولى",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_TEXT": "وقت الرد الأول هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الرد الأول",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_TEXT": "زمن الرد الأول {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_TIME": {
-        "NAME": "وقت إغلاق المحادثات",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_TEXT": "وقت الحل هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الإغلاق",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_TEXT": "زمن الإغلاق {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_COUNT": {
-        "NAME": "عدد مرات الإغلاق",
-        "DESC": "(الإجمالي)"
+        "NAME": "عدد المحادثات المغلقة",
+        "DESC": "( الإجمالي )"
       }
     },
     "DATE_RANGE": [
@@ -472,51 +472,51 @@
     ],
     "CUSTOM_DATE_RANGE": {
       "CONFIRM": "تطبيق",
-      "PLACEHOLDER": "اختر نطاق المدة"
+      "PLACEHOLDER": "اختر الفترة الزمنية"
     }
   },
   "INBOX_REPORTS": {
-    "HEADER": "نظرة عامة على صندوق الوارد",
-    "DESCRIPTION": "Quickly view your inbox performance with key metrics like conversations, response times, resolution times, and resolved cases—all in one place. Click an inbox name for more details.",
-    "LOADING_CHART": "تحميل بيانات الرسم البياني...",
-    "NO_ENOUGH_DATA": "لم يتم جمع بيانات بقدر كافي لإنشاء التقرير، الرجاء المحاولة مرة أخرى لاحقاً.",
-    "DOWNLOAD_INBOX_REPORTS": "تحميل تقارير صندوق الوارد",
-    "FILTER_DROPDOWN_LABEL": "اختر صندوق الوارد",
-    "ALL_INBOXES": "All Inboxes",
-    "SEARCH_INBOX": "Search Inbox",
+    "HEADER": "نظرة عامة على صناديق الوارد",
+    "DESCRIPTION": "اطّلع سريعاً على أداء صناديق الوارد عبر مقاييس أساسية مثل المحادثات وزمن الرد وزمن الإغلاق والحالات المغلقة، في مكان واحد. اضغط على اسم الصندوق لمزيد من التفاصيل.",
+    "LOADING_CHART": "جارٍ تحميل بيانات الرسم...",
+    "NO_ENOUGH_DATA": "لا توجد بيانات كافية لإنشاء التقرير بعد. يُرجى المحاولة لاحقاً.",
+    "DOWNLOAD_INBOX_REPORTS": "تنزيل تقارير صناديق الوارد",
+    "FILTER_DROPDOWN_LABEL": "اختر صندوق وارد",
+    "ALL_INBOXES": "كل صناديق الوارد",
+    "SEARCH_INBOX": "ابحث عن صندوق وارد",
     "FILTERS": {
       "INPUT_PLACEHOLDER": {
-        "INBOXES": "Search inboxes"
+        "INBOXES": "ابحث عن صندوق وارد"
       }
     },
     "METRICS": {
       "CONVERSATIONS": {
         "NAME": "المحادثات",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "INCOMING_MESSAGES": {
         "NAME": "الرسائل الواردة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "OUTGOING_MESSAGES": {
         "NAME": "الرسائل الصادرة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "FIRST_RESPONSE_TIME": {
-        "NAME": "وقت الاستجابة الأولى",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_TEXT": "وقت الرد الأول هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الرد الأول",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_TEXT": "زمن الرد الأول {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_TIME": {
-        "NAME": "وقت إغلاق المحادثات",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_TEXT": "وقت الحل هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الإغلاق",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_TEXT": "زمن الإغلاق {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_COUNT": {
-        "NAME": "عدد مرات الإغلاق",
-        "DESC": "(الإجمالي)"
+        "NAME": "عدد المحادثات المغلقة",
+        "DESC": "( الإجمالي )"
       }
     },
     "DATE_RANGE": [
@@ -547,52 +547,52 @@
     ],
     "CUSTOM_DATE_RANGE": {
       "CONFIRM": "تطبيق",
-      "PLACEHOLDER": "اختر نطاق المدة"
+      "PLACEHOLDER": "اختر الفترة الزمنية"
     }
   },
   "TEAM_REPORTS": {
-    "HEADER": "نظرة عامة للفريق",
-    "DESCRIPTION": "Get a snapshot of your team's performance with essential metrics, including conversations, response times, resolution times, and resolved cases. Click a team name for more details.",
-    "LOADING_CHART": "تحميل بيانات الرسم البياني...",
-    "NO_ENOUGH_DATA": "لم يتم جمع بيانات بقدر كافي لإنشاء التقرير، الرجاء المحاولة مرة أخرى لاحقاً.",
-    "DOWNLOAD_TEAM_REPORTS": "تحميل تقارير الفريق",
-    "FILTER_DROPDOWN_LABEL": "اختيار فريق",
+    "HEADER": "نظرة عامة على الفرق",
+    "DESCRIPTION": "احصل على لمحة عن أداء فريقك عبر مقاييس أساسية تشمل المحادثات وزمن الرد وزمن الإغلاق والحالات المغلقة. اضغط على اسم الفريق لمزيد من التفاصيل.",
+    "LOADING_CHART": "جارٍ تحميل بيانات الرسم...",
+    "NO_ENOUGH_DATA": "لا توجد بيانات كافية لإنشاء التقرير بعد. يُرجى المحاولة لاحقاً.",
+    "DOWNLOAD_TEAM_REPORTS": "تنزيل تقارير الفرق",
+    "FILTER_DROPDOWN_LABEL": "اختر فريقاً",
     "FILTERS": {
       "ADD_FILTER": "إضافة تصفية",
       "CLEAR_ALL": "مسح الكل",
-      "NO_FILTER": "لا توجد عوامل تصفية متوفرة",
+      "NO_FILTER": "لا توجد تصفيات متاحة",
       "INPUT_PLACEHOLDER": {
-        "TEAMS": "البحث عن فريق"
+        "TEAMS": "ابحث عن فريق"
       }
     },
     "METRICS": {
       "CONVERSATIONS": {
         "NAME": "المحادثات",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "INCOMING_MESSAGES": {
         "NAME": "الرسائل الواردة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "OUTGOING_MESSAGES": {
         "NAME": "الرسائل الصادرة",
-        "DESC": "(الإجمالي)"
+        "DESC": "( الإجمالي )"
       },
       "FIRST_RESPONSE_TIME": {
-        "NAME": "وقت الاستجابة الأولى",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_TEXT": "وقت الرد الأول هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الرد الأول",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_TEXT": "زمن الرد الأول {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_TIME": {
-        "NAME": "وقت إغلاق المحادثات",
-        "DESC": "(متوسط)",
-        "INFO_TEXT": "العدد الإجمالي للمحادثات المستخدمة في الحساب:",
-        "TOOLTIP_TEXT": "وقت الحل هو {metricValue} (على أساس {conversationCount} محادثات)"
+        "NAME": "زمن الإغلاق",
+        "DESC": "( المتوسط )",
+        "INFO_TEXT": "عدد المحادثات المستخدمة في الحساب:",
+        "TOOLTIP_TEXT": "زمن الإغلاق {metricValue} (بناءً على {conversationCount} محادثة)"
       },
       "RESOLUTION_COUNT": {
-        "NAME": "عدد مرات الإغلاق",
-        "DESC": "(الإجمالي)"
+        "NAME": "عدد المحادثات المغلقة",
+        "DESC": "( الإجمالي )"
       }
     },
     "DATE_RANGE": [
@@ -623,27 +623,27 @@
     ],
     "CUSTOM_DATE_RANGE": {
       "CONFIRM": "تطبيق",
-      "PLACEHOLDER": "اختر نطاق المدة"
+      "PLACEHOLDER": "اختر الفترة الزمنية"
     }
   },
   "CSAT_REPORTS": {
-    "HEADER": "تقارير CSAT",
-    "NO_RECORDS": "No responses yet",
-    "NO_RECORDS_DESCRIPTION": "CSAT survey responses will appear here once customers start providing feedback.",
-    "DOWNLOAD": "تحميل تقرير رضاء خدمة العملاء",
-    "DOWNLOAD_FAILED": "Failed to download CSAT Reports",
+    "HEADER": "تقارير رضا العملاء",
+    "NO_RECORDS": "لا توجد ردود بعد",
+    "NO_RECORDS_DESCRIPTION": "ستظهر هنا ردود استبيان رضا العملاء عندما يبدأ العملاء بتقييم الخدمة.",
+    "DOWNLOAD": "تنزيل تقارير رضا العملاء",
+    "DOWNLOAD_FAILED": "تعذّر تنزيل تقارير رضا العملاء",
     "FILTERS": {
       "ADD_FILTER": "إضافة تصفية",
       "CLEAR_ALL": "مسح الكل",
-      "NO_FILTER": "لا توجد عوامل تصفية متوفرة",
+      "NO_FILTER": "لا توجد تصفيات متاحة",
       "INPUT_PLACEHOLDER": {
-        "AGENTS": "البحث عن وكلاء",
-        "INBOXES": "Search inboxes",
-        "TEAMS": "البحث عن فريق",
-        "RATINGS": "البحث في التقييمات"
+        "AGENTS": "ابحث عن موظف",
+        "INBOXES": "ابحث عن صندوق وارد",
+        "TEAMS": "ابحث عن فريق",
+        "RATINGS": "ابحث في التقييمات"
       },
       "AGENTS": {
-        "LABEL": "وكيل الدعم"
+        "LABEL": "الموظف"
       },
       "INBOXES": {
         "LABEL": "صندوق الوارد"
@@ -657,198 +657,198 @@
     },
     "TABLE": {
       "HEADER": {
-        "CONTACT_NAME": "جهات الاتصال",
-        "AGENT_NAME": "وكيل الدعم",
+        "CONTACT_NAME": "جهة الاتصال",
+        "AGENT_NAME": "الموظف",
         "RATING": "التقييم",
-        "FEEDBACK_TEXT": "تعليق الملاحظات",
-        "CONVERSATION": "المحادثات",
-        "CUSTOMER": "عميل",
-        "RESPONSE": "الردود",
-        "HANDLED_BY": "تمت معالجتها بواسطة"
+        "FEEDBACK_TEXT": "تعليق العميل",
+        "CONVERSATION": "المحادثة",
+        "CUSTOMER": "العميل",
+        "RESPONSE": "الرد",
+        "HANDLED_BY": "تولّاها"
       },
       "UNKNOWN_CUSTOMER": "عميل غير معروف"
     },
-    "NO_AGENT": "لم يتم تعيين وكيل",
-    "NO_FEEDBACK": "لا توجد ملاحظات مقدمة",
+    "NO_AGENT": "لا يوجد موظف مُسند",
+    "NO_FEEDBACK": "لا يوجد تعليق",
     "METRIC": {
       "TOTAL_RESPONSES": {
         "LABEL": "إجمالي الردود",
-        "TOOLTIP": "العدد الإجمالي للردود التي تم جمعها"
+        "TOOLTIP": "إجمالي عدد الردود المجمّعة"
       },
       "SATISFACTION_SCORE": {
-        "LABEL": "درجة الرضا",
-        "TOOLTIP": "العدد الإجمالي للردود الإيجابية/ العدد الإجمالي للردود * 100"
+        "LABEL": "نسبة الرضا",
+        "TOOLTIP": "عدد الردود الإيجابية ÷ إجمالي الردود × 100"
       },
       "RESPONSE_RATE": {
         "LABEL": "معدل الاستجابة",
-        "TOOLTIP": "العدد الإجمالي للردود / العدد الإجمالي لرسائل الاستقصاء التي أرسلتها CSAT * 100"
+        "TOOLTIP": "إجمالي الردود ÷ عدد رسائل استبيان الرضا المرسلة × 100"
       },
-      "RATING_DISTRIBUTION": "توزيع التقييم"
+      "RATING_DISTRIBUTION": "توزيع التقييمات"
     },
     "REVIEW_NOTES": {
       "TITLE": "ملاحظات المراجعة",
-      "PLACEHOLDER": "إضافة ملاحظات مراجعة حول هذا التقييم...",
+      "PLACEHOLDER": "أضف ملاحظات مراجعة حول هذا التقييم...",
       "SAVE": "حفظ",
       "CANCEL": "إلغاء",
-      "SAVING": "جاري الحفظ...",
+      "SAVING": "جارٍ الحفظ...",
       "SAVED": "تم حفظ الملاحظات بنجاح",
-      "SAVE_ERROR": "فشل في حفظ الملاحظات",
-      "UPDATED_BY": "تم التحديث بواسطة {name} {time}",
-      "UPDATED_BY_LABEL": "تم التحديث بواسطة",
+      "SAVE_ERROR": "تعذّر حفظ الملاحظات",
+      "UPDATED_BY": "حدّثها {name} {time}",
+      "UPDATED_BY_LABEL": "حدّثها",
       "PAYWALL": {
-        "TITLE": "قم بالترقية لإضافة ملاحظات المراجعة",
-        "AVAILABLE_ON": "ميزة مراجعة الملاحظات متاحة فقط في الخطط Business و Enterprise.",
-        "UPGRADE_PROMPT": "Add internal context to every CSAT response with review notes. Capture what really happened, spot patterns faster, and make better decisions from your feedback.",
+        "TITLE": "رقِّ خطتك لإضافة ملاحظات المراجعة",
+        "AVAILABLE_ON": "ميزة ملاحظات المراجعة متاحة فقط في خطتي Business وEnterprise.",
+        "UPGRADE_PROMPT": "أضف سياقاً داخلياً لكل رد على استبيان الرضا عبر ملاحظات المراجعة. وثّق ما حدث فعلاً، والحظ الأنماط أسرع، واتخذ قرارات أفضل بناءً على آراء العملاء.",
         "UPGRADE_NOW": "الترقية الآن",
-        "CANCEL_ANYTIME": "You can change or cancel your plan anytime"
+        "CANCEL_ANYTIME": "يمكنك تغيير خطتك أو إلغاؤها في أي وقت"
       }
     }
   },
   "BOT_REPORTS": {
-    "HEADER": "Bot Reports",
+    "HEADER": "تقارير الروبوت",
     "METRIC": {
       "TOTAL_CONVERSATIONS": {
-        "LABEL": "No. of Conversations",
-        "TOOLTIP": "Total number of conversations handled by the bot"
+        "LABEL": "عدد المحادثات",
+        "TOOLTIP": "إجمالي المحادثات التي تولّاها الروبوت"
       },
       "TOTAL_RESPONSES": {
-        "LABEL": "Total Responses",
-        "TOOLTIP": "Total number of responses sent by the bot"
+        "LABEL": "إجمالي الردود",
+        "TOOLTIP": "إجمالي الردود التي أرسلها الروبوت"
       },
       "RESOLUTION_RATE": {
-        "LABEL": "Resolution Rate",
-        "TOOLTIP": "Total number of conversations resolved by the bot / Total number of conversations handled by the bot * 100"
+        "LABEL": "معدل الإغلاق",
+        "TOOLTIP": "المحادثات التي أغلقها الروبوت ÷ المحادثات التي تولّاها الروبوت × 100"
       },
       "HANDOFF_RATE": {
-        "LABEL": "Handoff Rate",
-        "TOOLTIP": "Total number of conversations handed off to agents / Total number of conversations handled by the bot * 100"
+        "LABEL": "معدل التحويل",
+        "TOOLTIP": "المحادثات المحوّلة إلى الموظفين ÷ المحادثات التي تولّاها الروبوت × 100"
       }
     }
   },
   "OVERVIEW_REPORTS": {
     "HEADER": "نظرة عامة",
     "LIVE": "مباشر",
-    "HEATMAP_ARIA_LABEL": "{metric} by day and hour",
+    "HEATMAP_ARIA_LABEL": "{metric} حسب اليوم والساعة",
     "ACCOUNT_CONVERSATIONS": {
       "HEADER": "المحادثات المفتوحة",
       "LOADING_MESSAGE": "جارٍ تحميل مقاييس المحادثات...",
-      "OPEN": "فتح",
-      "UNATTENDED": "بدون حضور",
-      "UNASSIGNED": "غير مسند",
-      "PENDING": "معلق"
+      "OPEN": "مفتوحة",
+      "UNATTENDED": "بلا رد",
+      "UNASSIGNED": "غير مُسندة",
+      "PENDING": "معلّقة"
     },
     "CONVERSATION_HEATMAP": {
-      "HEADER": "Conversation Traffic",
-      "NO_CONVERSATIONS": "No conversations",
-      "CONVERSATION": "{count} conversation",
-      "CONVERSATIONS": "{count} conversations",
+      "HEADER": "حركة المحادثات",
+      "NO_CONVERSATIONS": "لا توجد محادثات",
+      "CONVERSATION": "{count} محادثة",
+      "CONVERSATIONS": "{count} محادثات",
       "DOWNLOAD_REPORT": "تنزيل التقرير"
     },
     "RESOLUTION_HEATMAP": {
-      "HEADER": "Resolutions",
-      "NO_CONVERSATIONS": "No conversations",
-      "CONVERSATION": "{count} conversation",
-      "CONVERSATIONS": "{count} conversations",
+      "HEADER": "المحادثات المغلقة",
+      "NO_CONVERSATIONS": "لا توجد محادثات",
+      "CONVERSATION": "{count} محادثة",
+      "CONVERSATIONS": "{count} محادثات",
       "DOWNLOAD_REPORT": "تنزيل التقرير"
     },
     "AGENT_CONVERSATIONS": {
-      "HEADER": "المحادثات من قبل الوكلاء",
-      "LOADING_MESSAGE": "جاري تحميل مقاييس الوكيل...",
-      "NO_AGENTS": "لا توجد أي محادثات من قبل الوكلاء",
+      "HEADER": "المحادثات حسب الموظفين",
+      "LOADING_MESSAGE": "جارٍ تحميل مقاييس الموظفين...",
+      "NO_AGENTS": "لا توجد محادثات لدى الموظفين",
       "TABLE_HEADER": {
-        "AGENT": "موظف الدعم",
-        "OPEN": "فتح",
-        "UNATTENDED": "بدون حضور",
+        "AGENT": "الموظف",
+        "OPEN": "مفتوحة",
+        "UNATTENDED": "بلا رد",
         "STATUS": "الحالة"
       }
     },
     "TEAM_CONVERSATIONS": {
-      "ALL_TEAMS": "All Teams",
-      "HEADER": "Conversations by teams",
-      "LOADING_MESSAGE": "Loading team metrics...",
-      "NO_TEAMS": "There is no data available",
+      "ALL_TEAMS": "كل الفرق",
+      "HEADER": "المحادثات حسب الفرق",
+      "LOADING_MESSAGE": "جارٍ تحميل مقاييس الفرق...",
+      "NO_TEAMS": "لا توجد بيانات متاحة",
       "TABLE_HEADER": {
         "TEAM": "الفريق",
-        "OPEN": "فتح",
-        "UNATTENDED": "بدون حضور",
+        "OPEN": "مفتوحة",
+        "UNATTENDED": "بلا رد",
         "STATUS": "الحالة"
       }
     },
     "AGENT_STATUS": {
-      "HEADER": "حالة الوكيل",
+      "HEADER": "حالة الموظفين",
       "ONLINE": "متصل",
       "BUSY": "مشغول",
       "OFFLINE": "غير متصل"
     }
   },
   "DAYS_OF_WEEK": {
-    "SUNDAY": "Sunday",
-    "MONDAY": "Monday",
-    "TUESDAY": "Tuesday",
-    "WEDNESDAY": "Wednesday",
-    "THURSDAY": "Thursday",
-    "FRIDAY": "Friday",
-    "SATURDAY": "Saturday"
+    "SUNDAY": "الأحد",
+    "MONDAY": "الاثنين",
+    "TUESDAY": "الثلاثاء",
+    "WEDNESDAY": "الأربعاء",
+    "THURSDAY": "الخميس",
+    "FRIDAY": "الجمعة",
+    "SATURDAY": "السبت"
   },
   "SLA_REPORTS": {
-    "HEADER": "SLA Reports",
-    "NO_RECORDS": "SLA applied conversations are not available.",
-    "LOADING": "Loading SLA data...",
-    "DOWNLOAD_SLA_REPORTS": "Download SLA reports",
-    "DOWNLOAD_FAILED": "Failed to download SLA Reports",
+    "HEADER": "تقارير اتفاقيات مستوى الخدمة (SLA)",
+    "NO_RECORDS": "لا توجد محادثات مطبّق عليها SLA.",
+    "LOADING": "جارٍ تحميل بيانات SLA...",
+    "DOWNLOAD_SLA_REPORTS": "تنزيل تقارير SLA",
+    "DOWNLOAD_FAILED": "تعذّر تنزيل تقارير SLA",
     "DROPDOWN": {
-      "ADD_FIlTER": "إضافة فلتر",
-      "CLEAR_ALL": "Clear all",
-      "CLEAR_FILTER": "Clear filter",
-      "EMPTY_LIST": "لم يتم العثور على النتائج",
-      "NO_FILTER": "No filters available",
-      "SEARCH": "Search filter",
+      "ADD_FIlTER": "إضافة تصفية",
+      "CLEAR_ALL": "مسح الكل",
+      "CLEAR_FILTER": "مسح التصفية",
+      "EMPTY_LIST": "لا توجد نتائج",
+      "NO_FILTER": "لا توجد تصفيات متاحة",
+      "SEARCH": "ابحث في التصفيات",
       "INPUT_PLACEHOLDER": {
-        "SLA": "SLA name",
+        "SLA": "اسم SLA",
         "AGENTS": "اسم الموظف",
         "INBOXES": "اسم صندوق الوارد",
         "LABELS": "اسم الوسم",
         "TEAMS": "اسم الفريق"
       },
-      "SLA": "SLA Policy",
+      "SLA": "سياسة SLA",
       "INBOXES": "صندوق الوارد",
-      "AGENTS": "موظف الدعم",
+      "AGENTS": "الموظف",
       "LABELS": "الوسم",
       "TEAMS": "الفريق"
     },
     "WITH": "مع",
     "METRICS": {
       "HIT_RATE": {
-        "LABEL": "Hit Rate",
-        "TOOLTIP": "Percentage of SLAs created were completed successfully"
+        "LABEL": "نسبة الالتزام",
+        "TOOLTIP": "نسبة اتفاقيات SLA التي اكتملت بنجاح"
       },
       "NO_OF_MISSES": {
-        "LABEL": "Number of Misses",
-        "TOOLTIP": "Total SLA misses in a certain period"
+        "LABEL": "عدد الإخفاقات",
+        "TOOLTIP": "إجمالي إخفاقات SLA في فترة محددة"
       },
       "NO_OF_CONVERSATIONS": {
-        "LABEL": "Number of Conversations",
-        "TOOLTIP": "Total number of conversations with SLA"
+        "LABEL": "عدد المحادثات",
+        "TOOLTIP": "إجمالي المحادثات المطبّق عليها SLA"
       }
     },
     "TABLE": {
       "HEADER": {
-        "POLICY": "Policy",
-        "CONVERSATION": "المحادثات",
-        "AGENT": "وكيل الدعم"
+        "POLICY": "السياسة",
+        "CONVERSATION": "المحادثة",
+        "AGENT": "الموظف"
       },
-      "VIEW_DETAILS": "View Details"
+      "VIEW_DETAILS": "عرض التفاصيل"
     }
   },
   "SUMMARY_REPORTS": {
     "INBOX": "صندوق الوارد",
-    "AGENT": "وكيل الدعم",
+    "AGENT": "الموظف",
     "TEAM": "الفريق",
     "LABEL": "الوسم",
-    "AVG_RESOLUTION_TIME": "Avg. Resolution Time",
-    "AVG_FIRST_RESPONSE_TIME": "Avg. First Response Time",
-    "AVG_REPLY_TIME": "Avg. Customer Waiting Time",
-    "RESOLUTION_COUNT": "عدد مرات الإغلاق",
+    "AVG_RESOLUTION_TIME": "متوسط زمن الإغلاق",
+    "AVG_FIRST_RESPONSE_TIME": "متوسط زمن الرد الأول",
+    "AVG_REPLY_TIME": "متوسط زمن انتظار العميل",
+    "RESOLUTION_COUNT": "عدد المحادثات المغلقة",
     "CONVERSATIONS": "عدد المحادثات"
   }
 }

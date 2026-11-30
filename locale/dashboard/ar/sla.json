@@ -1,83 +1,83 @@
 {
   "SLA": {
-    "HEADER": "اتفاقات مستوى الخدمة",
-    "ADD_ACTION": "Add SLA",
-    "ADD_ACTION_LONG": "Create a new SLA Policy",
-    "DESCRIPTION": "Service Level Agreements (SLAs) are contracts that define clear expectations between your team and customers. They establish standards for response and resolution times, creating a framework for accountability and ensures a consistent, high-quality experience.",
-    "LEARN_MORE": "Learn more about SLA",
-    "COUNT": "{n} SLA | {n} SLAs",
-    "LOADING": "Fetching SLAs",
-    "SEARCH_PLACEHOLDER": "Search SLA...",
+    "HEADER": "اتفاقيات مستوى الخدمة",
+    "ADD_ACTION": "إضافة SLA",
+    "ADD_ACTION_LONG": "إنشاء سياسة SLA جديدة",
+    "DESCRIPTION": "اتفاقيات مستوى الخدمة (SLA) عقود تحدد توقعات واضحة بين فريقك والعملاء، فتضع معايير لزمن الرد وزمن الإغلاق، وتوفّر إطاراً للمساءلة يضمن تجربة متسقة وعالية الجودة.",
+    "LEARN_MORE": "اعرف المزيد عن SLA",
+    "COUNT": "{n} اتفاقية | {n} اتفاقيات",
+    "LOADING": "جارٍ جلب اتفاقيات SLA",
+    "SEARCH_PLACEHOLDER": "ابحث في SLA...",
     "SEARCH": {
-      "NO_RESULTS": "No SLA found matching your search"
+      "NO_RESULTS": "لا توجد اتفاقيات تطابق بحثك"
     },
     "PAYWALL": {
-      "TITLE": "Upgrade to create SLAs",
-      "AVAILABLE_ON": "The SLA feature is only available in the Business and Enterprise plans.",
-      "UPGRADE_PROMPT": "Upgrade your plan to get access to advanced features like team management, automations, custom attributes, and more.",
-      "UPGRADE_NOW": "Upgrade now",
-      "CANCEL_ANYTIME": "You can change or cancel your plan anytime"
+      "TITLE": "رقِّ خطتك لإنشاء اتفاقيات SLA",
+      "AVAILABLE_ON": "ميزة SLA متاحة فقط في خطتي Business وEnterprise.",
+      "UPGRADE_PROMPT": "رقِّ خطتك للوصول إلى ميزات متقدمة مثل إدارة الفرق والأتمتة والحقول المخصصة وغيرها.",
+      "UPGRADE_NOW": "الترقية الآن",
+      "CANCEL_ANYTIME": "يمكنك تغيير خطتك أو إلغاؤها في أي وقت"
     },
     "ENTERPRISE_PAYWALL": {
-      "AVAILABLE_ON": "The SLA feature is only available in the paid plans.",
-      "UPGRADE_PROMPT": "Upgrade to a paid plan to access advanced features like audit logs, agent capacity, and more.",
-      "ASK_ADMIN": "Please reach out to your administrator for the upgrade."
+      "AVAILABLE_ON": "ميزة SLA متاحة فقط في الخطط المدفوعة.",
+      "UPGRADE_PROMPT": "رقِّ إلى خطة مدفوعة للوصول إلى ميزات متقدمة مثل سجلات التدقيق وسعة الموظفين وغيرها.",
+      "ASK_ADMIN": "يُرجى التواصل مع المدير للترقية."
     },
     "LIST": {
-      "404": "There are no SLAs available in this account.",
+      "404": "لا توجد اتفاقيات SLA في هذا الحساب.",
       "TABLE_HEADER": {
         "SLA": "SLA",
-        "BUSINESS_HOURS": "Business hours"
+        "BUSINESS_HOURS": "ساعات العمل"
       },
       "EMPTY": {
-        "TITLE_1": "Enterprise P0",
-        "DESC_1": "Issues raised by enterprise customers, that require immediate attention.",
-        "TITLE_2": "Enterprise P1",
-        "DESC_2": "Issues raised by enterprise customers, that needs to be acknowledged quickly."
+        "TITLE_1": "عملاء الشركات P0",
+        "DESC_1": "مشكلات يرفعها عملاء الشركات وتتطلب اهتماماً فورياً.",
+        "TITLE_2": "عملاء الشركات P1",
+        "DESC_2": "مشكلات يرفعها عملاء الشركات ويجب الإقرار باستلامها بسرعة."
       },
-      "BUSINESS_HOURS_ON": "Turned on",
-      "BUSINESS_HOURS_OFF": "Turned off",
+      "BUSINESS_HOURS_ON": "مفعّلة",
+      "BUSINESS_HOURS_OFF": "معطّلة",
       "RESPONSE_TYPES": {
-        "FRT": "First response time threshold",
-        "NRT": "Next response time threshold",
-        "RT": "Resolution time threshold",
+        "FRT": "الحد الأقصى لزمن الرد الأول",
+        "NRT": "الحد الأقصى لزمن الرد التالي",
+        "RT": "الحد الأقصى لزمن الإغلاق",
         "SHORT_HAND": {
-          "FRT": "FRT",
-          "NRT": "NRT",
-          "RT": "RT"
+          "FRT": "الرد الأول",
+          "NRT": "الرد التالي",
+          "RT": "الإغلاق"
         }
       }
     },
     "FORM": {
       "NAME": {
-        "LABEL": "SLA Name",
-        "PLACEHOLDER": "SLA Name",
-        "REQUIRED_ERROR": "SLA name is required",
-        "MINIMUM_LENGTH_ERROR": "الحد الأدنى للطول 2 مطلوب",
-        "VALID_ERROR": "مسموح فقط بالابجدية,الارقام, -, _"
+        "LABEL": "اسم SLA",
+        "PLACEHOLDER": "اسم SLA",
+        "REQUIRED_ERROR": "اسم SLA مطلوب",
+        "MINIMUM_LENGTH_ERROR": "الحد الأدنى للطول حرفان",
+        "VALID_ERROR": "يُسمح فقط بالحروف والأرقام والشرطة (-) والشرطة السفلية (_)"
       },
       "DESCRIPTION": {
         "LABEL": "الوصف",
-        "PLACEHOLDER": "SLA for premium customers"
+        "PLACEHOLDER": "SLA لعملاء الباقة المميزة"
       },
       "FIRST_RESPONSE_TIME": {
-        "LABEL": "وقت الاستجابة الأولى",
+        "LABEL": "زمن الرد الأول",
         "PLACEHOLDER": "5"
       },
       "NEXT_RESPONSE_TIME": {
-        "LABEL": "Next Response Time",
+        "LABEL": "زمن الرد التالي",
         "PLACEHOLDER": "5"
       },
       "RESOLUTION_TIME": {
-        "LABEL": "وقت إغلاق المحادثات",
+        "LABEL": "زمن الإغلاق",
         "PLACEHOLDER": "60"
       },
       "BUSINESS_HOURS": {
         "LABEL": "ساعات العمل",
-        "PLACEHOLDER": "Only during business hours"
+        "PLACEHOLDER": "خلال ساعات العمل فقط"
       },
       "THRESHOLD_TIME": {
-        "INVALID_FORMAT_ERROR": "Threshold should be a number and greater than zero"
+        "INVALID_FORMAT_ERROR": "يجب أن يكون الحد رقماً أكبر من صفر"
       },
       "EDIT": "تعديل",
       "CREATE": "إنشاء",
@@ -85,39 +85,39 @@
       "CANCEL": "إلغاء"
     },
     "ADD": {
-      "TITLE": "Add SLA",
-      "DESC": "Friendly promises for great service!",
+      "TITLE": "إضافة SLA",
+      "DESC": "وعود واضحة لخدمة ممتازة!",
       "SUCCESS": {
-        "TITLE": "SLA created",
-        "DESC": "SLAs are applied to conversations through automation rules. Create an automation to start tracking this SLA.",
-        "LATER": "Later",
-        "CREATE_AUTOMATION": "Create automation"
+        "TITLE": "تم إنشاء SLA",
+        "DESC": "تُطبَّق اتفاقيات SLA على المحادثات عبر قواعد الأتمتة. أنشئ قاعدة أتمتة لبدء تتبّع هذه الاتفاقية.",
+        "LATER": "لاحقاً",
+        "CREATE_AUTOMATION": "إنشاء قاعدة أتمتة"
       },
       "API": {
-        "SUCCESS_MESSAGE": "SLA added successfully",
-        "ERROR_MESSAGE": "حدث خطأ، الرجاء المحاولة مرة أخرى"
+        "SUCCESS_MESSAGE": "تمت إضافة SLA بنجاح",
+        "ERROR_MESSAGE": "حدث خطأ. يُرجى المحاولة مرة أخرى"
       }
     },
     "DELETE": {
-      "TITLE": "Delete SLA",
+      "TITLE": "حذف SLA",
       "API": {
-        "SUCCESS_MESSAGE": "SLA deleted successfully",
-        "ERROR_MESSAGE": "حدث خطأ، الرجاء المحاولة مرة أخرى"
+        "SUCCESS_MESSAGE": "تم حذف SLA بنجاح",
+        "ERROR_MESSAGE": "حدث خطأ. يُرجى المحاولة مرة أخرى"
       },
       "CONFIRM": {
         "TITLE": "تأكيد الحذف",
-        "MESSAGE": "Are you sure you want to delete ",
+        "MESSAGE": "هل أنت متأكد من حذف ",
         "YES": "نعم، احذف ",
-        "NO": "لا، احتفظ "
+        "NO": "لا، أبقِ "
       }
     },
     "EVENTS": {
-      "TITLE": "SLA Misses",
-      "FRT": "وقت الاستجابة الأولى",
-      "NRT": "Next response time",
-      "RT": "Resolution time",
-      "SHOW_MORE": "{count} more",
-      "HIDE": "Hide {count} rows"
+      "TITLE": "إخفاقات SLA",
+      "FRT": "زمن الرد الأول",
+      "NRT": "زمن الرد التالي",
+      "RT": "زمن الإغلاق",
+      "SHOW_MORE": "{count} أخرى",
+      "HIDE": "إخفاء {count} صفوف"
     }
   }
 }

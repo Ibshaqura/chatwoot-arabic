@@ -1,13 +1,13 @@
 {
   "AUTOMATION": {
     "HEADER": "الأتمتة",
-    "DESCRIPTION": "ويمكن للأتمتة أن تحل محل وتبسط العمليات القائمة التي تتطلب جهداً يدوياً، مثل إضافة تسميات وتعيين المحادثات إلى أنسب وكيل. ويسمح ذلك للفريق بالتركيز على مواطن قوتهم مع تقليل الوقت الذي يقضيه في المهام الروتينية.",
-    "LEARN_MORE": "تعلم المزيد عن الأتمتة",
-    "COUNT": "{n} automation | {n} automations",
-    "HEADER_BTN_TXT": "Create Automation",
-    "LOADING": "جلب قواعد الأتمتة",
-    "SEARCH_PLACEHOLDER": "Search automation rules...",
-    "NO_RESULTS": "No automation rules found matching your search",
+    "DESCRIPTION": "تحلّ الأتمتة محلّ الإجراءات اليدوية وتبسّطها، مثل إضافة الوسوم وإسناد المحادثات إلى الموظف الأنسب، فيتفرغ الفريق لما يتقنه ويقلّ الوقت المهدور في المهام الروتينية.",
+    "LEARN_MORE": "اعرف المزيد عن الأتمتة",
+    "COUNT": "{n} قاعدة | {n} قواعد",
+    "HEADER_BTN_TXT": "إنشاء قاعدة أتمتة",
+    "LOADING": "جارٍ جلب قواعد الأتمتة",
+    "SEARCH_PLACEHOLDER": "ابحث في قواعد الأتمتة...",
+    "NO_RESULTS": "لا توجد قواعد أتمتة تطابق بحثك",
     "ADD": {
       "TITLE": "إضافة قاعدة أتمتة",
       "SUBMIT": "إنشاء",
@@ -20,63 +20,63 @@
         },
         "DESC": {
           "LABEL": "الوصف",
-          "PLACEHOLDER": "ادخل وصف القاعدة",
+          "PLACEHOLDER": "أدخل وصف القاعدة",
           "ERROR": "الوصف مطلوب"
         },
         "EVENT": {
           "LABEL": "الحدث",
-          "PLACEHOLDER": "الرجاء اختيار واحد",
+          "PLACEHOLDER": "اختر حدثاً",
           "ERROR": "الحدث مطلوب"
         },
         "MONITOR": {
-          "LABEL": "Monitor",
-          "PLACEHOLDER": "Select a live monitor",
-          "ERROR": "Select a live monitor",
-          "FETCH_FAILED": "Could not load monitors. Try again later.",
-          "API_UNAVAILABLE": "This monitor is no longer available. Select a live monitor and try again.",
-          "EMPTY": "No live monitors yet. Create or resume a monitor to use this event.",
-          "GO_TO_MONITORS": "Go to monitors",
-          "RETRY": "Retry",
-          "UNAVAILABLE": "Unavailable monitor",
-          "UNAVAILABLE_HELP": "This monitor is unavailable for automation. Select a live monitor to activate this rule.",
-          "HELP": "Runs once when the monitor first matches a conversation from new live activity. Historical scans do not trigger actions."
+          "LABEL": "المراقِب",
+          "PLACEHOLDER": "اختر مراقِباً نشطاً",
+          "ERROR": "اختر مراقِباً نشطاً",
+          "FETCH_FAILED": "تعذّر تحميل المراقِبات. حاول لاحقاً.",
+          "API_UNAVAILABLE": "هذا المراقِب لم يعد متاحاً. اختر مراقِباً نشطاً وحاول مرة أخرى.",
+          "EMPTY": "لا توجد مراقِبات نشطة بعد. أنشئ مراقِباً أو استأنف واحداً لاستخدام هذا الحدث.",
+          "GO_TO_MONITORS": "الانتقال إلى المراقِبات",
+          "RETRY": "إعادة المحاولة",
+          "UNAVAILABLE": "مراقِب غير متاح",
+          "UNAVAILABLE_HELP": "هذا المراقِب غير متاح للأتمتة. اختر مراقِباً نشطاً لتفعيل هذه القاعدة.",
+          "HELP": "تعمل مرة واحدة عندما يطابق المراقِب محادثة لأول مرة بسبب نشاط جديد. عمليات الفحص للسجل القديم لا تشغّل الإجراءات."
         },
         "RUN_TYPE": {
-          "LABEL": "When should this rule run?",
+          "LABEL": "متى تعمل هذه القاعدة؟",
           "OPTIONS": {
             "INSTANT": {
-              "LABEL": "Run instantly",
-              "DESCRIPTION": "Runs the moment an event happens, as long as the conditions match."
+              "LABEL": "التشغيل فوراً",
+              "DESCRIPTION": "تعمل لحظة وقوع الحدث ما دامت الشروط متحققة."
             },
             "WAIT": {
-              "LABEL": "Run after a wait",
-              "DESCRIPTION": "Waits for a set time and runs only if things are still the same. If they change, the rule is skipped."
+              "LABEL": "التشغيل بعد انتظار",
+              "DESCRIPTION": "تنتظر مدة محددة ثم تعمل فقط إذا بقي الوضع على حاله، وإن تغيّر تُتخطى القاعدة."
             }
           }
         },
         "WAIT": {
-          "LABEL": "Wait condition",
-          "WHEN_LABEL": "When",
-          "STATUS_LABEL": "Status is",
-          "FOR_LABEL": "For",
+          "LABEL": "شرط الانتظار",
+          "WHEN_LABEL": "عندما",
+          "STATUS_LABEL": "الحالة",
+          "FOR_LABEL": "لمدة",
           "INBOX_LABEL": "صندوق الوارد",
-          "ERROR": "The wait must be between 10 minutes and 30 days",
+          "ERROR": "يجب أن تكون مدة الانتظار بين 10 دقائق و30 يوماً",
           "OPTIONS": {
-            "CONVERSATION_STATUS": "Conversation stays in a status",
-            "CUSTOMER_UNRESPONSIVE": "Customer hasn't replied",
-            "AGENT_UNRESPONSIVE": "No teammate has replied"
+            "CONVERSATION_STATUS": "بقاء المحادثة في حالة معيّنة",
+            "CUSTOMER_UNRESPONSIVE": "العميل لم يرد",
+            "AGENT_UNRESPONSIVE": "لم يرد أي موظف"
           },
           "DURATION": {
-            "MINUTES": "{count} minute | {count} minutes",
-            "HOURS": "{count} hour | {count} hours",
-            "DAYS": "{count} day | {count} days"
+            "MINUTES": "{count} دقيقة | {count} دقائق",
+            "HOURS": "{count} ساعة | {count} ساعات",
+            "DAYS": "{count} يوم | {count} أيام"
           },
           "EXPLANATION": {
-            "CONVERSATION_STATUS": "The clock starts when a conversation moves into this status. If it is still there {duration} later, the actions below run. If the status changes before then, nothing happens.",
-            "CUSTOMER_UNRESPONSIVE": "The clock starts when a teammate replies. If the customer hasn't written back {duration} later, the actions below run. If they do reply, nothing happens, and the next teammate reply starts the clock again.",
-            "AGENT_UNRESPONSIVE": "The clock starts when a customer sends a message. If no teammate has replied {duration} later, the actions below run. If someone replies before then, nothing happens."
+            "CONVERSATION_STATUS": "يبدأ العدّ عندما تنتقل المحادثة إلى هذه الحالة. إذا بقيت فيها بعد {duration}، تُنفَّذ الإجراءات أدناه، وإن تغيّرت الحالة قبل ذلك لا يحدث شيء.",
+            "CUSTOMER_UNRESPONSIVE": "يبدأ العدّ عندما يرد موظف. إذا لم يرد العميل خلال {duration}، تُنفَّذ الإجراءات أدناه. وإن ردّ لا يحدث شيء، ويبدأ العدّ من جديد مع رد الموظف التالي.",
+            "AGENT_UNRESPONSIVE": "يبدأ العدّ عندما يرسل العميل رسالة. إذا لم يرد أي موظف خلال {duration}، تُنفَّذ الإجراءات أدناه، وإن ردّ أحد قبل ذلك لا يحدث شيء."
           },
-          "FOOTNOTE": "Only new activity starts a clock. Conversations already sitting in this state are picked up the next time something happens on them."
+          "FOOTNOTE": "النشاط الجديد وحده يبدأ العدّ. أما المحادثات الموجودة أصلاً في هذه الحالة فتُلتقط عند حدوث أي نشاط عليها لاحقاً."
         },
         "CONDITIONS": {
           "LABEL": "الشروط"
@@ -89,26 +89,26 @@
       "ACTION_BUTTON_LABEL": "إضافة إجراء",
       "API": {
         "SUCCESS_MESSAGE": "تمت إضافة قاعدة الأتمتة بنجاح",
-        "ERROR_MESSAGE": "تعذر إنشاء قاعدة أتمتة ، يرجى المحاولة مرة أخرى لاحقاً"
+        "ERROR_MESSAGE": "تعذّر إنشاء قاعدة الأتمتة. يُرجى المحاولة لاحقاً"
       }
     },
     "LIST": {
+      "404": "لا توجد قواعد أتمتة",
       "TABLE_HEADER": {
         "NAME": "الاسم",
-        "ACTIVE": "مفعل",
-        "CREATED_ON": "تم إنشاؤها في"
+        "ACTIVE": "مفعّلة",
+        "CREATED_ON": "تاريخ الإنشاء"
       },
-      "404": "لم يتم العثور على قواعد أتمتة",
-      "404_DELAYED": "No rules run after a wait yet",
+      "404_DELAYED": "لا توجد قواعد تعمل بعد انتظار",
       "TABS": {
-        "INSTANT": "Runs instantly",
-        "DELAYED": "Runs after a wait"
+        "INSTANT": "تعمل فوراً",
+        "DELAYED": "تعمل بعد انتظار"
       },
-      "DELAY_BADGE": "Runs after {delay}",
-      "MONITOR_PAUSED": "Monitor paused",
-      "MONITOR_DELETED": "Monitor deleted",
-      "MONITOR_UNAVAILABLE": "Monitor feature unavailable",
-      "DELAY_DISABLED_BANNER": "Delayed execution is turned off for this account, so the rules below that run after a wait are paused until it is turned back on."
+      "DELAY_BADGE": "تعمل بعد {delay}",
+      "MONITOR_PAUSED": "المراقِب متوقف مؤقتاً",
+      "MONITOR_DELETED": "المراقِب محذوف",
+      "MONITOR_UNAVAILABLE": "ميزة المراقِبات غير متاحة",
+      "DELAY_DISABLED_BANNER": "التنفيذ المؤجَّل معطّل في هذا الحساب، لذا تتوقف القواعد أدناه التي تعمل بعد انتظار حتى يُعاد تفعيله."
     },
     "DELETE": {
       "TITLE": "حذف قاعدة الأتمتة",
@@ -116,13 +116,13 @@
       "CANCEL_BUTTON_TEXT": "إلغاء",
       "CONFIRM": {
         "TITLE": "تأكيد الحذف",
-        "MESSAGE": "هل أنت متأكد من الحذف ",
+        "MESSAGE": "هل أنت متأكد من حذف ",
         "YES": "نعم، احذف ",
-        "NO": "لا، احتفظ "
+        "NO": "لا، أبقِ "
       },
       "API": {
         "SUCCESS_MESSAGE": "تم حذف قاعدة الأتمتة بنجاح",
-        "ERROR_MESSAGE": "تعذر حذف قاعدة الأتمتة، يرجى المحاولة مرة أخرى لاحقاً"
+        "ERROR_MESSAGE": "تعذّر حذف قاعدة الأتمتة. يُرجى المحاولة لاحقاً"
       }
     },
     "EDIT": {
@@ -131,14 +131,14 @@
       "CANCEL_BUTTON_TEXT": "إلغاء",
       "API": {
         "SUCCESS_MESSAGE": "تم تحديث قاعدة الأتمتة بنجاح",
-        "ERROR_MESSAGE": "تعذر تحديث قاعدة الأتمتة، الرجاء المحاولة مرة أخرى في وقت لاحق"
+        "ERROR_MESSAGE": "تعذّر تحديث قاعدة الأتمتة. يُرجى المحاولة لاحقاً"
       }
     },
     "CLONE": {
       "TOOLTIP": "نسخ",
       "API": {
-        "SUCCESS_MESSAGE": "تم نسخ الأتمتة بنجاح",
-        "ERROR_MESSAGE": "تعذر استنساخ قاعدة الأتمتة، الرجاء المحاولة مرة أخرى لاحقاً"
+        "SUCCESS_MESSAGE": "تم نسخ قاعدة الأتمتة بنجاح",
+        "ERROR_MESSAGE": "تعذّر نسخ قاعدة الأتمتة. يُرجى المحاولة لاحقاً"
       }
     },
     "FORM": {
@@ -146,109 +146,109 @@
       "CREATE": "إنشاء",
       "DELETE": "حذف",
       "CANCEL": "إلغاء",
-      "RESET_MESSAGE": "تغيير نوع الحدث سوف يعيد تعيين الشروط والأحداث التي أضفتها أدناه"
+      "RESET_MESSAGE": "تغيير نوع الحدث سيعيد تعيين الشروط والإجراءات التي أضفتها أدناه"
     },
     "CONDITION": {
-      "DELETE_MESSAGE": "يجب أن يكون لديك على الأقل شرط واحد للحفظ",
-      "CONTACT_CUSTOM_ATTR_LABEL": "سمة مخصصة لجهة اتصال",
-      "CONVERSATION_CUSTOM_ATTR_LABEL": "سمة مخصصة للمحادثة",
+      "DELETE_MESSAGE": "يجب وجود شرط واحد على الأقل للحفظ",
+      "CONTACT_CUSTOM_ATTR_LABEL": "الحقول المخصصة لجهة الاتصال",
+      "CONVERSATION_CUSTOM_ATTR_LABEL": "الحقول المخصصة للمحادثة",
       "PLACEHOLDERS": {
-        "CAPTAIN": "Describe what to look for, e.g. customer wants to cancel"
+        "CAPTAIN": "صِف ما تبحث عنه، مثل: العميل يريد إلغاء الاشتراك"
       }
     },
     "ACTION": {
-      "DELETE_MESSAGE": "يجب أن يكون لديك على الأقل شرط واحد للحفظ",
+      "DELETE_MESSAGE": "يجب وجود إجراء واحد على الأقل للحفظ",
       "TEAM_MESSAGE_INPUT_PLACEHOLDER": "اكتب رسالتك هنا",
-      "TEAM_DROPDOWN_PLACEHOLDER": "اختيار فريق",
+      "TEAM_DROPDOWN_PLACEHOLDER": "اختر الفرق",
       "EMAIL_INPUT_PLACEHOLDER": "أدخل البريد الإلكتروني",
-      "URL_INPUT_PLACEHOLDER": "أدخل رابط",
-      "INSERT_CONTACT_EMAIL": "Use contact's email"
+      "URL_INPUT_PLACEHOLDER": "أدخل الرابط",
+      "INSERT_CONTACT_EMAIL": "استخدام بريد جهة الاتصال"
     },
     "TOGGLE": {
       "ACTIVATION_TITLE": "تفعيل قاعدة الأتمتة",
       "DEACTIVATION_TITLE": "تعطيل قاعدة الأتمتة",
-      "ACTIVATION_DESCRIPTION": "سيؤدي هذا الإجراء إلى تنشيط قاعدة الأتمتة '{automationName}'. هل أنت متأكد من أنك تريد المتابعة؟",
-      "DEACTIVATION_DESCRIPTION": "سيؤدي هذا الإجراء إلى إلغاء تنشيط قاعدة الأتمتة '{automationName}'. هل أنت متأكد من أنك تريد المتابعة؟",
+      "ACTIVATION_DESCRIPTION": "سيؤدي هذا إلى تفعيل قاعدة الأتمتة «{automationName}». هل تريد المتابعة؟",
+      "DEACTIVATION_DESCRIPTION": "سيؤدي هذا إلى تعطيل قاعدة الأتمتة «{automationName}». هل تريد المتابعة؟",
       "ACTIVATION_SUCCESFUL": "تم تفعيل قاعدة الأتمتة بنجاح",
       "DEACTIVATION_SUCCESFUL": "تم تعطيل قاعدة الأتمتة بنجاح",
-      "ACTIVATION_ERROR": "تعذر تنشيط قاعدة الأتمتة، الرجاء المحاولة مرة أخرى لاحقاً",
-      "DEACTIVATION_ERROR": "تعذر إلغاء تنشيط قاعدة الأتمتة، الرجاء المحاولة مرة أخرى لاحقاً",
+      "ACTIVATION_ERROR": "تعذّر تفعيل قاعدة الأتمتة. يُرجى المحاولة لاحقاً",
+      "DEACTIVATION_ERROR": "تعذّر تعطيل قاعدة الأتمتة. يُرجى المحاولة لاحقاً",
       "CONFIRMATION_LABEL": "نعم",
       "CANCEL_LABEL": "لا"
     },
     "ATTACHMENT": {
-      "UPLOAD_ERROR": "تعذر تحميل المرفق، الرجاء المحاولة مرة أخرى",
-      "LABEL_IDLE": "ارفع المرفق",
-      "LABEL_UPLOADING": "جاري الرفع...",
+      "UPLOAD_ERROR": "تعذّر رفع المرفق. يُرجى المحاولة مرة أخرى",
+      "LABEL_IDLE": "رفع مرفق",
+      "LABEL_UPLOADING": "جارٍ الرفع...",
       "LABEL_UPLOADED": "تم الرفع بنجاح",
       "LABEL_UPLOAD_FAILED": "فشل الرفع"
     },
     "ERRORS": {
-      "ATTRIBUTE_KEY_REQUIRED": "مفتاح الخاصية مطلوب",
-      "FILTER_OPERATOR_REQUIRED": "عامل التصفية مطلوب",
+      "ATTRIBUTE_KEY_REQUIRED": "مفتاح الحقل مطلوب",
+      "FILTER_OPERATOR_REQUIRED": "عامل المقارنة مطلوب",
       "VALUE_REQUIRED": "القيمة مطلوبة",
-      "VALUE_MUST_BE_BETWEEN_1_AND_998": "القيمة يجب أن تكون بين 1 و 998",
-      "ACTION_PARAMETERS_REQUIRED": "معلمات الإجراء مطلوبة",
-      "ATLEAST_ONE_CONDITION_REQUIRED": "شرط واحد على الأقل مطلوب",
-      "ATLEAST_ONE_ACTION_REQUIRED": "إجراء واحد على الأقل مطلوب"
+      "VALUE_MUST_BE_BETWEEN_1_AND_998": "يجب أن تكون القيمة بين 1 و998",
+      "ACTION_PARAMETERS_REQUIRED": "معطيات الإجراء مطلوبة",
+      "ATLEAST_ONE_CONDITION_REQUIRED": "يلزم شرط واحد على الأقل",
+      "ATLEAST_ONE_ACTION_REQUIRED": "يلزم إجراء واحد على الأقل"
     },
     "NONE_OPTION": "لا شيء",
-    "LAST_RESPONDING_AGENT": "آخر وكيل قام بالرد",
+    "LAST_RESPONDING_AGENT": "آخر موظف ردّ",
     "EVENTS": {
-      "CONVERSATION_CREATED": "تم إنشاء المحادثة",
-      "CONVERSATION_UPDATED": "تم تحديث المحادثة",
-      "MESSAGE_CREATED": "Message Created",
-      "CONVERSATION_RESOLVED": "Conversation Resolved",
-      "CONVERSATION_OPENED": "Conversation Opened",
-      "MONITOR_MATCHED": "Monitor Matched"
+      "CONVERSATION_CREATED": "إنشاء محادثة",
+      "CONVERSATION_UPDATED": "تحديث محادثة",
+      "MESSAGE_CREATED": "إنشاء رسالة",
+      "CONVERSATION_RESOLVED": "إغلاق محادثة",
+      "CONVERSATION_OPENED": "فتح محادثة",
+      "MONITOR_MATCHED": "تطابق مراقِب"
     },
     "ACTIONS": {
-      "ASSIGN_AGENT": "Assign to Agent",
-      "ASSIGN_TEAM": "Assign a Team",
-      "REMOVE_ASSIGNED_AGENT": "Remove Assigned Agent",
-      "REMOVE_ASSIGNED_TEAM": "Remove Assigned Team",
-      "ADD_LABEL": "Add a Label",
-      "REMOVE_LABEL": "Remove a Label",
-      "SEND_EMAIL_TO_TEAM": "Send an Email to Team",
-      "SEND_EMAIL_TRANSCRIPT": "Send an Email Transcript",
+      "ASSIGN_AGENT": "إسناد إلى موظف",
+      "ASSIGN_TEAM": "إسناد إلى فريق",
+      "REMOVE_ASSIGNED_AGENT": "إزالة الموظف المُسند",
+      "REMOVE_ASSIGNED_TEAM": "إزالة الفريق المُسند",
+      "ADD_LABEL": "إضافة وسم",
+      "REMOVE_LABEL": "إزالة وسم",
+      "SEND_EMAIL_TO_TEAM": "إرسال بريد إلى الفريق",
+      "SEND_EMAIL_TRANSCRIPT": "إرسال نص المحادثة بالبريد",
       "MUTE_CONVERSATION": "كتم المحادثة",
       "SNOOZE_CONVERSATION": "تأجيل المحادثة",
-      "RESOLVE_CONVERSATION": "إعادة فتح المحادثة",
-      "SEND_WEBHOOK_EVENT": "Send Webhook Event",
-      "SEND_ATTACHMENT": "Send Attachment",
-      "SEND_MESSAGE": "Send a Message",
-      "ADD_PRIVATE_NOTE": "Add a Private Note",
+      "RESOLVE_CONVERSATION": "إغلاق المحادثة",
+      "SEND_WEBHOOK_EVENT": "إرسال حدث Webhook",
+      "SEND_ATTACHMENT": "إرسال مرفق",
+      "SEND_MESSAGE": "إرسال رسالة",
+      "ADD_PRIVATE_NOTE": "إضافة ملاحظة داخلية",
       "CHANGE_PRIORITY": "تغيير الأولوية",
-      "ADD_SLA": "Add SLA",
+      "ADD_SLA": "إضافة SLA",
       "OPEN_CONVERSATION": "فتح المحادثة",
-      "PENDING_CONVERSATION": "تحديد المحادثة كمعلقة"
+      "PENDING_CONVERSATION": "تعليق المحادثة"
     },
     "MESSAGE_TYPES": {
-      "INCOMING": "Incoming Message",
-      "OUTGOING": "Outgoing Message"
+      "INCOMING": "رسالة واردة",
+      "OUTGOING": "رسالة صادرة"
     },
     "PRIORITY_TYPES": {
-      "NONE": "لا شيء",
+      "NONE": "بدون",
       "LOW": "منخفضة",
       "MEDIUM": "متوسطة",
       "HIGH": "عالية",
-      "URGENT": "عاجل"
+      "URGENT": "عاجلة"
     },
     "ATTRIBUTES": {
-      "MESSAGE_TYPE": "Message Type",
-      "PRIVATE_NOTE": "إضافة ملاحظة خاصة",
-      "MESSAGE_CONTAINS": "Message Content",
+      "MESSAGE_TYPE": "نوع الرسالة",
+      "PRIVATE_NOTE": "ملاحظة داخلية",
+      "MESSAGE_CONTAINS": "محتوى الرسالة",
       "EMAIL": "البريد الإلكتروني",
       "INBOX": "صندوق الوارد",
-      "CONVERSATION_LANGUAGE": "Conversation Language",
+      "CONVERSATION_LANGUAGE": "لغة المحادثة",
       "PHONE_NUMBER": "رقم الهاتف",
       "STATUS": "الحالة",
       "BROWSER_LANGUAGE": "لغة المتصفح",
-      "MAIL_SUBJECT": "Email Subject",
+      "MAIL_SUBJECT": "موضوع البريد",
       "COUNTRY_NAME": "الدولة",
-      "COMPANY_NAME": "المنشأة",
-      "REFERER_LINK": "Referrer Link",
-      "ASSIGNEE_NAME": "المكلَّف",
+      "COMPANY_NAME": "الشركة",
+      "REFERER_LINK": "رابط الإحالة",
+      "ASSIGNEE_NAME": "المسؤول",
       "TEAM_NAME": "الفريق",
       "PRIORITY": "الأولوية",
       "LABELS": "الوسوم",
