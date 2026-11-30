@@ -1,0 +1,7 @@
+{
+  "RECORDING": {
+    "ONE": "{user} يسجّل صوتاً",
+    "TWO": "{user} و{secondUser} يسجّلان صوتاً",
+    "MULTIPLE": "{user} و{count} آخرون يسجّلون صوتاً"
+  }
+}

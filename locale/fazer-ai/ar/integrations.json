@@ -1,0 +1,35 @@
+{
+  "INTEGRATION_SETTINGS": {
+    "WEBHOOK": {
+      "FORM": {
+        "SUBSCRIPTIONS": {
+          "EVENTS": {
+            "MESSAGE_INCOMING": "رسالة واردة",
+            "MESSAGE_OUTGOING": "رسالة صادرة",
+            "CONVERSATION_RECORDING": "تسجيل صوتي في المحادثة",
+            "PROVIDER_EVENT_RECEIVED": "وصول حدث من المزوّد",
+            "INTERNAL_CHAT_MESSAGE_CREATED": "إنشاء رسالة في الدردشة الداخلية",
+            "INTERNAL_CHAT_MESSAGE_UPDATED": "تحديث رسالة في الدردشة الداخلية",
+            "INTERNAL_CHAT_MESSAGE_DELETED": "حذف رسالة في الدردشة الداخلية",
+            "INTERNAL_CHAT_CHANNEL_UPDATED": "تحديث قناة في الدردشة الداخلية"
+          }
+        },
+        "INBOX": {
+          "LABEL": "صندوق الوارد",
+          "TITLE": "اختر صندوق الوارد",
+          "PLACEHOLDER": "كل صناديق الوارد",
+          "NO_RESULTS": "لا توجد صناديق وارد",
+          "INPUT_PLACEHOLDER": "ابحث عن صندوق وارد"
+        }
+      }
+    },
+    "DASHBOARD_APPS": {
+      "VIEW": {
+        "NOT_FOUND": "لم نعثر على هذا التطبيق."
+      },
+      "FORM": {
+        "SHOW_ON_SIDEBAR_LABEL": "إظهار في الشريط الجانبي"
+      }
+    }
+  }
+}

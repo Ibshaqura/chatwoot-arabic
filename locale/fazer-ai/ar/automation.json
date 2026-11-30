@@ -1,0 +1,41 @@
+{
+  "AUTOMATION": {
+    "ACTION": {
+      "SCHEDULED_MESSAGE_DELAY_LABEL": "التأخير",
+      "ATTACHMENT_ADD": "إضافة مرفق",
+      "TEMPLATE_SELECT": "استخدام قالب",
+      "TEMPLATE_SELECTED": "القالب: {name}",
+      "TEMPLATE_USE": "استخدام هذا القالب"
+    },
+    "ACTIONS": {
+      "CREATE_SCHEDULED_MESSAGE": "إنشاء رسالة مجدولة",
+      "REMOVE_CUSTOM_ATTRIBUTE": "إزالة حقل مخصص"
+    },
+    "ATTRIBUTES": {
+      "SENDER": "المرسل",
+      "SENDER_TYPE": "نوع المرسل"
+    },
+    "SENDER_TYPES": {
+      "CONTACT": "جهة اتصال",
+      "USER": "موظف",
+      "AGENT_BOT": "روبوت",
+      "CAPTAIN": "Captain"
+    },
+    "EVENTS": {
+      "MESSAGE_EDITED": "تعديل رسالة"
+    },
+    "ADD": {
+      "FORM": {
+        "WAIT": {
+          "OPTIONS": {
+            "CONVERSATION_INACTIVE": "توقف النشاط في المحادثة"
+          },
+          "EXPLANATION": {
+            "CONVERSATION_INACTIVE": "يبدأ العدّ من آخر نشاط في المحادثة. إذا لم يحدث أي نشاط لمدة {duration}، تُنفَّذ الإجراءات أدناه، وأي نشاط جديد يعيد العدّ من البداية."
+          },
+          "INBOX_ERROR": "اختر صندوق وارد واحداً على الأقل لهذا الانتظار."
+        }
+      }
+    }
+  }
+}

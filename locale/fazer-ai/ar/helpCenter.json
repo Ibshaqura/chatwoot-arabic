@@ -1,0 +1,48 @@
+{
+  "HELP_CENTER": {
+    "PORTAL_SETTINGS": {
+      "FORM": {
+        "SHOW_AUTHOR": {
+          "LABEL": "إظهار كتّاب المقالات",
+          "HELP_TEXT": "عرض معلومات الكاتب في صفحات الفئات"
+        },
+        "CUSTOM_HEAD_HTML": {
+          "LABEL": "HTML مخصص لقسم head",
+          "PLACEHOLDER": "أضف HTML مخصصاً إلى قسم <head> (مثل وسوم meta أو التحليلات أو CSS مخصص)",
+          "HELP_TEXT": "ستُضاف هذه الشيفرة إلى <head> في صفحات البوابة",
+          "ERROR": "يجب أن يكون HTML المخصص أقل من 15,000 حرف"
+        },
+        "CUSTOM_BODY_HTML": {
+          "LABEL": "HTML مخصص في body",
+          "PLACEHOLDER": "أضف HTML مخصصاً قبل </body> (مثل السكربتات أو بكسلات التتبع أو الأدوات)",
+          "HELP_TEXT": "ستُضاف هذه الشيفرة قبل وسم </body> في صفحات البوابة",
+          "ERROR": "يجب أن يكون HTML المخصص أقل من 15,000 حرف"
+        }
+      }
+    },
+    "ARTICLES_PAGE": {
+      "ARTICLES_HEADER": {
+        "SORT": {
+          "BUTTON": "ترتيب المقالات",
+          "SORT_BY": "الترتيب حسب",
+          "ORDER": "الاتجاه",
+          "FIELDS": {
+            "UPDATED_AT": "آخر تحديث",
+            "CREATED_AT": "تاريخ الإنشاء",
+            "TITLE": "العنوان",
+            "VIEWS": "المشاهدات"
+          },
+          "ORDERS": {
+            "ASCENDING": "تصاعدي",
+            "DESCENDING": "تنازلي"
+          }
+        }
+      },
+      "ARTICLE_CARD": {
+        "CARD": {
+          "CREATED": "أُنشئت {time}"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "EDIT_CONTACT": {
+    "CONFIRM_DISCARD": {
+      "TITLE": "تجاهل التغييرات؟",
+      "MESSAGE": "لديك تغييرات غير محفوظة. هل أنت متأكد من تجاهلها؟",
+      "YES": "تجاهل",
+      "NO": "متابعة التعديل"
+    }
+  },
+  "CONTACTS_LAYOUT": {
+    "HEADER": {
+      "ACTIONS": {
+        "FILTERS": {
+          "CREATE_SEGMENT": {
+            "VISIBILITY": {
+              "LABEL": "الظهور",
+              "GLOBAL": {
+                "LABEL": "عام",
+                "DESCRIPTION": "متاحة لجميع الموظفين في هذا الحساب."
+              },
+              "PERSONAL": {
+                "LABEL": "خاص",
+                "DESCRIPTION": "أنت فقط من يمكنه رؤية هذه الشريحة وإدارتها."
+              }
+            },
+            "READ_ONLY_TOOLTIP": "شريحة عامة. اطلب من المدير تعديلها أو حذفها."
+          }
+        }
+      }
+    }
+  },
+  "COMPOSE_NEW_CONVERSATION": {
+    "TAB_CONVERSATION": "محادثة",
+    "TAB_GROUP": "مجموعة",
+    "FORM": {
+      "WHATSAPP_NUMBER_MISSING": "لا يملك هذا الرقم حساب واتساب، ولن تصل الرسائل."
+    }
+  },
+  "CONTACT_PANEL": {
+    "OPEN_IN_AGENTS": "فتح في fazer.ai agents",
+    "UNVERIFIED_DETAILS": {
+      "TITLE": "أدخلها الزائر ولم يتم التحقق منها",
+      "DESCRIPTION": "أدخل الزائر هذه البيانات في دردشة الموقع أو عبر API، ولا يوجد ما يثبت أنها له، لذا لم تُحفظ في جهة الاتصال.",
+      "EMAIL": "البريد الإلكتروني",
+      "PHONE_NUMBER": "رقم الهاتف",
+      "HELD_BY": "موجودة بالفعل لدى جهة الاتصال {name}. افتحها لدمج الجهتين إن كانتا للشخص نفسه.",
+      "CONFIRM": "تأكيد",
+      "DISMISS": "تجاهل",
+      "CONFIRMED": "حُفظت في جهة الاتصال",
+      "DISMISSED": "تم التجاهل",
+      "ERROR": "تعذّر تحديث جهة الاتصال"
+    }
+  }
+}

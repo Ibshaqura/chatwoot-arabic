@@ -1,0 +1,66 @@
+{
+  "PROFILE_SETTINGS": {
+    "FORM": {
+      "MESSAGE_SIGNATURE_SECTION": {
+        "RESET_TO_DEFAULT": "الرجوع إلى الافتراضي",
+        "RESET_SUCCESS": "تمت إزالة توقيع صندوق الوارد واستخدام التوقيع الافتراضي",
+        "INBOX_SELECTOR": {
+          "LABEL": "صندوق الوارد",
+          "DEFAULT": "الافتراضي (كل الصناديق)",
+          "CUSTOM": "مخصص"
+        },
+        "SIGNATURE_POSITION": {
+          "LABEL": "موضع التوقيع",
+          "OPTIONS": {
+            "TOP": "أعلى الرسالة",
+            "BOTTOM": "أسفل الرسالة"
+          }
+        },
+        "SIGNATURE_SEPARATOR": {
+          "LABEL": "فاصل التوقيع",
+          "OPTIONS": {
+            "BLANK": "سطر فارغ",
+            "HORIZONTAL_LINE": "خط أفقي (--)",
+            "NONE": "بدون سطر فارغ"
+          }
+        },
+        "PREVIEW": {
+          "TITLE": "معاينة التوقيع",
+          "NOTE": "هكذا سيظهر توقيعك في الرسائل",
+          "EMPTY": "أدخل توقيعاً أعلاه لرؤية المعاينة",
+          "SAMPLE_MESSAGE": "مرحباً! شكراً لتواصلك معنا. كيف يمكنني مساعدتك اليوم؟"
+        }
+      },
+      "NOTIFICATIONS": {
+        "TYPES": {
+          "INTERNAL_CHAT_MENTION": "الإشارة إليك في الدردشة الداخلية",
+          "INTERNAL_CHAT_NEW_MESSAGE": "رسالة مباشرة جديدة في الدردشة الداخلية"
+        }
+      }
+    },
+    "EMAIL_CONFIRMATION_PENDING": "أرسلنا رابط تأكيد إلى {email}، ويستمر بريدك الحالي بالعمل حتى تضغط عليه."
+  },
+  "COMPONENTS": {
+    "REFERRAL_CARD": {
+      "AD_LABEL": "من إعلان",
+      "VIEW_AD": "عرض الإعلان"
+    },
+    "MEDIA": {
+      "AUDIO_UNAVAILABLE": "هذا التسجيل الصوتي لم يعد متاحاً.",
+      "VIDEO_UNAVAILABLE": "هذا الفيديو لم يعد متاحاً.",
+      "PLAY_VIDEO_NOTE": "تشغيل رسالة الفيديو",
+      "PAUSE_VIDEO_NOTE": "إيقاف رسالة الفيديو مؤقتاً",
+      "OPEN_VIDEO_NOTE": "فتح رسالة الفيديو"
+    }
+  },
+  "SIDEBAR": {
+    "INTERNAL_CHAT": "الدردشة الداخلية",
+    "KANBAN": "لوحة كانبان",
+    "APPS": "التطبيقات"
+  },
+  "KEYBOARD_SHORTCUTS": {
+    "TITLE": {
+      "PIN_CONVERSATION": "تثبيت المحادثة / إلغاء تثبيتها"
+    }
+  }
+}

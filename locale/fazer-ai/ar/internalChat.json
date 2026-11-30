@@ -1,0 +1,210 @@
+{
+  "INTERNAL_CHAT": {
+    "TITLE": "الدردشة الداخلية",
+    "BACK": "العودة إلى القنوات",
+    "SIDEBAR": {
+      "EXPAND": "توسيع قائمة القنوات",
+      "COLLAPSE": "طي قائمة القنوات",
+      "RESIZE": "تغيير حجم قائمة القنوات"
+    },
+    "REACTIONS": {
+      "THUMBS_UP": "إعجاب",
+      "HEART": "قلب",
+      "JOY": "ضحك",
+      "SURPRISED": "دهشة",
+      "SAD": "حزن",
+      "PRAY": "شكراً",
+      "FIRE": "نار",
+      "PARTY": "احتفال"
+    },
+    "CHANNELS": "القنوات",
+    "DIRECT_MESSAGES": "الرسائل المباشرة",
+    "FAVORITES": "المفضلة",
+    "NEW_CHANNEL": "قناة جديدة",
+    "NEW_DM": "رسالة جديدة",
+    "SEARCH_PLACEHOLDER": "ابحث في الدردشة...",
+    "SEARCH": {
+      "CHANNELS": "القنوات",
+      "DIRECT_MESSAGES": "الرسائل المباشرة",
+      "MESSAGES": "الرسائل",
+      "NO_RESULTS": "لا توجد نتائج",
+      "NO_RESULTS_SUBTITLE": "جرّب كلمة بحث أخرى أو تحقق من الإملاء.",
+      "LOAD_MORE": "تحميل المزيد من الرسائل",
+      "SEARCHING": "جارٍ البحث...",
+      "MIN_CHARS_HINT": "اكتب 3 أحرف على الأقل للبحث."
+    },
+    "NO_CHANNELS": "لا توجد قنوات",
+    "CHANNEL": {
+      "NAME": "اسم القناة",
+      "DESCRIPTION": "الوصف",
+      "TYPE": "نوع القناة",
+      "PUBLIC": "عامة",
+      "PRIVATE": "خاصة",
+      "MEMBERS": "الأعضاء",
+      "ARCHIVE": "أرشفة القناة",
+      "UNARCHIVE": "إلغاء أرشفة القناة",
+      "DELETE": "حذف القناة",
+      "MUTE": "كتم القناة",
+      "UNMUTE": "إلغاء كتم القناة",
+      "FAVORITE": "إضافة إلى المفضلة",
+      "UNFAVORITE": "إزالة من المفضلة",
+      "MARK_UNREAD": "تعيين كغير مقروءة",
+      "NO_MESSAGES": "لا توجد رسائل بعد",
+      "NO_MESSAGES_SUBTITLE": "كن أول من يكتب في هذه القناة.",
+      "ARCHIVED": "هذه القناة مؤرشفة",
+      "MEMBER_COUNT": "{count} عضو | {count} أعضاء",
+      "SETTINGS": "إعدادات القناة",
+      "INFO": "معلومات القناة",
+      "CREATED_AT": "تاريخ الإنشاء",
+      "CONFIRM_DELETE": "هل أنت متأكد من حذف هذه القناة؟",
+      "ACTIONS": "الإجراءات",
+      "CREATED": "تم إنشاء القناة بنجاح",
+      "ADMIN": "مدير",
+      "YOU": "(أنت)",
+      "NO_MEMBERS": "لا يوجد أعضاء",
+      "ADD_MEMBER": "إضافة عضو...",
+      "REMOVE_MEMBER": "إزالة العضو",
+      "EDIT_MEMBERS": "تعديل الأعضاء",
+      "SAVE_MEMBERS": "حفظ",
+      "MEMBERS_UPDATED": "تم تحديث الأعضاء بنجاح",
+      "ALL_AGENTS_NOTE": "ستظهر هذه القناة لجميع المستخدمين",
+      "CLOSE_DM": "إغلاق المحادثة",
+      "SELECT_TEAMS": "اختر الفرق",
+      "SELECT_AGENTS": "اختر الموظفين"
+    },
+    "MESSAGE": {
+      "PLACEHOLDER": "اكتب رسالة...",
+      "EDIT": "تعديل",
+      "DELETE": "حذف",
+      "REPLY": "رد",
+      "REACT": "تفاعل",
+      "EDITED": "(معدّلة)",
+      "DELETED": "حُذفت هذه الرسالة",
+      "SEND": "إرسال",
+      "UPLOAD_FILE": "رفع ملف",
+      "DRAG_DROP": "أفلت الملفات هنا لإرفاقها",
+      "MENTION_USER": "الإشارة إلى مستخدم",
+      "MENTION_CONVERSATION": "الإشارة إلى محادثة",
+      "CONFIRM_DELETE": "هل أنت متأكد من حذف هذه الرسالة؟",
+      "EDITING": "تعديل الرسالة",
+      "CANCEL_EDIT": "إلغاء التعديل",
+      "BOLD": "عريض",
+      "ITALIC": "مائل",
+      "CODE": "شيفرة",
+      "MORE_ACTIONS": "إجراءات أخرى",
+      "COPY_LINK": "نسخ الرابط",
+      "LINK_COPIED": "تم نسخ رابط الرسالة",
+      "DELETED_USER": "مستخدم محذوف"
+    },
+    "THREAD": {
+      "TITLE": "سلسلة الردود",
+      "CLOSE": "إغلاق سلسلة الردود",
+      "REPLIES": "{count} ردود",
+      "REPLY_PLACEHOLDER": "اكتب رداً في السلسلة...",
+      "ALSO_SEND_IN_CHANNEL": "إرسالها في المحادثة أيضاً"
+    },
+    "POLL": {
+      "CREATE": "إنشاء استطلاع",
+      "QUESTION": "السؤال",
+      "OPTIONS": "الخيارات",
+      "MULTIPLE_CHOICE": "اختيار متعدد",
+      "DURATION": "المدة",
+      "DURATION_24H": "24 ساعة",
+      "DURATION_7D": "7 أيام",
+      "DURATION_14D": "14 يوماً",
+      "DURATION_30D": "30 يوماً",
+      "PUBLIC_RESULTS": "نتائج علنية",
+      "VOTE": "تصويت",
+      "VOTES": "{count} أصوات",
+      "EXPIRED": "منتهي",
+      "PIN": "تثبيت الاستطلاع",
+      "ADD_OPTION": "إضافة خيار",
+      "CANCEL": "إلغاء",
+      "PERCENTAGE": "{value}%",
+      "TIME_LEFT": {
+        "DAYS": "متبقٍ {count} يوم",
+        "HOURS_MINUTES": "متبقٍ {hours} س {minutes} د",
+        "MINUTES": "متبقٍ {count} د"
+      },
+      "DISCARD_TITLE": "تجاهل الاستطلاع؟",
+      "DISCARD_DESCRIPTION": "لديك تغييرات غير محفوظة. هل أنت متأكد من تجاهل هذا الاستطلاع؟",
+      "DISCARD": "تجاهل"
+    },
+    "DRAFT": {
+      "TITLE": "المسودات",
+      "LABEL": "مسودة",
+      "NO_DRAFTS": "لا توجد مسودات بعد",
+      "NO_DRAFTS_SUBTITLE": "تُحفظ المسودات تلقائياً عندما تبدأ الكتابة في قناة.",
+      "DELETE": "حذف المسودة",
+      "SAVED_AGO": "حُفظت قبل {time}",
+      "CHANNEL_LABEL": "القناة #{channelId}"
+    },
+    "PIN": {
+      "PINNED_MESSAGE": "رسالة مثبتة",
+      "PIN": "تثبيت الرسالة",
+      "UNPIN": "إلغاء تثبيت الرسالة"
+    },
+    "TYPING": {
+      "SINGLE": "{name} يكتب...",
+      "MULTIPLE": "{names} يكتبون..."
+    },
+    "DM": {
+      "NEW": "رسالة مباشرة جديدة",
+      "SELECT_AGENTS": "اختر الموظفين"
+    },
+    "CATEGORY": {
+      "CREATE": "إنشاء تصنيف",
+      "NAME": "اسم التصنيف",
+      "NAME_PLACEHOLDER": "أدخل اسم التصنيف",
+      "NONE": "بدون",
+      "CREATED": "تم إنشاء التصنيف بنجاح",
+      "DELETE": "حذف التصنيف",
+      "DELETE_DESCRIPTION": "ستُنقل القنوات في هذا التصنيف إلى «بدون تصنيف»."
+    },
+    "ERRORS": {
+      "FETCH_CHANNELS": "تعذّر تحميل القنوات",
+      "FETCH_MESSAGES": "تعذّر تحميل الرسائل",
+      "SEND_MESSAGE": "تعذّر إرسال الرسالة",
+      "CREATE_CHANNEL": "تعذّر إنشاء القناة"
+    },
+    "DATE_SEPARATOR": {
+      "TODAY": "اليوم",
+      "YESTERDAY": "أمس"
+    },
+    "SCROLL_TO_BOTTOM": "الانتقال إلى الأسفل",
+    "NEW_MESSAGES": "رسائل جديدة",
+    "LOADING_MESSAGES": "جارٍ تحميل الرسائل...",
+    "MENTION_BADGE": "{'@'}",
+    "EMPTY_STATE": {
+      "TITLE": "مرحباً بك في الدردشة الداخلية",
+      "SUBTITLE": "اختر قناة أو محادثة من الشريط الجانبي للبدء."
+    },
+    "CONVERSATION_MENTION": {
+      "NO_RESULTS": "لا توجد محادثات",
+      "TYPE_TO_SEARCH": "اكتب رقم المحادثة أو اسم جهة الاتصال",
+      "HEADER": "المحادثات",
+      "PREFIX": "#",
+      "NO_ACCESS": "ليس لديك صلاحية الوصول إلى هذه المحادثة",
+      "STATUS": {
+        "OPEN": "مفتوحة",
+        "RESOLVED": "مغلقة",
+        "PENDING": "معلّقة",
+        "SNOOZED": "مؤجّلة"
+      }
+    },
+    "ARCHIVED": {
+      "TITLE": "المؤرشفة",
+      "EMPTY": "لا توجد قنوات مؤرشفة"
+    },
+    "PRO": {
+      "TITLE": "الترقية إلى Pro",
+      "POLLS_DESCRIPTION": "إنشاء الاستطلاعات متاح في نسخة Pro.",
+      "PRIVATE_CHANNELS_DESCRIPTION": "وصلت إلى الحد الأقصى وهو {limit} قنوات خاصة. رقِّ إلى Pro للحصول على قنوات خاصة بلا حدود.",
+      "SEARCH_DESCRIPTION": "البحث محصور في آخر {days} يوماً. رقِّ إلى Pro للبحث في السجل كاملاً.",
+      "SEARCH_LIMITED_NOTE": "نتائج آخر {days} يوماً",
+      "UPGRADE_NOW": "الترقية الآن",
+      "ADMIN_MESSAGE": "هذه الميزة غير متاحة في خطتك الحالية. يُرجى التواصل مع مدير المنصة للترقية.",
+      "AGENT_MESSAGE": "هذه الميزة غير متاحة في خطتك الحالية. يُرجى التواصل مع المدير للترقية."
+    }
+  }
+}

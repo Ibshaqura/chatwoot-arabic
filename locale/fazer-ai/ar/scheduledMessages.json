@@ -1,0 +1,169 @@
+{
+  "SCHEDULED_MESSAGES": {
+    "NEW_BUTTON": "جدولة رسالة",
+    "PAST_MESSAGES_SECTION": "المُرسلة",
+    "EMPTY_STATE": "لا توجد رسائل مجدولة بعد.",
+    "STATUS": {
+      "DRAFT": "مسودة",
+      "PENDING": "بالانتظار",
+      "SENT": "أُرسلت",
+      "FAILED": "فشلت",
+      "HELD": "محتجزة"
+    },
+    "HELD_SECTION": "المحتجزة",
+    "ITEM": {
+      "SCHEDULED_FOR": "مجدولة في {time}",
+      "NO_SCHEDULE": "بدون موعد",
+      "TEMPLATE_PREVIEW": "القالب: {name}",
+      "TEMPLATE_LABEL": "القالب: {name}",
+      "ATTACHMENT_PREVIEW": "مرفق: {filename}",
+      "ATTACHMENT_LABEL": "مرفق: {filename}",
+      "EMPTY_PREVIEW": "بدون محتوى",
+      "EXPAND": "توسيع",
+      "COLLAPSE": "طي",
+      "GO_TO_MESSAGE": "الانتقال إلى الرسالة",
+      "SEARCHING_MESSAGE": "جارٍ البحث عن الرسالة...",
+      "MESSAGE_NOT_FOUND": "لم يُعثر على الرسالة المرتبطة، وربما حُذفت.",
+      "HELD_REASON": "احتُجزت لأن العميل ردّ قبل إرسال هذه الرسالة."
+    },
+    "MODAL": {
+      "TITLE_NEW": "جدولة رسالة",
+      "TITLE_EDIT": "تعديل الرسالة المجدولة",
+      "MESSAGE_LABEL": "الرسالة",
+      "MESSAGE_PLACEHOLDER": "اكتب رسالتك...",
+      "DATETIME_LABEL": "تاريخ الإرسال ووقته",
+      "ATTACHMENT_LABEL": "المرفق",
+      "ATTACHMENT_ADD": "إرفاق ملف",
+      "ATTACHMENT_CURRENT": "المرفق الحالي: {filename}",
+      "TEMPLATE_SELECT": "استخدام قالب",
+      "TEMPLATE_SELECTED": "القالب: {name}",
+      "TEMPLATE_ACTION": "جدولة الرسالة",
+      "CANCEL": "إلغاء",
+      "SAVE_DRAFT": "حفظ كمسودة",
+      "SCHEDULE": "جدولة",
+      "HOLD_ON_REPLY_LABEL": "احتجازها إذا ردّ العميل أولاً",
+      "HOLD_ON_REPLY_DESCRIPTION": "إذا أرسل العميل رسالة قبل موعد إرسال هذه الرسالة، تُحتجز للمراجعة بدلاً من إرسالها تلقائياً.",
+      "SHORTCUTS": {
+        "TOMORROW_MORNING": "غداً صباحاً",
+        "TOMORROW_AFTERNOON": "غداً بعد الظهر",
+        "MONDAY_MORNING": "الاثنين صباحاً",
+        "CUSTOM": "اكتب تاريخاً ووقتاً"
+      },
+      "CUSTOM_INPUT_PLACEHOLDER": "بالإنجليزية، مثل: tomorrow at 2pm",
+      "CUSTOM_INPUT_HINT": "اكتب بالإنجليزية، مثل: tomorrow at 3pm أو next monday أو in 2 hours",
+      "PARSED_DATE_IN_PAST": "هذا التاريخ في الماضي",
+      "DATEPICKER_TOOLTIP": "الاختيار من التقويم",
+      "SCHEDULE_LABEL": "جدولة الإرسال"
+    },
+    "CONFIRM_CLOSE": {
+      "TITLE": "تغييرات غير محفوظة",
+      "MESSAGE": "لديك محتوى غير محفوظ. هل تريد تجاهل التغييرات؟",
+      "CONTINUE_EDITING": "متابعة التعديل",
+      "DISCARD": "تجاهل",
+      "CANCEL": "إلغاء"
+    },
+    "CONFIRM_DELETE": {
+      "TITLE": "حذف الرسالة المجدولة",
+      "MESSAGE": "هل أنت متأكد من حذف هذه الرسالة المجدولة؟ لا يمكن التراجع عن هذا الإجراء.",
+      "CANCEL": "إلغاء",
+      "DELETE": "حذف"
+    },
+    "META": {
+      "TOOLTIP": "جدولها {author} في {time}",
+      "YOU": "أنت",
+      "AUTHOR_YOU": "{name} (أنت)",
+      "AUTOMATION": "الأتمتة",
+      "UNKNOWN_AUTHOR": "غير معروف"
+    },
+    "ERRORS": {
+      "CONTENT_REQUIRED": "أضف رسالة أو قالباً أو مرفقاً قبل الحفظ.",
+      "CONTENT_TOO_LONG": "الرسالة طويلة جداً. الحد الأقصى {maxLength} حرف.",
+      "DATETIME_REQUIRED": "اختر تاريخ الإرسال ووقته.",
+      "SCHEDULE_IN_PAST": "يجب أن يكون موعد الإرسال في المستقبل.",
+      "SAVE_FAILED": "تعذّر حفظ الرسالة المجدولة. يُرجى المحاولة مرة أخرى.",
+      "DELETE_FAILED": "تعذّر حذف الرسالة المجدولة. يُرجى المحاولة مرة أخرى."
+    },
+    "RECURRENCE": {
+      "SECTION_TITLE": "الرسائل المتكررة",
+      "NO_REPEAT": "بدون تكرار",
+      "DAILY": "يومياً",
+      "WEEKLY": "أسبوعياً يوم {day}",
+      "MONTHLY_NTH": "شهرياً يوم {day} {nth}",
+      "MONTHLY_LAST": "شهرياً يوم {day} الأخير",
+      "YEARLY": "سنوياً في {dayNum} {month}",
+      "WEEKDAYS": "كل أيام العمل (الاثنين–الجمعة)",
+      "CUSTOM": "مخصص...",
+      "CUSTOM_MODAL": {
+        "TITLE": "تكرار مخصص",
+        "REPEAT_EVERY": "التكرار كل",
+        "FREQ_DAILY": "يوم",
+        "FREQ_WEEKLY": "أسبوع",
+        "FREQ_MONTHLY": "شهر",
+        "FREQ_YEARLY": "سنة",
+        "UNIT_DAY": "يوم | أيام",
+        "UNIT_WEEK": "أسبوع | أسابيع",
+        "UNIT_MONTH": "شهر | أشهر",
+        "UNIT_YEAR": "سنة | سنوات",
+        "REPEAT_ON": "التكرار في",
+        "MONTHLY_ON_DAY": "يوم من الشهر",
+        "MONTHLY_ON_WEEKDAY": "يوم من الأسبوع",
+        "ENDS": "ينتهي",
+        "ENDS_NEVER": "أبداً",
+        "ENDS_ON_DATE": "في تاريخ",
+        "ENDS_AFTER": "بعد",
+        "ENDS_OCCURRENCES": "مرات",
+        "DONE": "تم",
+        "CANCEL": "إلغاء"
+      },
+      "STATUS_ACTIVE": "نشط",
+      "STATUS_DRAFT": "مسودة",
+      "STATUS_COMPLETED": "مكتمل",
+      "STATUS_CANCELLED": "ملغى",
+      "OCCURRENCES_SENT": "أُرسلت {count}",
+      "NEXT_SEND": "التالي: {time}",
+      "EXPAND": "عرض السجل",
+      "COLLAPSE": "إخفاء السجل",
+      "STOP": "إيقاف التكرار",
+      "STOP_CONFIRM": {
+        "TITLE": "إيقاف التكرار",
+        "MESSAGE": "ستُحذف الرسالة المنتظرة ويتوقف التكرار نهائياً.",
+        "CONFIRM": "إيقاف",
+        "CANCEL": "إلغاء"
+      },
+      "EDIT": "تعديل التكرار",
+      "EDIT_WARNING": "الإرسال التالي: {oldDate} ← {newDate}",
+      "WEEKDAYS_SHORT": {
+        "SUN": "ح",
+        "MON": "ن",
+        "TUE": "ث",
+        "WED": "ر",
+        "THU": "خ",
+        "FRI": "ج",
+        "SAT": "س"
+      },
+      "ORDINALS": {
+        "FIRST": "الأول",
+        "SECOND": "الثاني",
+        "THIRD": "الثالث",
+        "FOURTH": "الرابع",
+        "FIFTH": "الخامس",
+        "LAST": "الأخير"
+      },
+      "DESCRIPTION": {
+        "DAILY_ONE": "يومياً",
+        "DAILY_OTHER": "كل {count} أيام",
+        "WEEKLY_ONE": "أسبوعياً",
+        "WEEKLY_OTHER": "كل {count} أسابيع",
+        "WEEKLY_ON": "{prefix}: {days}",
+        "MONTHLY_ONE": "شهرياً",
+        "MONTHLY_OTHER": "كل {count} أشهر",
+        "MONTHLY_ON_WEEKDAY": "{prefix} يوم {weekday} {ordinal}",
+        "YEARLY_ONE": "سنوياً",
+        "YEARLY_OTHER": "كل {count} سنوات",
+        "UNTIL_DATE": "حتى {date}",
+        "AFTER_COUNT": "{count} مرات"
+      },
+      "RESOLVED_WARNING": "لن تُرسل الرسائل المجدولة ما دامت المحادثة مغلقة. أعد فتح المحادثة لاستئناف الإرسال."
+    }
+  }
+}

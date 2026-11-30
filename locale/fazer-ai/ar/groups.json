@@ -1,0 +1,128 @@
+{
+  "GROUP": {
+    "SIDEBAR_TITLE": "المجموعة",
+    "INFO": {
+      "HEADER": "معلومات المجموعة",
+      "MEMBER_COUNT": "{count} عضو",
+      "MEMBER_LIST_TITLE": "الأعضاء",
+      "ADMIN_BADGE": "مشرف",
+      "YOU_BADGE": "أنت",
+      "SYNC_BUTTON": "مزامنة",
+      "SYNC_SUCCESS": "تمت مزامنة أعضاء المجموعة بنجاح.",
+      "SYNC_ERROR": "تعذّرت مزامنة أعضاء المجموعة. يُرجى المحاولة مرة أخرى.",
+      "EMPTY_STATE": "لا يوجد أعضاء."
+    },
+    "FILTER": {
+      "TYPE_LABEL": "النوع",
+      "ALL": "الكل",
+      "INDIVIDUAL": "فردية",
+      "GROUP": "مجموعات"
+    },
+    "CREATE": {
+      "TITLE": "إنشاء مجموعة جديدة",
+      "INBOX_LABEL": "صندوق الوارد:",
+      "INBOX_PLACEHOLDER": "اختر صندوق وارد",
+      "NAME_LABEL": "اسم المجموعة:",
+      "NAME_PLACEHOLDER": "أدخل اسم المجموعة",
+      "PARTICIPANTS_LABEL": "الأعضاء:",
+      "PARTICIPANTS_PLACEHOLDER": "ابحث عن جهات اتصال لإضافتها",
+      "NAME_REQUIRED": "اسم المجموعة مطلوب",
+      "PARTICIPANTS_REQUIRED": "أضف عضواً واحداً على الأقل",
+      "SUBMIT_BUTTON": "إنشاء المجموعة",
+      "SUCCESS_MESSAGE": "تم إنشاء المجموعة بنجاح.",
+      "ERROR_MESSAGE": "تعذّر إنشاء المجموعة. يُرجى المحاولة مرة أخرى.",
+      "GROUPS_DISABLED": "إنشاء المجموعات معطّل. فعّل دعم مجموعات واتساب (مجاناً) لإنشاء المجموعات.",
+      "GROUPS_DISABLED_NON_ADMIN": "إنشاء المجموعات معطّل. تواصل مع المدير لتفعيل دعم مجموعات واتساب.",
+      "GROUPS_DISABLED_CTA": "تعرّف على طريقة التفعيل (مجاناً)"
+    },
+    "METADATA": {
+      "EDIT_NAME_LABEL": "اسم المجموعة",
+      "EDIT_NAME_PLACEHOLDER": "أدخل اسم المجموعة",
+      "EDIT_DESCRIPTION_LABEL": "الوصف",
+      "EDIT_DESCRIPTION_PLACEHOLDER": "أدخل وصف المجموعة",
+      "DESCRIPTION_FROZEN": "لا يسمح واتساب بتغيير وصف هذه المجموعة.",
+      "EDIT_AVATAR_LABEL": "صورة المجموعة",
+      "SAVE_SUCCESS": "تم تحديث معلومات المجموعة بنجاح.",
+      "SAVE_ERROR": "تعذّر تحديث معلومات المجموعة. يُرجى المحاولة مرة أخرى."
+    },
+    "INVITE": {
+      "SECTION_TITLE": "رابط الدعوة",
+      "COPY_BUTTON": "نسخ الرابط",
+      "COPY_INVITE_LINK": "نسخ رابط الدعوة",
+      "COPY_SUCCESS": "تم نسخ رابط الدعوة.",
+      "FETCH_ERROR": "تعذّر تحميل رابط الدعوة."
+    },
+    "MEMBERS": {
+      "ADD_BUTTON": "إضافة عضو",
+      "ADDING": "جارٍ إضافة العضو...",
+      "ADD_SUCCESS": "تمت إضافة العضو بنجاح.",
+      "ADD_ERROR": "تعذّرت إضافة العضو. يُرجى المحاولة مرة أخرى.",
+      "REMOVE_BUTTON": "إزالة",
+      "REMOVING": "جارٍ إزالة العضو...",
+      "REMOVE_SUCCESS": "تمت إزالة العضو بنجاح.",
+      "REMOVE_ERROR": "تعذّرت إزالة العضو. يُرجى المحاولة مرة أخرى.",
+      "PROMOTE_BUTTON": "ترقية إلى مشرف",
+      "PROMOTING": "جارٍ ترقية العضو...",
+      "PROMOTE_SUCCESS": "تمت ترقية العضو إلى مشرف.",
+      "PROMOTE_ERROR": "تعذّرت ترقية العضو. يُرجى المحاولة مرة أخرى.",
+      "DEMOTE_BUTTON": "إزالة صلاحية الإشراف",
+      "DEMOTING": "جارٍ إزالة صلاحية الإشراف...",
+      "DEMOTE_SUCCESS": "أصبح العضو عضواً عادياً.",
+      "DEMOTE_ERROR": "تعذّرت إزالة صلاحية الإشراف. يُرجى المحاولة مرة أخرى.",
+      "GROUP_CREATOR_NOT_MODIFIABLE": "هذا العضو هو منشئ المجموعة، ولا يمكن إزالته أو إزالة صلاحياته."
+    },
+    "JOIN_REQUESTS": {
+      "SECTION_TITLE": "طلبات الانضمام",
+      "PENDING_COUNT": "{count} بالانتظار",
+      "APPROVE_BUTTON": "قبول",
+      "REJECT_BUTTON": "رفض",
+      "PROCESSING": "جارٍ معالجة الطلب...",
+      "APPROVE_SUCCESS": "تم قبول طلب الانضمام.",
+      "REJECT_SUCCESS": "تم رفض طلب الانضمام.",
+      "ACTION_ERROR": "تعذّرت معالجة طلب الانضمام. يُرجى المحاولة مرة أخرى."
+    },
+    "MENTION": {
+      "DROPDOWN_HEADER": "أعضاء المجموعة",
+      "EVERYONE": "الجميع",
+      "EVERYONE_DESCRIPTION": "تنبيه جميع الأعضاء"
+    },
+    "BAILEYS_OPTIONS": {
+      "MEMBERS_CAN": "يمكن لأعضاء المجموعة:",
+      "ADMINS_CAN": "يمكن لمشرفي المجموعة:",
+      "EDIT_GROUP_SETTINGS": "تعديل إعدادات المجموعة",
+      "EDIT_GROUP_SETTINGS_DESCRIPTION": "يشمل اسم المجموعة وصورتها ووصفها ومدة الرسائل المؤقتة وخصوصية المحادثة المتقدمة، والسماح بتثبيت الرسائل وحفظها في المحادثة أو التراجع عن ذلك.",
+      "SEND_MESSAGES": "إرسال رسائل جديدة",
+      "ADD_MEMBERS": "إضافة أعضاء",
+      "RESET_INVITE_LINK": "إعادة تعيين رابط الدعوة",
+      "RESET_INVITE_LINK_SUCCESS": "تمت إعادة تعيين رابط الدعوة بنجاح.",
+      "RESET_INVITE_LINK_ERROR": "تعذّرت إعادة تعيين رابط الدعوة. يُرجى المحاولة مرة أخرى.",
+      "RESETTING_INVITE_LINK": "جارٍ إعادة التعيين...",
+      "DISABLE_ADD_MEMBERS_CONFIRM_TITLE": "تقييد إضافة الأعضاء؟",
+      "DISABLE_ADD_MEMBERS_CONFIRM_DESCRIPTION": "عند تعطيل هذا الخيار، يستطيع المشرفون فقط إضافة الأعضاء، وسيُعاد تعيين رابط الدعوة الحالي. هل تريد المتابعة؟",
+      "DISABLE_ADD_MEMBERS_CONFIRM_YES": "تأكيد",
+      "DISABLE_ADD_MEMBERS_CONFIRM_NO": "إلغاء",
+      "APPROVE_MEMBERS": "الموافقة على الأعضاء الجدد",
+      "APPROVE_MEMBERS_DESCRIPTION": "عند تفعيل هذا الخيار، يجب على المشرفين الموافقة على انضمام الأعضاء الجدد."
+    },
+    "SETTINGS": {
+      "SECTION_TITLE": "إعدادات المجموعة",
+      "ANNOUNCEMENT_MODE": "وضع الإعلانات",
+      "ANNOUNCEMENT_MODE_DESCRIPTION": "المشرفون فقط يمكنهم إرسال الرسائل",
+      "LOCKED_MODE": "الوضع المقفل",
+      "LOCKED_MODE_DESCRIPTION": "المشرفون فقط يمكنهم تعديل معلومات المجموعة",
+      "JOIN_APPROVAL": "موافقة المشرف على الانضمام",
+      "JOIN_APPROVAL_DESCRIPTION": "يجب على المشرفين الموافقة على الأعضاء الجدد",
+      "ADVANCED_OPTIONS": "خيارات متقدمة",
+      "GROUP_LEFT_BANNER": "لم تعد عضواً في هذه المجموعة",
+      "LEAVE_GROUP": "مغادرة المجموعة",
+      "LEAVING": "جارٍ مغادرة المجموعة...",
+      "LEAVE_CONFIRM": "هل أنت متأكد من مغادرة هذه المجموعة؟",
+      "LEAVE_CONFIRM_YES": "مغادرة",
+      "LEAVE_CONFIRM_NO": "إلغاء",
+      "LEAVE_SUCCESS": "لقد غادرت المجموعة.",
+      "LEAVE_ERROR": "تعذّرت مغادرة المجموعة. يُرجى المحاولة مرة أخرى.",
+      "UPDATE_SUCCESS": "تم تحديث إعداد المجموعة بنجاح.",
+      "UPDATE_ERROR": "تعذّر تحديث إعداد المجموعة. يُرجى المحاولة مرة أخرى."
+    }
+  }
+}

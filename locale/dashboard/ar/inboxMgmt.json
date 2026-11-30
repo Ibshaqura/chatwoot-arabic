@@ -3,13 +3,13 @@
     "HEADER": "قنوات التواصل",
     "DESCRIPTION": "القناة هي وضع الاتصال الذي يختاره العميل للتفاعل معك. صندوق الوارد هو المكان الذي تدير فيه التفاعلات لقناة معينة. ويمكن أن تشمل الاتصالات من مصادر مختلفة مثل البريد الإلكتروني، والمحادثة الحية، ووسائط الإعلام الاجتماعية.",
     "LEARN_MORE": "تعلم المزيد عن صناديق البريد",
-    "COUNT": "{n} inbox | {n} inboxes",
-    "SEARCH_PLACEHOLDER": "Search inbox name, channel, or identifier...",
-    "NO_RESULTS": "No inboxes found matching your search",
-    "RECONNECTION_REQUIRED": "Your inbox is disconnected. You won't receive new messages until you reauthorize it.",
-    "CLICK_TO_RECONNECT": "Click here to reconnect.",
-    "WHATSAPP_REGISTRATION_INCOMPLETE": "Your WhatsApp Business registration isn’t complete. Please check your display name status in Meta Business Manager before reconnecting.",
-    "COMPLETE_REGISTRATION": "Complete Registration",
+    "COUNT": "{n} صندوق وارد | {n} صناديق وارد",
+    "SEARCH_PLACEHOLDER": "ابحث باسم صندوق الوارد أو القناة أو المعرّف...",
+    "NO_RESULTS": "لا توجد صناديق وارد مطابقة لبحثك",
+    "RECONNECTION_REQUIRED": "صندوق الوارد غير متصل، ولن تصلك رسائل جديدة حتى تعيد تفويضه.",
+    "CLICK_TO_RECONNECT": "اضغط هنا لإعادة الربط.",
+    "WHATSAPP_REGISTRATION_INCOMPLETE": "لم يكتمل تسجيل واتساب للأعمال. يُرجى التحقق من حالة الاسم الظاهر في Meta Business Manager قبل إعادة الربط.",
+    "COMPLETE_REGISTRATION": "إكمال التسجيل",
     "LIST": {
       "404": "لا توجد صناديق وارد مرتبطة بهذا الحساب."
     },
@@ -47,26 +47,26 @@
         "CHOOSE_PLACEHOLDER": "اختر صفحة من القائمة",
         "INBOX_NAME": "اسم صندوق الوارد لقناة التواصل",
         "ADD_NAME": "قم بتعيين اسم لصندوق الوارد الخاص بقناتك الجديدة",
-        "PICK_NAME": "Pick a Name for your Inbox",
+        "PICK_NAME": "اختر اسماً لصندوق الوارد",
         "PICK_A_VALUE": "اختر قيمة",
         "CREATE_INBOX": "إنشاء قناة تواصل",
-        "RESTRICTED_WARNING": "Facebook inbox creation is temporarily unavailable due to an API-level issue on Meta’s side, not a problem with Chatwoot. We’re working closely with Meta to resolve it as quickly as possible.",
-        "STATUS_LINK": "View status updates"
+        "RESTRICTED_WARNING": "إنشاء صندوق فيسبوك غير متاح مؤقتاً بسبب مشكلة في واجهة API لدى Meta، وليست مشكلة في Chatwoot. نعمل مع Meta لحلها في أسرع وقت.",
+        "STATUS_LINK": "عرض آخر التحديثات"
       },
       "INSTAGRAM": {
-        "CONTINUE_WITH_INSTAGRAM": "Continue with Instagram",
-        "SELECT_ACCOUNT": "Choose an Instagram account",
-        "CONNECT_ACCOUNT": "Connect account",
-        "START_AGAIN": "Start again",
-        "CONNECT_YOUR_INSTAGRAM_PROFILE": "Connect your Instagram Profile",
-        "HELP": "To add your Instagram profile as a channel, you need to authenticate your Instagram Profile by clicking on 'Continue with Instagram' ",
-        "ERROR_MESSAGE": "There was an error connecting to Instagram, please try again",
-        "ERROR_AUTH": "There was an error connecting to Instagram, please try again",
-        "NEW_INBOX_SUGGESTION": "This Instagram account was previously linked to a different inbox and has now been migrated here. All new messages will appear here. The old inbox will no longer be able to send or receive messages for this account.",
-        "DUPLICATE_INBOX_BANNER": "This Instagram account was migrated to the new Instagram channel inbox. You won’t be able to send/receive Instagram messages from this inbox anymore.",
-        "RESTRICTED_WARNING": "Instagram inbox creation is temporarily unavailable due to an API-level issue on Meta’s side, not a problem with Chatwoot. We’re working closely with Meta to resolve it as quickly as possible.",
-        "SETTINGS_RESTRICTED_WARNING": "Instagram messaging is currently affected by an API-level issue on Meta’s side, not a problem with Chatwoot. Some messages or actions may be delayed or unavailable. We’re working closely with Meta to resolve it as quickly as possible.",
-        "STATUS_LINK": "View status updates"
+        "CONTINUE_WITH_INSTAGRAM": "المتابعة عبر إنستغرام",
+        "SELECT_ACCOUNT": "اختر حساب إنستغرام",
+        "CONNECT_ACCOUNT": "ربط الحساب",
+        "START_AGAIN": "البدء من جديد",
+        "CONNECT_YOUR_INSTAGRAM_PROFILE": "اربط حسابك على إنستغرام",
+        "HELP": "لإضافة حسابك على إنستغرام كقناة، وثّق الحساب بالضغط على \"المتابعة عبر إنستغرام\" ",
+        "ERROR_MESSAGE": "حدث خطأ أثناء الاتصال بإنستغرام، يُرجى المحاولة مرة أخرى",
+        "ERROR_AUTH": "حدث خطأ أثناء الاتصال بإنستغرام، يُرجى المحاولة مرة أخرى",
+        "NEW_INBOX_SUGGESTION": "كان حساب إنستغرام هذا مرتبطاً سابقاً بصندوق وارد آخر وتم نقله إلى هنا. ستظهر جميع الرسائل الجديدة هنا، ولن يتمكن الصندوق القديم من إرسال رسائل هذا الحساب أو استقبالها.",
+        "DUPLICATE_INBOX_BANNER": "تم نقل حساب إنستغرام هذا إلى صندوق قناة إنستغرام الجديدة، ولن تتمكن من إرسال رسائل إنستغرام أو استقبالها من هذا الصندوق بعد الآن.",
+        "RESTRICTED_WARNING": "إنشاء صندوق إنستغرام غير متاح مؤقتاً بسبب مشكلة في واجهة API لدى Meta، وليست مشكلة في Chatwoot. نعمل مع Meta لحلها في أسرع وقت.",
+        "SETTINGS_RESTRICTED_WARNING": "تتأثر مراسلات إنستغرام حالياً بمشكلة في واجهة API لدى Meta، وليست مشكلة في Chatwoot. قد تتأخر بعض الرسائل أو الإجراءات أو تكون غير متاحة. نعمل مع Meta لحلها في أسرع وقت.",
+        "STATUS_LINK": "عرض آخر التحديثات"
       },
       "TIKTOK": {
         "CONTINUE_WITH_TIKTOK": "المتابعة مع تيكتوك",
@@ -74,7 +74,7 @@
         "HELP": "لإضافة ملفك الشخصي على TikTok كقناة، عليك مصادقة ملفك الشخصي على TikTok بالنقر على \"متابعة مع TikTok\".",
         "ERROR_MESSAGE": "حدث خطأ أثناء الاتصال بـ TikTok، يرجى المحاولة مرة أخرى",
         "ERROR_AUTH": "حدث خطأ أثناء الاتصال بـ TikTok، يرجى المحاولة مرة أخرى",
-        "NORTH_AMERICA_WARNING": "TikTok connections for North American accounts are temporarily unavailable while we wait for an update from the TikTok team."
+        "NORTH_AMERICA_WARNING": "ربط حسابات تيك توك في أمريكا الشمالية غير متاح مؤقتاً بانتظار تحديث من فريق تيك توك."
       },
       "TWITTER": {
         "HELP": "لإضافة حساب تويتر الخاص بك كقناة تواصل، تحتاج إلى مصادقة حسابك على تويتر بك بالنقر على زر \"تسجيل الدخول باستخدام تويتر\" ",
@@ -92,16 +92,16 @@
         },
         "CHANNEL_WEBHOOK_URL": {
           "LABEL": "رابط Webhook",
-          "PLACEHOLDER": "Please enter your Webhook URL",
+          "PLACEHOLDER": "يُرجى إدخال رابط Webhook",
           "ERROR": "الرجاء إدخال عنوان URL صالح"
         },
         "CHANNEL_WEBHOOK_SECRET": {
-          "LABEL": "Webhook Secret",
-          "COPY": "Copy secret to clipboard",
-          "COPY_SUCCESS": "Secret copied to clipboard",
-          "TOGGLE": "Toggle secret visibility",
-          "RESET_SUCCESS": "Webhook secret regenerated successfully",
-          "RESET_ERROR": "Unable to regenerate webhook secret. Please try again"
+          "LABEL": "المفتاح السري لـ Webhook",
+          "COPY": "نسخ المفتاح السري",
+          "COPY_SUCCESS": "تم نسخ المفتاح السري",
+          "TOGGLE": "إظهار/إخفاء المفتاح السري",
+          "RESET_SUCCESS": "تم إنشاء مفتاح سري جديد لـ Webhook بنجاح",
+          "RESET_ERROR": "تعذّر إنشاء مفتاح سري جديد لـ Webhook. يُرجى المحاولة مرة أخرى"
         },
         "CHANNEL_DOMAIN": {
           "LABEL": "نطاق الموقع",
@@ -197,7 +197,7 @@
         "TITLE": "قناة SMS",
         "DESC": "ابدأ في دعم عملائك عبر الرسائل القصيرة.",
         "PROVIDERS": {
-          "LABEL": "API Provider",
+          "LABEL": "مزوّد API",
           "TWILIO": "تويليو",
           "BANDWIDTH": "سعة الإنترنت"
         },
@@ -206,14 +206,14 @@
         },
         "BANDWIDTH": {
           "CALLBACK_AUTH": {
-            "TITLE": "Callback credentials",
-            "DESCRIPTION": "Add these as the inbound and outbound callback credentials in your Bandwidth application. If several inboxes share one Bandwidth application, use the callback URL and credentials of one of them.",
-            "RESET_SUCCESS": "Callback password reset. Update it in your Bandwidth application.",
-            "RESET_ERROR": "Could not reset the callback password. Please try again.",
-            "USERNAME": "Username",
+            "TITLE": "بيانات اعتماد الاستدعاء",
+            "DESCRIPTION": "أضف هذه البيانات كبيانات اعتماد الاستدعاء الواردة والصادرة في تطبيق Bandwidth. إذا كانت عدة صناديق تشترك في تطبيق Bandwidth واحد، فاستخدم رابط الاستدعاء وبيانات أحدها.",
+            "RESET_SUCCESS": "تمت إعادة تعيين كلمة مرور الاستدعاء. حدّثها في تطبيق Bandwidth.",
+            "RESET_ERROR": "تعذّرت إعادة تعيين كلمة مرور الاستدعاء. يُرجى المحاولة مرة أخرى.",
+            "USERNAME": "اسم المستخدم",
             "PASSWORD": "كلمة المرور",
-            "ENFORCE": "Require callback credentials",
-            "ENFORCE_DESCRIPTION": "Reject callbacks that do not use these credentials. Turn this on after adding the credentials to your Bandwidth application."
+            "ENFORCE": "إلزام بيانات اعتماد الاستدعاء",
+            "ENFORCE_DESCRIPTION": "رفض الاستدعاءات التي لا تستخدم هذه البيانات. فعّل هذا الخيار بعد إضافة البيانات إلى تطبيق Bandwidth."
           },
           "ACCOUNT_ID": {
             "LABEL": "معرف الحساب",
@@ -222,12 +222,12 @@
           },
           "API_KEY": {
             "LABEL": "مفتاح API",
-            "PLACEHOLDER": "Please enter your Bandwidth API Key",
+            "PLACEHOLDER": "يُرجى إدخال مفتاح API الخاص بـ Bandwidth",
             "ERROR": "هذا الحقل مطلوب"
           },
           "API_SECRET": {
             "LABEL": "سرية API",
-            "PLACEHOLDER": "Please enter your Bandwidth API Secret",
+            "PLACEHOLDER": "يُرجى إدخال المفتاح السري لـ Bandwidth",
             "ERROR": "هذا الحقل مطلوب"
           },
           "APPLICATION_ID": {
@@ -254,28 +254,28 @@
             "SUBTITLE": "يتوجب تهيئة عنوان callback URL في إعدادات Twilio بإدخال القيمة أدناه."
           },
           "CLIENT_ID": {
-            "LABEL": "Client ID",
-            "PLACEHOLDER": "Enter your Bandwidth Client ID",
+            "LABEL": "معرّف العميل (Client ID)",
+            "PLACEHOLDER": "أدخل Client ID الخاص بـ Bandwidth",
             "ERROR": "هذا الحقل مطلوب"
           },
           "CLIENT_SECRET": {
-            "LABEL": "Client Secret",
-            "PLACEHOLDER": "Enter your Bandwidth Client Secret",
+            "LABEL": "المفتاح السري (Client Secret)",
+            "PLACEHOLDER": "أدخل Client Secret الخاص بـ Bandwidth",
             "ERROR": "هذا الحقل مطلوب"
           },
           "OAUTH": {
-            "TITLE": "API credentials",
-            "MIGRATE": "Update credentials",
-            "READ_ONLY": "Read-only",
-            "SHOW_SECRET": "Show client secret",
-            "HIDE_SECRET": "Hide client secret",
-            "LEGACY_DESCRIPTION": "Update your Bandwidth credentials before December 2, 2026 to keep this inbox connected.",
-            "DESCRIPTION": "This inbox uses OAuth. Enter a new Client ID and Client Secret to replace its credentials.",
-            "SAVE": "Verify and save credentials",
-            "SUCCESS": "Bandwidth OAuth credentials saved.",
-            "LOAD_ERROR": "Unable to load Bandwidth credentials. Reload this page to try again.",
-            "ERROR": "Unable to save Bandwidth credentials. Please try again.",
-            "CALLBACK_DESCRIPTION": "Use this URL for inbound messages and delivery status callbacks in your Bandwidth application."
+            "TITLE": "بيانات اعتماد API",
+            "MIGRATE": "تحديث بيانات الاعتماد",
+            "READ_ONLY": "للقراءة فقط",
+            "SHOW_SECRET": "إظهار المفتاح السري",
+            "HIDE_SECRET": "إخفاء المفتاح السري",
+            "LEGACY_DESCRIPTION": "حدّث بيانات اعتماد Bandwidth قبل 2 ديسمبر 2026 ليبقى هذا الصندوق متصلاً.",
+            "DESCRIPTION": "يستخدم هذا الصندوق OAuth. أدخل Client ID وClient Secret جديدين لاستبدال بيانات الاعتماد.",
+            "SAVE": "التحقق وحفظ بيانات الاعتماد",
+            "SUCCESS": "تم حفظ بيانات اعتماد Bandwidth OAuth.",
+            "LOAD_ERROR": "تعذّر تحميل بيانات اعتماد Bandwidth. أعد تحميل الصفحة للمحاولة مرة أخرى.",
+            "ERROR": "تعذّر حفظ بيانات اعتماد Bandwidth. يُرجى المحاولة مرة أخرى.",
+            "CALLBACK_DESCRIPTION": "استخدم هذا الرابط للرسائل الواردة واستدعاءات حالة التسليم في تطبيق Bandwidth."
           }
         }
       },
@@ -479,44 +479,44 @@
         }
       },
       "VOICE": {
-        "TITLE": "Voice Channel",
-        "DESC": "Integrate Twilio Voice and start supporting your customers via phone calls.",
+        "TITLE": "قناة المكالمات الصوتية",
+        "DESC": "اربط Twilio Voice وابدأ بخدمة عملائك عبر المكالمات الهاتفية.",
         "PHONE_NUMBER": {
           "LABEL": "رقم الهاتف",
-          "PLACEHOLDER": "Enter your phone number (e.g. +1234567890)",
-          "ERROR": "Please provide a valid phone number in E.164 format (e.g. +1234567890)"
+          "PLACEHOLDER": "أدخل رقم هاتفك (مثال: +1234567890)",
+          "ERROR": "يُرجى إدخال رقم هاتف صالح بالصيغة الدولية E.164 (مثال: +1234567890)"
         },
         "TWILIO": {
           "ACCOUNT_SID": {
             "LABEL": "معرف حساب Twilio (يعرف أيضاً بـ Account SID)",
-            "PLACEHOLDER": "Enter your Twilio Account SID",
-            "REQUIRED": "Account SID is required"
+            "PLACEHOLDER": "أدخل Account SID الخاص بـ Twilio",
+            "REQUIRED": "Account SID مطلوب"
           },
           "AUTH_TOKEN": {
             "LABEL": "رمز المصادقة Auth Token",
-            "PLACEHOLDER": "Enter your Twilio Auth Token",
-            "REQUIRED": "Auth Token is required"
+            "PLACEHOLDER": "أدخل Auth Token الخاص بـ Twilio",
+            "REQUIRED": "Auth Token مطلوب"
           },
           "API_KEY_SID": {
             "LABEL": "مفتاح API SID",
-            "PLACEHOLDER": "Enter your Twilio API Key SID",
-            "REQUIRED": "API Key SID is required"
+            "PLACEHOLDER": "أدخل API Key SID الخاص بـ Twilio",
+            "REQUIRED": "API Key SID مطلوب"
           },
           "API_KEY_SECRET": {
             "LABEL": "مفتاح سر API",
-            "PLACEHOLDER": "Enter your Twilio API Key Secret",
-            "REQUIRED": "API Key Secret is required"
+            "PLACEHOLDER": "أدخل API Key Secret الخاص بـ Twilio",
+            "REQUIRED": "API Key Secret مطلوب"
           }
         },
         "CONFIGURATION": {
-          "TWILIO_VOICE_URL_TITLE": "Twilio Voice URL",
-          "TWILIO_VOICE_URL_SUBTITLE": "Configure this URL as the Voice URL on your Twilio phone number and TwiML App.",
-          "TWILIO_STATUS_URL_TITLE": "Twilio Status Callback URL",
-          "TWILIO_STATUS_URL_SUBTITLE": "Configure this URL as the Status Callback URL on your Twilio phone number."
+          "TWILIO_VOICE_URL_TITLE": "رابط Twilio Voice",
+          "TWILIO_VOICE_URL_SUBTITLE": "اضبط هذا الرابط كـ Voice URL على رقم Twilio وتطبيق TwiML.",
+          "TWILIO_STATUS_URL_TITLE": "رابط استدعاء الحالة في Twilio",
+          "TWILIO_STATUS_URL_SUBTITLE": "اضبط هذا الرابط كـ Status Callback URL على رقم Twilio."
         },
-        "SUBMIT_BUTTON": "Create Voice Channel",
+        "SUBMIT_BUTTON": "إنشاء قناة المكالمات",
         "API": {
-          "ERROR_MESSAGE": "We were not able to create the voice channel"
+          "ERROR_MESSAGE": "تعذّر إنشاء قناة المكالمات"
         }
       },
       "API_CHANNEL": {
@@ -539,7 +539,7 @@
       },
       "EMAIL_CHANNEL": {
         "TITLE": "قناة البريد الالكتروني",
-        "DESC": "Integrate your email inbox.",
+        "DESC": "اربط صندوق بريدك الإلكتروني.",
         "CHANNEL_NAME": {
           "LABEL": "اسم القناة",
           "PLACEHOLDER": "الرجاء إدخال اسم القناة",
@@ -593,9 +593,9 @@
         "TITLE": "قناة تيليجرام",
         "DESC": "التكامل مع قناة تيليجرام والبدء في دعم عملائك.",
         "BOT_TOKEN": {
-          "LABEL": "Bot Token",
+          "LABEL": "رمز الروبوت",
           "SUBTITLE": "تكوين رمز البوت الذي حصلت عليه من Telegram BotFather.",
-          "PLACEHOLDER": "Bot Token"
+          "PLACEHOLDER": "رمز الروبوت"
         },
         "SUBMIT_BUTTON": "إنشاء قناة تيليجرام",
         "API": {
@@ -662,7 +662,7 @@
       "AGENTS": {
         "TITLE": "وكيل الدعم",
         "DESC": "هنا يمكنك إضافة موظفين لإدارة صندوق الوارد الخاص بقناة تواصلك التي تم إنشاؤها حديثاً. الموظفين الذين يتم تحديدهم هنا هم فقط من يمكنهم الوصول إلى صندوق الوارد الخاص بتلك القناة. الموظفين الذين ليسوا جزءاً من صندوق الوارد هذا لن يكونوا قادرين على رؤية أو الرد على الرسائل في قناة التواصل هذه عند تسجيل الدخول. <br> <b>ملحوظة:</b> كمسؤول، إذا كنت بحاجة إلى الوصول إلى جميع صناديق الوارد، يجب عليك إضافة نفسك كموظف لجميع صناديق الوارد الخاصة بقنوات التواصل التي تنشئها.",
-        "VALIDATION_ERROR": "Add at least one agent to your new Inbox",
+        "VALIDATION_ERROR": "أضف موظفاً واحداً على الأقل إلى صندوق الوارد الجديد",
         "PICK_AGENTS": "اختر وكلاء لصندوق الوارد"
       },
       "DETAILS": {
@@ -675,30 +675,30 @@
       },
       "EMAIL_PROVIDER": {
         "TITLE": "حدد مزود البريد الإلكتروني الخاص بك",
-        "DESCRIPTION": "Select an email provider from the list below. If you don't see your email provider in the list, you can select the other provider option and provide the IMAP and SMTP Credentials."
+        "DESCRIPTION": "اختر مزوّد البريد من القائمة أدناه. إذا لم تجد مزوّدك، اختر \"مزوّد آخر\" وأدخل بيانات IMAP وSMTP."
       },
       "MICROSOFT": {
-        "TITLE": "Microsoft Email",
-        "DESCRIPTION": "Click on the Sign in with Microsoft button to get started. You will redirected to the email sign in page. Once you accept the requested permissions, you would be redirected back to the inbox creation step.",
-        "EMAIL_PLACEHOLDER": "Enter email address",
+        "TITLE": "بريد Microsoft",
+        "DESCRIPTION": "اضغط زر تسجيل الدخول عبر Microsoft للبدء. سيتم تحويلك إلى صفحة تسجيل الدخول، وبعد قبول الصلاحيات المطلوبة ستعود إلى خطوة إنشاء صندوق الوارد.",
+        "EMAIL_PLACEHOLDER": "أدخل البريد الإلكتروني",
         "SIGN_IN": "تسجيل الدخول باستخدام Microsoft",
-        "ERROR_MESSAGE": "There was an error connecting to Microsoft, please try again"
+        "ERROR_MESSAGE": "حدث خطأ أثناء الاتصال بـ Microsoft، يُرجى المحاولة مرة أخرى"
       },
       "GOOGLE": {
         "TITLE": "البريد الإلكتروني لجوجل",
         "DESCRIPTION": "انقر على تسجيل الدخول باستخدام زر جوجل للبدء. سيتم إعادة توجيهك إلى صفحة تسجيل الدخول بالبريد الإلكتروني. بمجرد قبول الأذونات المطلوبة، سيتم إعادة توجيهك إلى خطوة إنشاء علبة الوارد.",
         "SIGN_IN": "تسجيل الدخول باستخدام Google",
-        "EMAIL_PLACEHOLDER": "Enter email address",
+        "EMAIL_PLACEHOLDER": "أدخل البريد الإلكتروني",
         "ERROR_MESSAGE": "حدث خطأ أثناء الاتصال بجوجل، الرجاء المحاولة مرة أخرى"
       }
     },
     "DETAILS": {
       "LOADING_FB": "جار المصادقة والربط مع الفيسبوك...",
-      "ERROR_FB_LOADING": "Error loading Facebook SDK. Please disable any ad-blockers and try again from a different browser.",
+      "ERROR_FB_LOADING": "تعذّر تحميل أداة فيسبوك (SDK). يُرجى تعطيل مانع الإعلانات والمحاولة من متصفح آخر.",
       "ERROR_FB_AUTH": "حدث خطأ ما، الرجاء تحديث الصفحة...",
-      "ERROR_FB_UNAUTHORIZED": "You're not authorized to perform this action. ",
-      "ERROR_FB_UNAUTHORIZED_HELP": "Please ensure you have access to the Facebook page with full control. You can read more about Facebook roles <a href=\" https://www.facebook.com/help/187316341316631\">here</a>.",
-      "ERROR_CHANNEL_CREATION": "We were unable to create the inbox. Please try again.",
+      "ERROR_FB_UNAUTHORIZED": "ليست لديك صلاحية لتنفيذ هذا الإجراء. ",
+      "ERROR_FB_UNAUTHORIZED_HELP": "يُرجى التأكد من أن لديك تحكماً كاملاً في صفحة فيسبوك. يمكنك قراءة المزيد عن أدوار فيسبوك <a href=\" https://www.facebook.com/help/187316341316631\">هنا</a>.",
+      "ERROR_CHANNEL_CREATION": "تعذّر إنشاء صندوق الوارد. يُرجى المحاولة مرة أخرى.",
       "CREATING_CHANNEL": "جار إنشاء قناة التواصل...",
       "TITLE": "تهيئة إعدادات قناة التواصل",
       "DESC": ""
@@ -905,10 +905,10 @@
       }
     },
     "WHATSAPP_CALLING": {
-      "ENABLE_FAILED": "Voice calling couldn't be turned on for this number — it isn't enrolled in the WhatsApp Business Calling API yet. Reach out to Meta or your WhatsApp Business Solution Provider to onboard it, then try again."
+      "ENABLE_FAILED": "تعذّر تفعيل المكالمات الصوتية لهذا الرقم لأنه غير مسجّل في WhatsApp Business Calling API بعد. تواصل مع Meta أو مزوّد خدمة واتساب لتسجيله، ثم حاول مرة أخرى."
     },
-    "CHANNEL_PREFERENCES": "Channel Preferences",
-    "WIDGET_FEATURES": "Widget features",
+    "CHANNEL_PREFERENCES": "تفضيلات القناة",
+    "WIDGET_FEATURES": "ميزات أداة الدردشة",
     "TWILIO_HEALTH": {
       "TITLE": "Manage your Twilio number",
       "DESCRIPTION": "Review the Twilio account, sender and webhooks backing this inbox. Anything Chatwoot cannot receive is flagged here",
@@ -1243,43 +1243,43 @@
       }
     },
     "SETTINGS": "الإعدادات",
-    "VIEW_CONVERSATIONS": "View conversations",
+    "VIEW_CONVERSATIONS": "عرض المحادثات",
     "FEATURES": {
       "LABEL": "الخصائص",
       "DISPLAY_FILE_PICKER": "عرض أداة انتقاء الملفات في الـ widget",
       "DISPLAY_EMOJI_PICKER": "عرض منتقي الرموز التعبيرية على الـ widget",
       "ALLOW_END_CONVERSATION": "السماح للمستخدمين بإنهاء المحادثة من عنصر واجهة المستخدم",
-      "USE_INBOX_AVATAR_FOR_BOT": "Use inbox name and avatar for the bot"
+      "USE_INBOX_AVATAR_FOR_BOT": "استخدام اسم صندوق الوارد وصورته للروبوت"
     },
     "SETTINGS_POPUP": {
       "MESSENGER_HEADING": "كود \"الماسنجر\"",
       "MESSENGER_SUB_HEAD": "ضع هذا الكود داخل وسم الـ body في موقعك",
       "ALLOWED_DOMAINS": {
-        "TITLE": "Allowed Domains",
-        "DESCRIPTION": "Restrict which websites can embed your chat widget. For security, only add domains you own and trust. Add one or more domains separated by commas. Leave blank to allow all domains (not recommended for production).",
+        "TITLE": "النطاقات المسموح بها",
+        "DESCRIPTION": "حدّد المواقع التي يمكنها تضمين أداة الدردشة. للأمان، أضف فقط النطاقات التي تملكها وتثق بها، وافصل بينها بفواصل. اتركه فارغاً للسماح لجميع النطاقات (غير مستحسن في بيئة التشغيل الفعلية).",
         "PLACEHOLDER": "example.com, www.example.com, app.example.com"
       },
       "ALLOW_MOBILE_WEBVIEW": {
-        "LABEL": "Enable widget in mobile apps",
+        "LABEL": "تفعيل أداة الدردشة داخل تطبيقات الجوال",
         "SUBTITLE": "حدد هذا الخيار إذا كنت تقوم بتضمين الأداة في تطبيقات iOS أو Android. لا ترسل تطبيقات الجوال معلومات النطاق، لذا سيتم حظرها بسبب قيود النطاق ما لم يتم تفعيل هذا الخيار."
       },
       "IDENTITY_VALIDATION": {
-        "TITLE": "Identity Validation",
-        "DESCRIPTION": "Verify user authenticity by generating secure tokens. This prevents unauthorized users from impersonating others in your chat.",
-        "SECRET_KEY": "Secret Key",
-        "VIEW_DOCS": "View documentation",
-        "REQUIRE_LABEL": "Require identity validation for all conversations",
-        "REQUIRE_DESCRIPTION": "When enabled, users must provide a valid identity token to start conversations. Requests without valid tokens will be rejected.",
+        "TITLE": "التحقق من الهوية",
+        "DESCRIPTION": "تحقق من هوية المستخدمين عبر رموز آمنة، لمنع انتحال شخصية الآخرين في الدردشة.",
+        "SECRET_KEY": "المفتاح السري",
+        "VIEW_DOCS": "عرض التوثيق",
+        "REQUIRE_LABEL": "إلزام التحقق من الهوية في جميع المحادثات",
+        "REQUIRE_DESCRIPTION": "عند التفعيل، يجب على المستخدم تقديم رمز هوية صالح لبدء المحادثة، وتُرفض الطلبات دون رمز صالح.",
         "ROTATE": {
-          "BUTTON": "Rotate key",
-          "TITLE": "Rotate secret key?",
-          "WARNING": "The current key is revoked the instant you rotate it.",
-          "WARNING_DETAIL": "There is no overlap period and it cannot be restored.",
-          "IMPACT": "Your servers must sign users with the new key. Anyone still signed with the old one fails verification. If identity validation is required, they cannot start a conversation.",
-          "CONFIRM": "Rotate key",
+          "BUTTON": "تدوير المفتاح",
+          "TITLE": "تدوير المفتاح السري؟",
+          "WARNING": "يُلغى المفتاح الحالي فور تدويره.",
+          "WARNING_DETAIL": "لا توجد فترة انتقالية، ولا يمكن استعادة المفتاح القديم.",
+          "IMPACT": "يجب أن توقّع خوادمك المستخدمين بالمفتاح الجديد، وسيفشل التحقق لمن ما زال موقّعاً بالمفتاح القديم. وإذا كان التحقق من الهوية إلزامياً، فلن يتمكنوا من بدء محادثة.",
+          "CONFIRM": "تدوير المفتاح",
           "CANCEL": "إلغاء",
-          "SUCCESS": "Secret key rotated successfully",
-          "ERROR": "Could not rotate the secret key, please try again"
+          "SUCCESS": "تم تدوير المفتاح السري بنجاح",
+          "ERROR": "تعذّر تدوير المفتاح السري، يُرجى المحاولة مرة أخرى"
         }
       },
       "INBOX_AGENTS": "وكيل الدعم",
@@ -1295,152 +1295,152 @@
       "ENABLE_CONTINUITY_VIA_EMAIL": "تمكين استمرارية المحادثة عبر البريد الإلكتروني",
       "ENABLE_CONTINUITY_VIA_EMAIL_SUB_TEXT": "المحادثات ستستمر عبر البريد الإلكتروني إذا كان عنوان البريد الإلكتروني لجهة الاتصال متاحاً.",
       "ENABLE_CONTINUITY_VIA_EMAIL_DISABLED_TEXT": "هذه الميزة متوفرة في الخطة المدفوعة. قم بالترقية لتفعيل استمرارية المحادثة عبر البريد الإلكتروني.",
-      "LOCK_TO_SINGLE_CONVERSATION": "Conversation Routing",
-      "LOCK_TO_SINGLE_CONVERSATION_SUB_TEXT": "Configure conversation creation for existing contacts",
+      "LOCK_TO_SINGLE_CONVERSATION": "توجيه المحادثات",
+      "LOCK_TO_SINGLE_CONVERSATION_SUB_TEXT": "ضبط إنشاء المحادثات لجهات الاتصال الموجودة",
       "INBOX_UPDATE_TITLE": "إعدادات قناة التواصل",
       "INBOX_UPDATE_SUB_TEXT": "تحديث إعدادات قناة التواصل",
       "AUTO_ASSIGNMENT_SUB_TEXT": "تمكين أو تعطيل الإسناد التلقائي للمحادثات الجديدة إلى الموظفين المضافين إلى قناة التواصل هذه.",
       "HMAC_VERIFICATION": "التحقق من هوية المستخدم",
       "HMAC_DESCRIPTION": "من أجل التحقق من هوية المستخدم، يمكنك تمرير 'IDer_hash` لكل مستخدم. يمكنك إنشاء تجزئة HMAC sha256 باستخدام \"المعرف\" مع المفتاح المعروض هنا.",
-      "HMAC_LINK_TO_DOCS": "You can read more here.",
+      "HMAC_LINK_TO_DOCS": "يمكنك قراءة المزيد هنا.",
       "HMAC_MANDATORY_VERIFICATION": "فرض التحقق من هوية المستخدم",
       "HMAC_MANDATORY_DESCRIPTION": "في حالة التمكين، سيتم رفض الطلبات المفقودة 'IDer_hash'.",
       "INBOX_IDENTIFIER": "معرف صندوق الوارد",
       "INBOX_IDENTIFIER_SUB_TEXT": "استخدم رمز 'inbox_identifier' المعروض هنا للمصادقة على عملاء API الخاص بك.",
       "FORWARD_EMAIL_TITLE": "إعادة التوجيه إلى البريد الإلكتروني",
       "FORWARD_EMAIL_SUB_TEXT": "بدء إعادة توجيه رسائل البريد الإلكتروني الخاصة بك إلى عنوان البريد الإلكتروني التالي.",
-      "FORWARD_EMAIL_NOT_CONFIGURED": "Forwarding emails to your inbox is currently disabled on this installation. To use this feature, it must be enabled by your administrator. Please get in touch with them to proceed.",
+      "FORWARD_EMAIL_NOT_CONFIGURED": "إعادة توجيه البريد إلى صندوق الوارد معطّلة حالياً في هذه النسخة، ويجب أن يفعّلها المدير لاستخدامها. يُرجى التواصل معه.",
       "ALLOW_MESSAGES_AFTER_RESOLVED": "السماح بالرسائل بعد حل المحادثة",
       "ALLOW_MESSAGES_AFTER_RESOLVED_SUB_TEXT": "السماح للمستخدمين النهائيين بإرسال رسائل حتى بعد تسوية المحادثة.",
       "WHATSAPP_SECTION_SUBHEADER": "يتم استخدام مفتاح API هذا للتكامل مع واتسب APIs.",
-      "WHATSAPP_SECTION_UPDATE_SUBHEADER": "Enter the new API key to be used for the integration with the WhatsApp APIs.",
+      "WHATSAPP_SECTION_UPDATE_SUBHEADER": "أدخل مفتاح API الجديد لاستخدامه في الربط مع واجهات واتساب.",
       "WHATSAPP_SECTION_TITLE": "مفتاح API",
-      "WHATSAPP_SECTION_UPDATE_TITLE": "Update API Key",
-      "WHATSAPP_SECTION_UPDATE_PLACEHOLDER": "Enter the new API Key here",
+      "WHATSAPP_SECTION_UPDATE_TITLE": "تحديث مفتاح API",
+      "WHATSAPP_SECTION_UPDATE_PLACEHOLDER": "أدخل مفتاح API الجديد هنا",
       "WHATSAPP_SECTION_UPDATE_BUTTON": "تحديث",
-      "WHATSAPP_APP_SECRET_TITLE": "App Secret",
-      "WHATSAPP_APP_SECRET_SUBHEADER": "Enter the app secret of your Meta app (App settings > Basic). It is used to verify that incoming webhooks come from Meta.",
-      "WHATSAPP_APP_SECRET_MISSING": "Incoming webhooks for this inbox are not verified yet. Add your Meta app secret to complete the setup.",
-      "WHATSAPP_APP_SECRET_PLACEHOLDER": "Enter the app secret here",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_ADD_TITLE": "Add Business Management Token",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_REPLACE_TITLE": "Replace Business Management Token",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_CONFIGURED": "Business management token configured",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_UPDATE_SUBHEADER": "Provide a token with access to this WhatsApp Business Account when Chatwoot cannot retrieve its message templates. Chatwoot uses this token only for template synchronization.",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_UPDATE_PLACEHOLDER": "Enter the business management token",
+      "WHATSAPP_APP_SECRET_TITLE": "المفتاح السري للتطبيق",
+      "WHATSAPP_APP_SECRET_SUBHEADER": "أدخل المفتاح السري لتطبيق Meta (App settings > Basic)، ويُستخدم للتحقق من أن طلبات Webhook واردة من Meta.",
+      "WHATSAPP_APP_SECRET_MISSING": "طلبات Webhook الواردة لهذا الصندوق غير موثّقة بعد. أضف المفتاح السري لتطبيق Meta لإكمال الإعداد.",
+      "WHATSAPP_APP_SECRET_PLACEHOLDER": "أدخل المفتاح السري هنا",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_ADD_TITLE": "إضافة رمز إدارة الأعمال",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_REPLACE_TITLE": "استبدال رمز إدارة الأعمال",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_CONFIGURED": "تم ضبط رمز إدارة الأعمال",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_UPDATE_SUBHEADER": "قدّم رمزاً له صلاحية على حساب واتساب التجاري هذا عندما يتعذّر على Chatwoot جلب قوالب الرسائل. يستخدم Chatwoot هذا الرمز لمزامنة القوالب فقط.",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_UPDATE_PLACEHOLDER": "أدخل رمز إدارة الأعمال",
       "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_ADD_BUTTON": "إضافة",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_REPLACE_BUTTON": "Replace",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_UPDATE_SUCCESS": "WhatsApp business management token updated successfully.",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_UPDATE_ERROR": "Could not update the business management token. Verify its WhatsApp Business Management permission and account access, then try again.",
-      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_GUIDE_LINK": "Learn how to generate a WhatsApp Business Management token",
-      "WHATSAPP_EMBEDDED_SIGNUP_TITLE": "WhatsApp Embedded Signup",
-      "WHATSAPP_EMBEDDED_SIGNUP_SUBHEADER": "This inbox is connected through WhatsApp embedded signup.",
-      "WHATSAPP_EMBEDDED_SIGNUP_DESCRIPTION": "You can reconfigure this inbox to update your WhatsApp Business settings.",
-      "WHATSAPP_RECONFIGURE_BUTTON": "Reconfigure",
-      "WHATSAPP_MANUAL_TRANSFER_TITLE": "Switch to Manual Setup",
-      "WHATSAPP_MANUAL_TRANSFER_SUBHEADER": "This inbox was connected through WhatsApp embedded signup, which is no longer supported. Enter the WhatsApp Cloud API credentials from your own Meta app to switch this inbox to a manual setup. Configure the webhook in your Meta app using the verification token above before switching.",
-      "WHATSAPP_MANUAL_TRANSFER_PHONE_NUMBER_ID_LABEL": "Phone Number ID",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_REPLACE_BUTTON": "استبدال",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_UPDATE_SUCCESS": "تم تحديث رمز إدارة أعمال واتساب بنجاح.",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_UPDATE_ERROR": "تعذّر تحديث رمز إدارة الأعمال. تحقق من صلاحية WhatsApp Business Management والوصول إلى الحساب، ثم حاول مرة أخرى.",
+      "WHATSAPP_BUSINESS_MANAGEMENT_TOKEN_GUIDE_LINK": "تعرّف على كيفية إنشاء رمز إدارة أعمال واتساب",
+      "WHATSAPP_EMBEDDED_SIGNUP_TITLE": "التسجيل المدمج لواتساب",
+      "WHATSAPP_EMBEDDED_SIGNUP_SUBHEADER": "هذا الصندوق مربوط عبر التسجيل المدمج لواتساب.",
+      "WHATSAPP_EMBEDDED_SIGNUP_DESCRIPTION": "يمكنك إعادة إعداد هذا الصندوق لتحديث إعدادات واتساب للأعمال.",
+      "WHATSAPP_RECONFIGURE_BUTTON": "إعادة الإعداد",
+      "WHATSAPP_MANUAL_TRANSFER_TITLE": "التحويل إلى الإعداد اليدوي",
+      "WHATSAPP_MANUAL_TRANSFER_SUBHEADER": "هذا الصندوق مربوط عبر التسجيل المدمج لواتساب الذي لم يعد مدعوماً. أدخل بيانات WhatsApp Cloud API من تطبيق Meta الخاص بك لتحويله إلى إعداد يدوي، واضبط Webhook في تطبيق Meta برمز التحقق أعلاه قبل التحويل.",
+      "WHATSAPP_MANUAL_TRANSFER_PHONE_NUMBER_ID_LABEL": "معرّف رقم الهاتف",
       "WHATSAPP_MANUAL_TRANSFER_BUSINESS_ACCOUNT_ID_LABEL": "مُعرف حساب الأعمال",
       "WHATSAPP_MANUAL_TRANSFER_API_KEY_LABEL": "مفتاح API",
-      "WHATSAPP_MANUAL_TRANSFER_API_KEY_PLACEHOLDER": "Enter a permanent access token from your Meta app",
-      "WHATSAPP_MANUAL_TRANSFER_BUTTON": "Switch to Manual Setup",
-      "WHATSAPP_MANUAL_TRANSFER_SUCCESS": "Inbox switched to manual setup successfully.",
-      "WHATSAPP_MANUAL_TRANSFER_ERROR": "Could not switch to manual setup. Please verify the credentials and try again.",
-      "WHATSAPP_CONNECT_TITLE": "Connect to WhatsApp Business",
-      "WHATSAPP_CONNECT_SUBHEADER": "Upgrade to WhatsApp embedded signup for easier management.",
-      "WHATSAPP_CONNECT_DESCRIPTION": "Connect this inbox to WhatsApp Business for enhanced features and easier management.",
+      "WHATSAPP_MANUAL_TRANSFER_API_KEY_PLACEHOLDER": "أدخل رمز وصول دائماً من تطبيق Meta",
+      "WHATSAPP_MANUAL_TRANSFER_BUTTON": "التحويل إلى الإعداد اليدوي",
+      "WHATSAPP_MANUAL_TRANSFER_SUCCESS": "تم تحويل الصندوق إلى الإعداد اليدوي بنجاح.",
+      "WHATSAPP_MANUAL_TRANSFER_ERROR": "تعذّر التحويل إلى الإعداد اليدوي. يُرجى التحقق من البيانات والمحاولة مرة أخرى.",
+      "WHATSAPP_CONNECT_TITLE": "الربط مع واتساب للأعمال",
+      "WHATSAPP_CONNECT_SUBHEADER": "انتقل إلى التسجيل المدمج لواتساب لإدارة أسهل.",
+      "WHATSAPP_CONNECT_DESCRIPTION": "اربط هذا الصندوق بواتساب للأعمال للحصول على ميزات أكثر وإدارة أسهل.",
       "WHATSAPP_CONNECT_BUTTON": "ربط الاتصال",
-      "WHATSAPP_CONNECT_SUCCESS": "Successfully connected to WhatsApp Business!",
-      "WHATSAPP_CONNECT_ERROR": "Failed to connect to WhatsApp Business. Please try again.",
-      "WHATSAPP_RECONFIGURE_SUCCESS": "Successfully reconfigured WhatsApp Business!",
-      "WHATSAPP_RECONFIGURE_ERROR": "Failed to reconfigure WhatsApp Business. Please try again.",
-      "WHATSAPP_APP_ID_MISSING": "WhatsApp App ID is not configured. Please contact your administrator.",
-      "WHATSAPP_CONFIG_ID_MISSING": "WhatsApp Configuration ID is not configured. Please contact your administrator.",
-      "WHATSAPP_LOGIN_CANCELLED": "WhatsApp login was cancelled. Please try again.",
+      "WHATSAPP_CONNECT_SUCCESS": "تم الربط مع واتساب للأعمال بنجاح!",
+      "WHATSAPP_CONNECT_ERROR": "تعذّر الربط مع واتساب للأعمال. يُرجى المحاولة مرة أخرى.",
+      "WHATSAPP_RECONFIGURE_SUCCESS": "تمت إعادة إعداد واتساب للأعمال بنجاح!",
+      "WHATSAPP_RECONFIGURE_ERROR": "تعذّرت إعادة إعداد واتساب للأعمال. يُرجى المحاولة مرة أخرى.",
+      "WHATSAPP_APP_ID_MISSING": "لم يتم ضبط معرّف تطبيق واتساب (App ID). يُرجى التواصل مع المدير.",
+      "WHATSAPP_CONFIG_ID_MISSING": "لم يتم ضبط معرّف إعدادات واتساب (Configuration ID). يُرجى التواصل مع المدير.",
+      "WHATSAPP_LOGIN_CANCELLED": "تم إلغاء تسجيل الدخول إلى واتساب. يُرجى المحاولة مرة أخرى.",
       "WHATSAPP_WEBHOOK_TITLE": "رمز التحقق من Webhook",
-      "WHATSAPP_WEBHOOK_SUBHEADER": "This token is used to verify the authenticity of the webhook endpoint.",
-      "WHATSAPP_TEMPLATES_SYNC_TITLE": "Sync Templates",
-      "WHATSAPP_TEMPLATES_SYNC_SUBHEADER": "Manually sync message templates from WhatsApp to update your available templates.",
-      "WHATSAPP_TEMPLATES_SYNC_BUTTON": "Sync Templates",
-      "WHATSAPP_TEMPLATES_SYNC_SUCCESS": "Templates sync initiated successfully. It may take a couple of minutes to update.",
+      "WHATSAPP_WEBHOOK_SUBHEADER": "يُستخدم هذا الرمز للتحقق من صحة نقطة استقبال Webhook.",
+      "WHATSAPP_TEMPLATES_SYNC_TITLE": "مزامنة القوالب",
+      "WHATSAPP_TEMPLATES_SYNC_SUBHEADER": "زامن قوالب الرسائل من واتساب يدوياً لتحديث القوالب المتاحة.",
+      "WHATSAPP_TEMPLATES_SYNC_BUTTON": "مزامنة القوالب",
+      "WHATSAPP_TEMPLATES_SYNC_SUCCESS": "بدأت مزامنة القوالب بنجاح، وقد يستغرق التحديث بضع دقائق.",
       "WHATSAPP_MANUAL_MIGRATION": {
         "BANNER": {
-          "TITLE": "Manual setup recommended",
-          "DESCRIPTION": "This inbox connects through the shared Meta app used for embedded signup, which recent Meta restrictions have affected. To avoid similar issues in the future, we recommend reconnecting it with your own Meta app.",
-          "START": "Start manual migration",
-          "GUIDE": "View guide"
+          "TITLE": "ننصح بالإعداد اليدوي",
+          "DESCRIPTION": "يتصل هذا الصندوق عبر تطبيق Meta المشترك المستخدم في التسجيل المدمج، والذي تأثر بقيود Meta الأخيرة. لتجنّب مشكلات مشابهة مستقبلاً، ننصح بإعادة ربطه بتطبيق Meta الخاص بك.",
+          "START": "بدء النقل اليدوي",
+          "GUIDE": "عرض الدليل"
         },
         "DIALOG": {
-          "EYEBROW": "WhatsApp manual migration",
-          "TITLE": "Reconnect WhatsApp inbox",
+          "EYEBROW": "النقل اليدوي لواتساب",
+          "TITLE": "إعادة ربط صندوق واتساب",
           "CLOSE": "أغلق",
-          "ACTION_REQUIRED_TITLE": "Reconnect with your own Meta app",
-          "ACTION_REQUIRED_DESCRIPTION": "Inboxes connected through your own Meta app are not affected by restrictions on the shared embedded signup app. This guided flow updates the WhatsApp API connection without creating a new inbox.",
-          "GUIDE_LINK": "Open the manual setup guide",
-          "PRESERVED_TITLE": "Preserved",
-          "PRESERVED_DESCRIPTION": "Conversations, contacts, collaborators, routing, business hours, and inbox settings.",
-          "UPDATED_TITLE": "Updated",
-          "UPDATED_DESCRIPTION": "WABA ID, phone number ID, access token, and webhook configuration.",
-          "WABA_ID": "WABA ID",
-          "WABA_PLACEHOLDER": "Enter WABA ID",
-          "WABA_HELP": "The WhatsApp Business Account that owns this phone number.",
-          "PHONE_NUMBER_ID": "Phone Number ID",
-          "PHONE_NUMBER_PLACEHOLDER": "Enter Phone Number ID",
-          "PHONE_NUMBER_HELP": "Meta's unique ID for the WhatsApp number connected to this inbox.",
-          "DISPLAY_PHONE_NUMBER": "Display phone number",
-          "DISPLAY_PHONE_NUMBER_PLACEHOLDER": "Enter display phone number",
-          "DISPLAY_PHONE_NUMBER_HELP": "The customer-facing WhatsApp number. This cannot be changed during migration.",
-          "ACCESS_TOKEN": "Permanent access token or system user token",
-          "ACCESS_TOKEN_PLACEHOLDER": "Paste access token",
-          "APP_SECRET": "App secret",
-          "APP_SECRET_PLACEHOLDER": "App secret from App settings > Basic in your Meta app",
-          "TOKEN_HELP_PREFIX": "The token must include",
+          "ACTION_REQUIRED_TITLE": "أعد الربط بتطبيق Meta الخاص بك",
+          "ACTION_REQUIRED_DESCRIPTION": "الصناديق المربوطة بتطبيق Meta الخاص بك لا تتأثر بالقيود على تطبيق التسجيل المدمج المشترك. تُحدّث هذه الخطوات اتصال واجهة واتساب دون إنشاء صندوق جديد.",
+          "GUIDE_LINK": "فتح دليل الإعداد اليدوي",
+          "PRESERVED_TITLE": "ما يبقى كما هو",
+          "PRESERVED_DESCRIPTION": "المحادثات وجهات الاتصال والموظفون والتوجيه وساعات العمل وإعدادات صندوق الوارد.",
+          "UPDATED_TITLE": "ما يتم تحديثه",
+          "UPDATED_DESCRIPTION": "معرّف WABA ومعرّف رقم الهاتف ورمز الوصول وإعدادات Webhook.",
+          "WABA_ID": "معرّف WABA",
+          "WABA_PLACEHOLDER": "أدخل معرّف WABA",
+          "WABA_HELP": "حساب واتساب التجاري الذي يملك رقم الهاتف هذا.",
+          "PHONE_NUMBER_ID": "معرّف رقم الهاتف",
+          "PHONE_NUMBER_PLACEHOLDER": "أدخل معرّف رقم الهاتف",
+          "PHONE_NUMBER_HELP": "المعرّف الفريد لدى Meta لرقم واتساب المربوط بهذا الصندوق.",
+          "DISPLAY_PHONE_NUMBER": "رقم الهاتف الظاهر",
+          "DISPLAY_PHONE_NUMBER_PLACEHOLDER": "أدخل رقم الهاتف الظاهر",
+          "DISPLAY_PHONE_NUMBER_HELP": "رقم واتساب الظاهر للعملاء، ولا يمكن تغييره أثناء النقل.",
+          "ACCESS_TOKEN": "رمز وصول دائم أو رمز مستخدم نظام",
+          "ACCESS_TOKEN_PLACEHOLDER": "الصق رمز الوصول",
+          "APP_SECRET": "المفتاح السري للتطبيق",
+          "APP_SECRET_PLACEHOLDER": "المفتاح السري من App settings > Basic في تطبيق Meta",
+          "TOKEN_HELP_PREFIX": "يجب أن يتضمن الرمز",
           "TOKEN_HELP_MIDDLE": "إضافة",
-          "TOKEN_HELP_SUFFIX": "for template sync and template management.",
+          "TOKEN_HELP_SUFFIX": "لمزامنة القوالب وإدارتها.",
           "MESSAGING_PERMISSION": "whatsapp_business_messaging.",
           "MANAGEMENT_PERMISSION": "whatsapp_business_management",
-          "REVIEW_TITLE": "Review before reconnecting",
+          "REVIEW_TITLE": "راجع قبل إعادة الربط",
           "INBOX": "صندوق الوارد",
           "PHONE_NUMBER": "رقم الهاتف",
-          "NOT_ENTERED": "Not entered",
-          "VERIFY_NOTICE": "Chatwoot will verify these credentials with Meta before applying any changes. If verification fails, the current configuration is left untouched.",
+          "NOT_ENTERED": "لم يُدخل",
+          "VERIFY_NOTICE": "سيتحقق Chatwoot من هذه البيانات مع Meta قبل تطبيق أي تغيير، وإذا فشل التحقق تبقى الإعدادات الحالية كما هي.",
           "BACK": "العودة",
           "CANCEL": "إلغاء",
-          "CONTINUE": "Continue",
-          "REVIEW_MIGRATION": "Review migration",
-          "RECONNECT": "Reconnect WhatsApp inbox"
+          "CONTINUE": "متابعة",
+          "REVIEW_MIGRATION": "مراجعة النقل",
+          "RECONNECT": "إعادة ربط صندوق واتساب"
         },
         "STEPS": {
           "BEFORE_YOU_START": {
-            "TITLE": "Before you start",
-            "DESCRIPTION": "This reconnects the WhatsApp API details for this inbox. Conversations, collaborators, routing, business hours, CSAT, and bot settings will be preserved."
+            "TITLE": "قبل أن تبدأ",
+            "DESCRIPTION": "تعيد هذه الخطوات ربط بيانات واجهة واتساب لهذا الصندوق، وتبقى المحادثات والموظفون والتوجيه وساعات العمل واستبيان الرضا وإعدادات الروبوت كما هي."
           },
           "BUSINESS_DETAILS": {
-            "TITLE": "Business details",
-            "DESCRIPTION": "Enter the WhatsApp assets from the customer Meta Business account."
+            "TITLE": "بيانات النشاط التجاري",
+            "DESCRIPTION": "أدخل أصول واتساب من حساب Meta Business الخاص بالعميل."
           },
           "ACCESS_TOKEN": {
-            "TITLE": "Access token",
-            "DESCRIPTION": "Paste a permanent access token or system user token with WhatsApp permissions, and the app secret of your Meta app."
+            "TITLE": "رمز الوصول",
+            "DESCRIPTION": "الصق رمز وصول دائماً أو رمز مستخدم نظام بصلاحيات واتساب، والمفتاح السري لتطبيق Meta."
           },
           "REVIEW_MIGRATION": {
-            "TITLE": "Review migration",
-            "DESCRIPTION": "Confirm the connection details before reconnecting this inbox. Chatwoot will verify the token, WABA, and phone number with Meta before applying changes."
+            "TITLE": "مراجعة النقل",
+            "DESCRIPTION": "أكّد بيانات الاتصال قبل إعادة ربط الصندوق. سيتحقق Chatwoot من الرمز وحساب WABA ورقم الهاتف مع Meta قبل تطبيق التغييرات."
           }
         }
       },
       "WHATSAPP_CALLING_ENABLED": {
-        "LABEL": "Enable voice calling",
-        "DESCRIPTION": "Allow agents to start and receive WhatsApp voice calls on this inbox. Available only on embedded-signup WhatsApp Cloud channels with calling permission granted by Meta."
+        "LABEL": "تفعيل المكالمات الصوتية",
+        "DESCRIPTION": "السماح للموظفين بإجراء مكالمات واتساب الصوتية واستقبالها في هذا الصندوق. متاح فقط لقنوات WhatsApp Cloud المربوطة بالتسجيل المدمج والتي منحتها Meta صلاحية المكالمات."
       },
-      "UPDATE_PRE_CHAT_FORM_SETTINGS": "Update Pre Chat Form Settings"
+      "UPDATE_PRE_CHAT_FORM_SETTINGS": "تحديث إعدادات نموذج ما قبل الدردشة"
     },
     "HELP_CENTER": {
       "LABEL": "مركز المساعدة",
-      "PLACEHOLDER": "Select Help Center",
-      "SELECT_PLACEHOLDER": "Select Help Center",
+      "PLACEHOLDER": "اختر مركز المساعدة",
+      "SELECT_PLACEHOLDER": "اختر مركز المساعدة",
       "NONE": "لا شيء",
-      "REMOVE": "Remove Help Center",
-      "SUB_TEXT": "Attach a Help Center with the inbox"
+      "REMOVE": "إزالة مركز المساعدة",
+      "SUB_TEXT": "ربط مركز مساعدة بصندوق الوارد"
     },
     "AUTO_ASSIGNMENT": {
       "MAX_ASSIGNMENT_LIMIT": "حد الإسناد التلقائي",
@@ -1455,7 +1455,7 @@
       "DEFAULT_RULES_DESCRIPTION": "استخدام سلوك التعيين الافتراضي لجميع المحادثات",
       "DEFAULT_RULE_1": "المحادثات التي تم إنشاؤها أولاً",
       "DEFAULT_RULE_2": "توزيع الجدولة الدائرية (Round robin)",
-      "CUSTOMIZE_WITH_POLICY": "Customize with assignment policy",
+      "CUSTOMIZE_WITH_POLICY": "التخصيص بسياسة إسناد",
       "USING_POLICY": "استخدام سياسة التعيين المخصصة لهذه القناة",
       "CUSTOMIZE_POLICY": "التخصيص وفقًا لسياسة التعيين",
       "DELETE_POLICY": "حذف سياسة",
@@ -1471,14 +1471,14 @@
         "LONGEST_WAITING": "أطول انتظار"
       },
       "METHOD": {
-        "ROUND_ROBIN": "Round robin",
+        "ROUND_ROBIN": "بالتناوب",
         "BALANCED": "تعيين متوازن"
       },
       "UPGRADE_PROMPT": "سياسة التعيين المخصصة متاحى في الخطة (Business) ",
-      "SELF_HOSTED_PROMPT": "Custom assignment policies are available on the Premium plan",
-      "FEATURE_DISABLED_PROMPT": "Custom assignment policies are not enabled for this account.",
+      "SELF_HOSTED_PROMPT": "سياسات الإسناد المخصصة متاحة في الخطة المميزة",
+      "FEATURE_DISABLED_PROMPT": "سياسات الإسناد المخصصة غير مفعّلة لهذا الحساب.",
       "UPGRADE_TO_BUSINESS": "الترقية إلى (Business)",
-      "UPGRADE_TO_PREMIUM": "Upgrade to Premium",
+      "UPGRADE_TO_PREMIUM": "الترقية إلى الخطة المميزة",
       "DEFAULT_POLICY_LINKED": "السياسة الافتراضية المرتبطة",
       "DEFAULT_POLICY_DESCRIPTION": "ربط سياسة تعيين مخصصة لتخصيص كيفية تعيين المحادثات إلى الوكلاء في هذه القناه",
       "LINK_EXISTING_POLICY": "ربط السياسة الحالية",
@@ -1531,13 +1531,13 @@
     },
     "CSAT": {
       "TITLE": "تمكين تقييم خدمة العملاء",
-      "SUBTITLE": "Automatically trigger CSAT surveys at the end of conversations to understand how customers feel about their support experience. Track satisfaction trends and identify areas for improvement over time.",
+      "SUBTITLE": "أرسل استبيانات رضا العملاء تلقائياً في نهاية المحادثات لمعرفة رأيهم في تجربة الدعم، وتابع اتجاهات الرضا وحدد مجالات التحسين مع الوقت.",
       "DISPLAY_TYPE": {
-        "LABEL": "Display type"
+        "LABEL": "طريقة العرض"
       },
       "MESSAGE": {
         "LABEL": "رسالة",
-        "PLACEHOLDER": "Please enter a message to show users with the form"
+        "PLACEHOLDER": "أدخل رسالة تظهر للمستخدمين مع النموذج"
       },
       "BUTTON_TEXT": {
         "LABEL": "نص الزر",
@@ -1569,34 +1569,34 @@
         "CANCEL": "العودة للخلف"
       },
       "UTILITY_ANALYZER": {
-        "ACTION": "Check utility fit",
-        "HELPER_NOTE": "Check this message before submission to improve Utility fit. The system creates a dedicated CSAT template with buttons for reporting and submits it as Utility; Meta may still reclassify it as Marketing based on content.",
-        "RESULT_LABEL": "Meta category prediction",
-        "GUIDANCE_NOTE": "This is a guidance check, not a guarantee of Meta approval.",
-        "SUGGESTION_LABEL": "Suggested utility-safe rewrite",
-        "APPLY": "Use this rewrite",
-        "ERROR_MESSAGE": "Couldn't analyze the message. Please try again.",
+        "ACTION": "فحص ملاءمة الفئة الخدمية",
+        "HELPER_NOTE": "افحص هذه الرسالة قبل الإرسال لتحسين ملاءمتها للفئة الخدمية (Utility). ينشئ النظام قالب استبيان مخصصاً بأزرار للتقارير ويرسله كفئة خدمية، وقد تعيد Meta تصنيفه كتسويقي حسب المحتوى.",
+        "RESULT_LABEL": "التصنيف المتوقع لدى Meta",
+        "GUIDANCE_NOTE": "هذا فحص إرشادي، وليس ضماناً لموافقة Meta.",
+        "SUGGESTION_LABEL": "صياغة مقترحة مناسبة للفئة الخدمية",
+        "APPLY": "استخدام هذه الصياغة",
+        "ERROR_MESSAGE": "تعذّر تحليل الرسالة. يُرجى المحاولة مرة أخرى.",
         "CLASSIFICATION": {
-          "LIKELY_UTILITY": "Likely Utility",
-          "LIKELY_MARKETING": "Likely Marketing",
-          "UNCLEAR": "Needs clarification"
+          "LIKELY_UTILITY": "غالباً خدمية",
+          "LIKELY_MARKETING": "غالباً تسويقية",
+          "UNCLEAR": "تحتاج إلى توضيح"
         }
       },
       "SURVEY_RULE": {
-        "LABEL": "Survey rule",
-        "DESCRIPTION_PREFIX": "Send the survey if the conversation",
-        "DESCRIPTION_SUFFIX": "any of the labels",
+        "LABEL": "قاعدة الاستبيان",
+        "DESCRIPTION_PREFIX": "أرسل الاستبيان إذا كانت المحادثة",
+        "DESCRIPTION_SUFFIX": "أياً من الوسوم",
         "OPERATOR": {
           "CONTAINS": "يحتوي",
           "DOES_NOT_CONTAINS": "لا يحتوي"
         },
-        "SELECT_PLACEHOLDER": "select labels"
+        "SELECT_PLACEHOLDER": "اختر الوسوم"
       },
-      "NOTE": "Note: CSAT surveys are sent only once per conversation",
-      "WHATSAPP_NOTE": "Note: When you save, the system creates a dedicated CSAT template in WhatsApp (used to capture rating and feedback in reports) and submits it as Utility for approval. Meta may still classify it as Marketing based on content. After approval, surveys are sent only once per conversation as per the survey rule.",
+      "NOTE": "ملاحظة: يُرسل استبيان الرضا مرة واحدة فقط لكل محادثة",
+      "WHATSAPP_NOTE": "ملاحظة: عند الحفظ، ينشئ النظام قالب استبيان مخصصاً في واتساب (لتسجيل التقييم والملاحظات في التقارير) ويرسله للموافقة كفئة خدمية، وقد تصنّفه Meta تسويقياً حسب المحتوى. بعد الموافقة، يُرسل الاستبيان مرة واحدة لكل محادثة وفق قاعدة الاستبيان.",
       "API": {
-        "SUCCESS_MESSAGE": "CSAT settings updated successfully",
-        "ERROR_MESSAGE": "We couldn't update CSAT settings. Please try again later."
+        "SUCCESS_MESSAGE": "تم تحديث إعدادات استبيان الرضا بنجاح",
+        "ERROR_MESSAGE": "تعذّر تحديث إعدادات استبيان الرضا. يُرجى المحاولة لاحقاً."
       }
     },
     "BUSINESS_HOURS": {
@@ -1611,7 +1611,7 @@
       "DAY": {
         "DAY": "اليوم",
         "AVAILABILITY": "التوفر",
-        "HOURS": "Hours",
+        "HOURS": "ساعة",
         "ENABLE": "تمكين التوفر لهذا اليوم",
         "UNAVAILABLE": "غير متوفر",
         "VALIDATION_ERROR": "يجب أن يكون وقت البدء قبل وقت الإغلاق.",
@@ -1622,10 +1622,10 @@
     "IMAP": {
       "TITLE": "IMAP",
       "SUBTITLE": "تعيين تفاصيل IMAP الخاصة بك",
-      "NOTE_TEXT": "Configure IMAP to receive emails directly from your mailbox. Leave it disabled if you use email forwarding.",
+      "NOTE_TEXT": "اضبط IMAP لاستقبال الرسائل مباشرة من صندوق بريدك، واتركه معطّلاً إذا كنت تستخدم إعادة توجيه البريد.",
       "UPDATE": "تحديث الإعدادات",
       "TOGGLE_AVAILABILITY": "تمكين تكوين IMAP لهذا البريد الوارد",
-      "TOGGLE_HELP": "Enabling IMAP will help the user to receive email",
+      "TOGGLE_HELP": "تفعيل IMAP يتيح استقبال رسائل البريد",
       "EDIT": {
         "SUCCESS_MESSAGE": "تم تحديث إعدادات IMAP بنجاح",
         "ERROR_MESSAGE": "غير قادر على تحديث إعدادات IMAP"
@@ -1651,7 +1651,7 @@
     },
     "MICROSOFT": {
       "TITLE": "Microsoft",
-      "SUBTITLE": "Reauthorize your MICROSOFT account"
+      "SUBTITLE": "أعد تفويض حساب Microsoft"
     },
     "SMTP": {
       "TITLE": "SMTP",
@@ -1721,12 +1721,12 @@
           "IN_A_DAY": "خلال يوم"
         },
         "WIDGET_COLOR_LABEL": "لون صندوق الدردشة",
-        "WIDGET_BUBBLE": "Bubble",
-        "WIDGET_BUBBLE_POSITION_LABEL": "Position:",
+        "WIDGET_BUBBLE": "الفقاعة",
+        "WIDGET_BUBBLE_POSITION_LABEL": "الموضع:",
         "WIDGET_BUBBLE_TYPE_LABEL": "النوع:",
         "WIDGET_BUBBLE_LAUNCHER_TITLE": {
           "DEFAULT": "تحدث الينا",
-          "LABEL": "Launcher Title",
+          "LABEL": "عنوان زر الفتح",
           "PLACE_HOLDER": "تحدث الينا"
         },
         "UPDATE": {
@@ -1751,7 +1751,7 @@
       },
       "WIDGET_SCREEN": {
         "DEFAULT": "افتراضي",
-        "CHAT": "Chat mode"
+        "CHAT": "وضع الدردشة"
       },
       "REPLY_TIME": {
         "IN_A_FEW_MINUTES": "عادة نقوم بالرد خلال بضع دقائق",
@@ -1776,15 +1776,15 @@
     "EMAIL_PROVIDERS": {
       "MICROSOFT": {
         "TITLE": "Microsoft",
-        "DESCRIPTION": "Connect with Microsoft"
+        "DESCRIPTION": "الربط مع Microsoft"
       },
       "GOOGLE": {
         "TITLE": "Google",
-        "DESCRIPTION": "Connect with Google"
+        "DESCRIPTION": "الربط مع Google"
       },
       "OTHER_PROVIDERS": {
-        "TITLE": "Other Providers",
-        "DESCRIPTION": "Connect with Other Providers"
+        "TITLE": "مزوّدون آخرون",
+        "DESCRIPTION": "الربط مع مزوّدين آخرين"
       }
     },
     "CHANNELS": {

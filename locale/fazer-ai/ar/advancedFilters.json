@@ -1,0 +1,29 @@
+{
+  "FILTER": {
+    "ATTRIBUTES": {
+      "GROUP_TYPE": "نوع المحادثة (فردية/مجموعة)"
+    },
+    "CUSTOM_VIEWS": {
+      "EDIT": {
+        "API_FOLDERS": {
+          "ERROR_MESSAGE": "حدث خطأ أثناء تحديث المجلد."
+        },
+        "API_SEGMENTS": {
+          "ERROR_MESSAGE": "حدث خطأ أثناء تحديث الشريحة."
+        }
+      },
+      "VISIBILITY": {
+        "LABEL": "الظهور",
+        "GLOBAL": {
+          "LABEL": "عام",
+          "DESCRIPTION": "متاحة لجميع الموظفين في هذا الحساب."
+        },
+        "PERSONAL": {
+          "LABEL": "خاص",
+          "DESCRIPTION": "أنت فقط من يمكنه رؤية هذه التصفية وإدارتها."
+        }
+      },
+      "READ_ONLY_TOOLTIP": "مجلد عام. اطلب من المدير تعديله أو حذفه."
+    }
+  }
+}
