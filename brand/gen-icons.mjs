@@ -27,5 +27,5 @@ const jobs = [
 ];
 await Promise.all(jobs);
 await sharp(icon, { density: 300 }).resize(32, 32).toFormat('png').toFile(join(out, 'favicon.png'));
-for (const f of ['logo.svg', 'logo_dark.svg', 'logo_thumbnail.svg']) copyFileSync(join(here, f), join(out, 'brand-assets', f));
-console.log(`wrote ${jobs.length + 1} icons and 3 logos to ${out}`);
+for (const f of ['logo.svg', 'logo_dark.svg', 'logo_ar.svg', 'logo_dark_ar.svg', 'logo_thumbnail.svg']) copyFileSync(join(here, f), join(out, 'brand-assets', f));
+console.log(`wrote ${jobs.length + 1} icons and 5 logos to ${out}`);
