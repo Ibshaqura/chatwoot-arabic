@@ -1,11 +1,12 @@
 // Renders the ChatX icon into every favicon / app-icon file Chatwoot serves from /public,
 // and copies the SVG logos into /public/brand-assets. Usage: node gen-icons.mjs <outDir>
 import { mkdirSync, copyFileSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 const out = process.argv[2];
-const here = new URL('.', import.meta.url).pathname;
+const here = dirname(fileURLToPath(import.meta.url));
 const icon = readFileSync(join(here, 'icon.svg'));
 const badge = readFileSync(join(here, 'icon-badge.svg'));
 

@@ -28,18 +28,11 @@ RUN find app/javascript -path '*/i18n/*' -name '*.json' -exec sed -i "s/\bChatwo
 RUN SECRET_KEY_BASE=precompile_placeholder RAILS_ENV=production RAILS_LOG_TO_STDOUT=enabled \
     NODE_OPTIONS="--max-old-space-size=4096 --openssl-legacy-provider" \
     bundle exec rake assets:precompile
-# favicons, app icons and SVG logos rendered from brand/
-COPY brand/ /tmp/brand/
-# the base image ships its own libvips without SVG support; use sharp's bundled one
-ENV SHARP_IGNORE_GLOBAL_LIBVIPS=1
-RUN cd /tmp/brand && npm install --no-save --no-fund --no-audit --include=optional sharp@0.34.4 \
- && node -e 'console.log("svg input:", require("sharp").format.svg.input.buffer)' \
- && mkdir -p /tmp/brand-out && node gen-icons.mjs /tmp/brand-out
-
 FROM ${BASE}
 ARG BRAND
 COPY --from=build /app/public/vite /app/public/vite
-COPY --from=build /tmp/brand-out/ /app/public/
+# favicons, app icons and SVG logos (rendered by brand/gen-icons.mjs, committed)
+COPY brand/public/ /app/public/
 COPY locale/dashboard/ar/ /app/app/javascript/dashboard/i18n/locale/ar/
 COPY locale/fazer-ai/ar/ /app/app/javascript/dashboard/i18n/fazer-ai/locale/ar/
 # server-rendered e-mail layout fallback name
