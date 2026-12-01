@@ -30,7 +30,10 @@ RUN SECRET_KEY_BASE=precompile_placeholder RAILS_ENV=production RAILS_LOG_TO_STD
     bundle exec rake assets:precompile
 # favicons, app icons and SVG logos rendered from brand/
 COPY brand/ /tmp/brand/
-RUN cd /tmp/brand && npm install --no-save --no-fund --no-audit sharp@0.34.4 \
+# the base image ships its own libvips without SVG support; use sharp's bundled one
+ENV SHARP_IGNORE_GLOBAL_LIBVIPS=1
+RUN cd /tmp/brand && npm install --no-save --no-fund --no-audit --include=optional sharp@0.34.4 \
+ && node -e 'console.log("svg input:", require("sharp").format.svg.input.buffer)' \
  && mkdir -p /tmp/brand-out && node gen-icons.mjs /tmp/brand-out
 
 FROM ${BASE}
