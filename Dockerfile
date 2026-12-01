@@ -28,6 +28,9 @@ RUN find app/javascript -path '*/i18n/*' -name '*.json' -exec sed -i "s/\bChatwo
 # Arabic wordmark when the interface is Arabic, English one otherwise
 COPY brand/patch-logo-locale.cjs /tmp/patch-logo-locale.cjs
 RUN node /tmp/patch-logo-locale.cjs app/javascript/shared/store/globalConfig.js
+# only Arabic + English in the dashboard bundle (upstream ships ~45 languages on every first load)
+COPY brand/patch-locales.cjs /tmp/patch-locales.cjs
+RUN node /tmp/patch-locales.cjs /app ar,en
 RUN SECRET_KEY_BASE=precompile_placeholder RAILS_ENV=production RAILS_LOG_TO_STDOUT=enabled \
     NODE_OPTIONS="--max-old-space-size=4096 --openssl-legacy-provider" \
     bundle exec rake assets:precompile
