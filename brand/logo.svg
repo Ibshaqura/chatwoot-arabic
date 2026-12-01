@@ -1,0 +1,12 @@
+<svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chatx-logo-bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B8BFF"/>
+      <stop offset="1" stop-color="#1B5FD1"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="9" fill="url(#chatx-logo-bg)"/>
+  <path d="M13.75 10H26.25C29.01 10 31.25 12.24 31.25 15V22.5C31.25 25.26 29.01 27.5 26.25 27.5H19.06L12.81 32.19C12.3 32.58 11.56 32.21 11.56 31.56V27.55C9.89 27.02 8.75 25.48 8.75 23.67V15C8.75 12.24 10.99 10 13.75 10Z" fill="#FFFFFF"/>
+  <path d="M16.56 15.31L23.44 22.19M23.44 15.31L16.56 22.19" stroke="#1F6FE5" stroke-width="3.1" stroke-linecap="round"/>
+  <text x="50" y="28.5" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="700" fill="#1C2024" letter-spacing="-0.3">ChatX</text>
+</svg>
